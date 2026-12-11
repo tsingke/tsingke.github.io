@@ -1151,3 +1151,30 @@ html[data-theme="dark"] .cta-banner .btn--light { color: var(--c-primary); }
     flex-direction: column; align-items: center; text-align: center; gap: var(--s-1);
   }
 }
+
+/* ---------- 招生流程：移动端纵向步骤条 ---------- */
+@media (max-width: 900px) {
+  .flow-steps { flex-direction: column; gap: 0; margin: var(--s-8) 0 var(--s-10); }
+  .flow-arrow { display: none; }
+  .flow-step {
+    flex: none; text-align: left;
+    padding: var(--s-4) 0 var(--s-4) 56px;
+    background: transparent; border: 0; border-radius: 0; box-shadow: none;
+    position: relative;
+  }
+  .flow-step:hover { transform: none; box-shadow: none; }
+  .flow-step::before {
+    content: ""; position: absolute; left: 17px; top: 0; bottom: 0;
+    width: 2px; background: var(--c-border);
+  }
+  .flow-step:first-child::before { top: calc(var(--s-4) + 18px); }
+  .flow-step:last-child::before {
+    bottom: auto; height: calc(var(--s-4) + 18px);
+  }
+  .flow-step__num {
+    position: absolute; left: 0; top: var(--s-4);
+    width: 36px; height: 36px; margin: 0; font-size: var(--fs-sm);
+  }
+  .flow-step h4 { margin: 0 0 var(--s-1); }
+  .flow-step p { margin: 0; }
+}
