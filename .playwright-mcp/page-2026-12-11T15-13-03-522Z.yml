@@ -1,0 +1,207 @@
+- generic [active] [ref=e1]:
+  - banner [ref=e2]:
+    - generic [ref=e3]:
+      - link "Qingke Zhang" [ref=e4] [cursor=pointer]:
+        - /url: https://tsingke.github.io/
+        - text: Qingke Zhang
+      - navigation "Main navigation" [ref=e6]:
+        - generic [ref=e7]:
+          - link "Home" [ref=e8] [cursor=pointer]:
+            - /url: https://tsingke.github.io/
+          - link "Research" [ref=e9] [cursor=pointer]:
+            - /url: https://tsingke.github.io/research/
+          - link "Publications" [ref=e10] [cursor=pointer]:
+            - /url: https://tsingke.github.io/publications/
+          - link "Teaching" [ref=e11] [cursor=pointer]:
+            - /url: https://tsingke.github.io/teaching/
+          - link "Team" [ref=e12] [cursor=pointer]:
+            - /url: https://tsingke.github.io/lab/
+          - link "Undergraduates" [ref=e13] [cursor=pointer]:
+            - /url: https://tsingke.github.io/undergraduates/
+          - link "Recruiting" [ref=e14] [cursor=pointer]:
+            - /url: https://tsingke.github.io/recruiting/
+          - link "CV" [ref=e15] [cursor=pointer]:
+            - /url: https://tsingke.github.io/cv/
+          - link "Contact" [ref=e16] [cursor=pointer]:
+            - /url: https://tsingke.github.io/contact/
+        - generic [ref=e17]:
+          - button "Toggle theme" [ref=e18] [cursor=pointer]:
+            - img [ref=e19]
+          - button "Switch language" [ref=e21] [cursor=pointer]: 中文
+  - heading "Computational Intelligence (计算智能)" [level=1] [ref=e25]
+  - main [ref=e26]:
+    - article [ref=e28]:
+      - paragraph [ref=e29]:
+        - link "← Back" [ref=e30] [cursor=pointer]:
+          - /url: https://tsingke.github.io/teaching/
+      - heading "Computational Intelligence (计算智能)" [level=1] [ref=e31]
+      - generic [ref=e33]: Undergraduate Course
+      - generic [ref=e34]:
+        - generic [ref=e35]:
+          - img [ref=e36]
+          - generic [ref=e38]: Semester
+          - text: ": Spring"
+        - generic [ref=e39]:
+          - img [ref=e40]
+          - generic [ref=e42]: Credits
+          - text: ": 3"
+        - generic [ref=e43]:
+          - img [ref=e44]
+          - generic [ref=e46]: Location
+          - text: ": Jinan, China"
+      - generic [ref=e47]:
+        - img "Computational Intelligence (计算智能)" [ref=e49]
+        - generic [ref=e50]:
+          - generic [ref=e51]:
+            - generic [ref=e52]:
+              - img [ref=e53]
+              - text: CI
+            - generic [ref=e55]:
+              - img [ref=e56]
+              - text: 研究生
+            - generic [ref=e58]:
+              - img [ref=e59]
+              - text: "8"
+              - generic [ref=e61]: chapters
+          - paragraph [ref=e62]: An undergraduate course introducing the core paradigms of computational intelligence — artificial neural networks, fuzzy systems, evolutionary computation, and swarm intelligence — with emphasis on the...
+      - generic [ref=e63]:
+        - generic [ref=e64]:
+          - img [ref=e66]
+          - heading "Chapter Overview" [level=2] [ref=e68]
+        - list [ref=e70]:
+          - listitem [ref=e71]:
+            - generic [ref=e72]: 第0章
+            - generic [ref=e73]: 导言课
+          - listitem [ref=e74]:
+            - generic [ref=e75]: 第1章
+            - generic [ref=e76]: 绪论
+          - listitem [ref=e77]:
+            - generic [ref=e78]: 第2章
+            - generic [ref=e79]: 计算智能基础
+          - listitem [ref=e80]:
+            - generic [ref=e81]: 第3章
+            - generic [ref=e82]: 进化计算
+          - listitem [ref=e83]:
+            - generic [ref=e84]: 第4章
+            - generic [ref=e85]: 群体智能
+          - listitem [ref=e86]:
+            - generic [ref=e87]: 第5章
+            - generic [ref=e88]: 人工神经网络
+          - listitem [ref=e89]:
+            - generic [ref=e90]: 第6章
+            - generic [ref=e91]: 模糊系统
+          - listitem [ref=e92]:
+            - generic [ref=e93]: 第7章
+            - generic [ref=e94]: 总复习与考试解读
+      - generic [ref=e95]:
+        - generic [ref=e96]:
+          - img [ref=e98]
+          - heading "Syllabus" [level=2] [ref=e100]
+        - group [ref=e101]:
+          - generic "Expand full syllabus" [ref=e102] [cursor=pointer]
+      - generic [ref=e103]:
+        - generic [ref=e104]:
+          - img [ref=e106]
+          - heading "Overview" [level=2] [ref=e108]
+        - paragraph [ref=e110]: An undergraduate course introducing the core paradigms of computational intelligence — artificial neural networks, fuzzy systems, evolutionary computation, and swarm intelligence — with emphasis on the principles behind intelligent optimization and learning algorithms and their application to real-world problems.
+      - generic [ref=e111]:
+        - generic [ref=e112]:
+          - img [ref=e114]
+          - heading "Textbook" [level=2] [ref=e116]
+        - paragraph [ref=e118]: "Computational Intelligence: Concepts to Implementations (Eberhart & Shi)"
+      - generic [ref=e119]:
+        - generic [ref=e120]:
+          - img [ref=e122]
+          - heading "Chapter Slides" [level=2] [ref=e124]
+        - generic:
+          - list
+      - generic [ref=e125]:
+        - generic [ref=e126]:
+          - img [ref=e128]
+          - heading "Course Code" [level=2] [ref=e130]
+        - generic:
+          - list
+      - generic [ref=e131]:
+        - generic [ref=e132]:
+          - img [ref=e134]
+          - heading "Course Videos" [level=2] [ref=e136]
+        - generic:
+          - list
+      - generic [ref=e137]:
+        - generic [ref=e138]:
+          - img [ref=e140]
+          - heading "References" [level=2] [ref=e142]
+        - generic:
+          - list
+  - contentinfo [ref=e143]:
+    - generic [ref=e144]:
+      - generic [ref=e145]:
+        - generic [ref=e146]:
+          - generic [ref=e147]: Qingke Zhang
+          - paragraph [ref=e149]: Associate Professor, School of Computer Science and Artificial Intelligence, Shandong Normal University. Interested in swarm intelligence, evolutionary computation, and learning-based optimization.
+          - generic [ref=e150]:
+            - link "GitHub" [ref=e151] [cursor=pointer]:
+              - /url: https://github.com/tsingke
+              - img [ref=e152]
+            - link "ORCID" [ref=e154] [cursor=pointer]:
+              - /url: https://orcid.org/0000-0003-3960-172X
+              - img [ref=e155]
+            - link "X" [ref=e157] [cursor=pointer]:
+              - /url: https://twitter.com/QK_Zhang
+              - img [ref=e158]
+            - link "RSS" [ref=e160] [cursor=pointer]:
+              - /url: https://tsingke.github.io/feed.xml
+              - img [ref=e161]
+        - generic [ref=e163]:
+          - heading "Quick Links" [level=4] [ref=e164]
+          - list [ref=e165]:
+            - listitem [ref=e166]:
+              - link "Home" [ref=e167] [cursor=pointer]:
+                - /url: https://tsingke.github.io/
+            - listitem [ref=e168]:
+              - link "Research" [ref=e169] [cursor=pointer]:
+                - /url: https://tsingke.github.io/research/
+            - listitem [ref=e170]:
+              - link "Publications" [ref=e171] [cursor=pointer]:
+                - /url: https://tsingke.github.io/publications/
+            - listitem [ref=e172]:
+              - link "Teaching" [ref=e173] [cursor=pointer]:
+                - /url: https://tsingke.github.io/teaching/
+            - listitem [ref=e174]:
+              - link "Team" [ref=e175] [cursor=pointer]:
+                - /url: https://tsingke.github.io/lab/
+            - listitem [ref=e176]:
+              - link "Undergraduates" [ref=e177] [cursor=pointer]:
+                - /url: https://tsingke.github.io/undergraduates/
+            - listitem [ref=e178]:
+              - link "Recruiting" [ref=e179] [cursor=pointer]:
+                - /url: https://tsingke.github.io/recruiting/
+            - listitem [ref=e180]:
+              - link "CV" [ref=e181] [cursor=pointer]:
+                - /url: https://tsingke.github.io/cv/
+            - listitem [ref=e182]:
+              - link "Contact" [ref=e183] [cursor=pointer]:
+                - /url: https://tsingke.github.io/contact/
+        - generic [ref=e184]:
+          - heading "Contact" [level=4] [ref=e185]
+          - list [ref=e186]:
+            - listitem [ref=e187]:
+              - link "tsingke@sdnu.edu.cn" [ref=e188] [cursor=pointer]:
+                - /url: mailto:tsingke@sdnu.edu.cn
+            - listitem [ref=e189]: School of Computer Science and Artificial Intelligence, Shandong Normal University
+            - listitem [ref=e190]: Jinan, Shandong, China
+            - listitem [ref=e191]: "WeChat Official Account: @IntellExplore"
+        - generic [ref=e192]:
+          - heading "Address" [level=4] [ref=e193]
+          - list [ref=e194]:
+            - listitem [ref=e195]: School of Computer Science and Artificial Intelligence, Shandong Normal University
+            - listitem [ref=e196]: No.1 University Road, Changqing District, Jinan, Shandong 250358, China
+            - listitem [ref=e197]: 山东省济南市长清区大学路1号 山东师范大学计算机与人工智能学院 250358
+            - listitem [ref=e198]: "Office: Room 402/404, Wencong Building, Changqinghu Campus"
+      - generic [ref=e199]:
+        - generic [ref=e200]: © 2026 Qingke Zhang. All rights reserved.
+        - generic [ref=e201]:
+          - text: Built with
+          - link "Jekyll" [ref=e202] [cursor=pointer]:
+            - /url: https://jekyllrb.com
+          - text: on GitHub Pages

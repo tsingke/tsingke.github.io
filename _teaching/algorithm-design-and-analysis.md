@@ -2,8 +2,8 @@
 layout: course
 title: "Algorithm Design and Analysis (算法设计与分析)"
 collection: teaching
-type: 'Graduate course'
-level: graduate
+type: 'Shared course'
+level: shared
 image: "/images/courses/algorithm-design.webp"
 icon: code
 permalink: /teaching/algorithm-design-and-analysis
@@ -12,9 +12,9 @@ date: 2024-09-01
 location: 'Jinan, China'
 semester: "Fall"
 credits: 2
-overview_zh: "硕士课程，讲授算法设计策略——分治、动态规划、贪心、回溯，并严格分析图论、组合与优化等基本问题的复杂度。要求学生能够设计、分析并实现算法。"
+overview_zh: "本研共享课程，讲授算法设计策略——分治、动态规划、贪心、回溯，并严格分析图论、组合与优化等基本问题的复杂度。要求学生能够设计、分析并实现算法。"
 overview: |
-  A graduate course on algorithm design strategies — divide and conquer, dynamic programming, greedy methods, and backtracking — together with rigorous complexity analysis of fundamental problems in graph theory, combinatorics, and optimization. Students are expected to design, analyze, and implement algorithms for challenging computational problems.
+  A shared undergraduate/graduate course on algorithm design strategies — divide and conquer, dynamic programming, greedy methods, and backtracking — together with rigorous complexity analysis of fundamental problems in graph theory, combinatorics, and optimization. Students are expected to design, analyze, and implement algorithms for challenging computational problems.
 textbook: "Introduction to Algorithms, 3rd ed. (Cormen, Leiserson, Rivest, Stein)"
 textbook_zh: "《算法导论》第3版（Cormen 等）"
 outline:
@@ -37,4 +37,4 @@ video: []
 references: []
 ---
 
-A graduate course on algorithm design strategies — divide and conquer, dynamic programming, greedy methods, and backtracking — together with rigorous complexity analysis of fundamental problems in graph theory, combinatorics, and optimization. Students are expected to design, analyze, and implement algorithms for challenging computational problems.
+A shared undergraduate/graduate course on algorithm design strategies — divide and conquer, dynamic programming, greedy methods, and backtracking — together with rigorous complexity analysis of fundamental problems in graph theory, combinatorics, and optimization. Students are expected to design, analyze, and implement algorithms for challenging computational problems.

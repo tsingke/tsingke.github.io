@@ -12,7 +12,6 @@ layout: default
       <p class="redirect-note" style="margin-bottom: var(--s-6);">
         <a href="{{ base_path }}/teaching/">&larr; <span data-i18n="common.back">Back to Teaching</span></a>
       </p>
-      <h1 style="font-size: var(--fs-h2); margin-bottom: var(--s-3);">{{ page.title }}</h1>
       <div class="pub__tags" style="margin-bottom: var(--s-6);">
         {% if page.type contains 'Undergraduate' %}
           <span class="tag tag--q1" data-i18n="teaching.undergraduate">Undergraduate Course</span>
@@ -46,12 +45,38 @@ layout: default
             <span class="cm-item"><svg class="icon"><use href="#i-list"/></svg> {{ course.chapters_count }} <span data-i18n="teaching.chapter_unit">chapters</span></span>
           </div>
           <p class="course-hero__desc">
-            <span class="i18n-en">{{ page.overview | default: course.description | strip_newlines | truncatewords: 26 }}</span>
+            <span class="i18n-en">{{ page.overview | default: course.description | strip_newlines }}</span>
             <span class="i18n-zh">{{ course.description }}</span>
           </p>
           {% if course.internal %}
           <p class="course-hero__note" data-i18n="teaching.internal_note">This course is internal to the group; materials require member access.</p>
           {% endif %}
+        </div>
+      </div>
+      {% endif %}
+
+      {% if page.overview %}
+      <div class="cv-block">
+        <div class="cv-block__head">
+          <div class="icon-tile"><svg class="icon"><use href="#i-book-open"/></svg></div>
+          <h2 data-i18n="teaching.overview">Overview</h2>
+        </div>
+        <div class="cv-block__body">
+          <p style="color: var(--c-text-2);" class="i18n-en">{{ page.overview }}</p>
+          {% if page.overview_zh %}<p style="color: var(--c-text-2);" class="i18n-zh">{{ page.overview_zh }}</p>{% endif %}
+        </div>
+      </div>
+      {% endif %}
+
+      {% if page.textbook %}
+      <div class="cv-block">
+        <div class="cv-block__head">
+          <div class="icon-tile"><svg class="icon"><use href="#i-book"/></svg></div>
+          <h2 data-i18n="teaching.textbook">Textbook</h2>
+        </div>
+        <div class="cv-block__body">
+          <p style="color: var(--c-text-2);" class="i18n-en">{{ page.textbook }}</p>
+          {% if page.textbook_zh %}<p style="color: var(--c-text-2);" class="i18n-zh">{{ page.textbook_zh }}</p>{% endif %}
         </div>
       </div>
       {% endif %}
@@ -85,33 +110,7 @@ layout: default
       </div>
       {% endif %}
 
-      {% if page.overview %}
-      <div class="cv-block">
-        <div class="cv-block__head">
-          <div class="icon-tile"><svg class="icon"><use href="#i-book-open"/></svg></div>
-          <h2 data-i18n="teaching.overview">Overview</h2>
-        </div>
-        <div class="cv-block__body">
-          <p style="color: var(--c-text-2);" class="i18n-en">{{ page.overview }}</p>
-          {% if page.overview_zh %}<p style="color: var(--c-text-2);" class="i18n-zh">{{ page.overview_zh }}</p>{% endif %}
-        </div>
-      </div>
-      {% endif %}
-
-      {% if page.textbook %}
-      <div class="cv-block">
-        <div class="cv-block__head">
-          <div class="icon-tile"><svg class="icon"><use href="#i-book"/></svg></div>
-          <h2 data-i18n="teaching.textbook">Textbook</h2>
-        </div>
-        <div class="cv-block__body">
-          <p style="color: var(--c-text-2);" class="i18n-en">{{ page.textbook }}</p>
-          {% if page.textbook_zh %}<p style="color: var(--c-text-2);" class="i18n-zh">{{ page.textbook_zh }}</p>{% endif %}
-        </div>
-      </div>
-      {% endif %}
-
-      {% if page.outline %}
+      {% if page.outline and page.outline.size > 0 %}
       <div class="cv-block">
         <div class="cv-block__head">
           <div class="icon-tile"><svg class="icon"><use href="#i-list"/></svg></div>
@@ -128,7 +127,7 @@ layout: default
       </div>
       {% endif %}
 
-      {% if page.slides %}
+      {% if page.slides and page.slides.size > 0 %}
       <div class="cv-block">
         <div class="cv-block__head">
           <div class="icon-tile"><svg class="icon"><use href="#i-presentation"/></svg></div>
@@ -147,7 +146,7 @@ layout: default
       </div>
       {% endif %}
 
-      {% if page.code %}
+      {% if page.code and page.code.size > 0 %}
       <div class="cv-block">
         <div class="cv-block__head">
           <div class="icon-tile"><svg class="icon"><use href="#i-code"/></svg></div>
@@ -166,7 +165,7 @@ layout: default
       </div>
       {% endif %}
 
-      {% if page.video %}
+      {% if page.video and page.video.size > 0 %}
       <div class="cv-block">
         <div class="cv-block__head">
           <div class="icon-tile"><svg class="icon"><use href="#i-activity"/></svg></div>
@@ -185,7 +184,7 @@ layout: default
       </div>
       {% endif %}
 
-      {% if page.references %}
+      {% if page.references and page.references.size > 0 %}
       <div class="cv-block">
         <div class="cv-block__head">
           <div class="icon-tile"><svg class="icon"><use href="#i-bookmark"/></svg></div>

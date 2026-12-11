@@ -2,8 +2,8 @@
 layout: course
 title: "Optimization Theory and Methods (最优化理论与方法)"
 collection: teaching
-type: 'PhD course'
-level: phd
+type: 'Graduate course'
+level: graduate
 image: "/images/courses/optimization-theory.webp"
 icon: graduation-cap
 permalink: /teaching/optimization-theory-and-methods
@@ -12,9 +12,9 @@ date: 2026-03-01
 location: 'Jinan, China'
 semester: "Spring"
 credits: 2
-overview_zh: "博士课程，涵盖经典与现代优化理论与方法，包括凸分析、非线性规划、元启发式算法及学习辅助优化的前沿进展，衔接理论基础与群体智能、演化计算、大规模优化等前沿研究。"
+overview_zh: "研究生课程，涵盖经典与现代优化理论与方法，包括凸分析、非线性规划、元启发式算法及学习辅助优化的前沿进展，衔接理论基础与群体智能、演化计算、大规模优化等前沿研究。"
 overview: |
-  A doctoral course covering classical and modern optimization theory and methods, including convex analysis, nonlinear programming, metaheuristics, and recent advances in learning-assisted optimization. The course bridges theoretical foundations with frontier research in swarm intelligence, evolutionary computation, and large-scale optimization.
+  A graduate course covering classical and modern optimization theory and methods, including convex analysis, nonlinear programming, metaheuristics, and recent advances in learning-assisted optimization. The course bridges theoretical foundations with frontier research in swarm intelligence, evolutionary computation, and large-scale optimization.
 textbook: "Numerical Optimization (Nocedal & Wright); Convex Optimization (Boyd & Vandenberghe)"
 textbook_zh: "《数值优化》（Nocedal & Wright）；《凸优化》（Boyd & Vandenberghe）"
 outline:
@@ -37,4 +37,4 @@ video: []
 references: []
 ---
 
-A doctoral course covering classical and modern optimization theory and methods, including convex analysis, nonlinear programming, metaheuristics, and recent advances in learning-assisted optimization. The course bridges theoretical foundations with frontier research in swarm intelligence, evolutionary computation, and large-scale optimization. A dedicated teaching-reform project supports the ongoing development of this course (2026-2028).
+A graduate course covering classical and modern optimization theory and methods, including convex analysis, nonlinear programming, metaheuristics, and recent advances in learning-assisted optimization. The course bridges theoretical foundations with frontier research in swarm intelligence, evolutionary computation, and large-scale optimization. A dedicated teaching-reform project supports the ongoing development of this course (2026-2028).
