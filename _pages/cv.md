@@ -8,6 +8,11 @@ redirect_from:
 ---
 {% include base_path %}
 
+<p style="margin-bottom: var(--s-6); font-size: var(--fs-sm);">
+  <a href="{{ base_path }}/"><span class="i18n-en i18n-inline">&larr; Home</span><span class="i18n-zh i18n-inline">&larr; 首页</span></a>
+  <span style="color: var(--c-text-3);"> / <span class="i18n-en i18n-inline">Curriculum Vitae</span><span class="i18n-zh i18n-inline">个人简历</span></span>
+</p>
+
 <div class="cv-layout">
   <aside class="cv-side">
     <article class="card cv-profile">

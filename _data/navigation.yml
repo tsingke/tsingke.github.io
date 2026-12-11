@@ -30,10 +30,6 @@ main:
     key: recruiting
     url: /recruiting/
 
-  - title: "CV"
-    key: cv
-    url: /cv/
-
   - title: "Contact"
     key: contact
     url: /contact/
