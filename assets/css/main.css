@@ -942,6 +942,10 @@ body.modal-open { overflow: hidden; }
   font-size: var(--fs-lg); font-weight: var(--fw-extra);
 }
 .ug-card h3 { font-size: var(--fs-base); margin: 0 0 2px; }
+.ug-name-en {
+  font-size: var(--fs-xs); font-weight: var(--fw-med);
+  color: var(--c-text-3); white-space: nowrap; margin-left: 2px;
+}
 .ug-meta {
   display: flex; align-items: center; flex-wrap: wrap; gap: var(--s-2);
   font-size: var(--fs-xs); color: var(--c-text-3);
