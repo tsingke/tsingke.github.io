@@ -54,32 +54,34 @@ redirect_from:
 
 <h2 class="pub-section-title" style="margin-top: var(--s-16);"><span class="i18n-en">Graduation Theses</span><span class="i18n-zh">毕业论文指导</span></h2>
 <p class="ug-lede">
-  <span class="i18n-en">The full roster of supervised theses, grouped by class year. Use the filters to browse a single cohort.</span>
-  <span class="i18n-zh">历年指导的毕业论文名录，按届别整理，可用筛选器查看单届学生。</span>
+  <span class="i18n-en">The full roster of supervised theses, grouped by class year.</span>
+  <span class="i18n-zh">历年指导的毕业论文名录，按届别整理。</span>
 </p>
 
-<div class="ug-filter" id="ug-filter" role="group" aria-label="Filter by class year">
-  <button type="button" class="ug-chip is-active" data-filter="all" aria-pressed="true">
-    <span class="i18n-en i18n-inline">All</span><span class="i18n-zh i18n-inline">全部</span>
-    <span class="ug-chip__num">{{ grad.size }}</span>
-  </button>
+<nav class="ug-jump" aria-label="Jump to class year">
   {% for y in years %}
     {% assign group = grad | where: "cohort", y %}
-    <button type="button" class="ug-chip" data-filter="{{ y }}">
-      <span class="i18n-en i18n-inline">{{ y }}</span><span class="i18n-zh i18n-inline">{{ y }} 届</span>
+    <a class="ug-chip" href="#cohort-{{ y }}">
+      <span class="i18n-en i18n-inline">Class of {{ y }}</span><span class="i18n-zh i18n-inline">{{ y }} 届</span>
       <span class="ug-chip__num">{{ group.size }}</span>
-    </button>
+    </a>
   {% endfor %}
-</div>
+</nav>
 
-<p class="ug-count">
-  <span class="i18n-en i18n-inline">Showing <b data-ug-count>{{ grad.size }}</b> of {{ grad.size }}</span>
-  <span class="i18n-zh i18n-inline">显示 <b data-ug-count>{{ grad.size }}</b> / 共 {{ grad.size }} 人</span>
-</p>
-
-<div class="grid grid--4 ug-grid" id="ug-grid">
-  {% for p in grad %}
-    {% include ug-card.html p=p %}
+<div class="ug-timeline">
+  {% for y in years %}
+    {% assign group = grad | where: "cohort", y %}
+    <section class="ug-group" id="cohort-{{ y }}">
+      <h3 class="ug-group__title">
+        <span class="i18n-en">Class of {{ y }}</span><span class="i18n-zh">{{ y }} 届</span>
+        <span class="ug-group__count">{{ group.size }}</span>
+      </h3>
+      <div class="grid grid--4 ug-grid">
+        {% for p in group %}
+          {% include ug-card.html p=p %}
+        {% endfor %}
+      </div>
+    </section>
   {% endfor %}
 </div>
 

@@ -5,7 +5,8 @@
 (function () {
   'use strict';
 
-  var STORE_KEY = 'qk-lang';
+  // v2：默认英文。旧键（自动按浏览器语言保存）不再读取，避免老访客被锁定为中文。
+  var STORE_KEY = 'qk-lang-v2';
 
   /* ---------- i18n 语言切换 ---------- */
   function getLang() {
@@ -13,8 +14,8 @@
       var saved = localStorage.getItem(STORE_KEY);
       if (saved === 'en' || saved === 'zh') return saved;
     } catch (e) {}
-    var nav = (navigator.language || '').toLowerCase();
-    return nav.indexOf('zh') === 0 ? 'zh' : 'en';
+    // 默认英文；用户手动切换后记住选择
+    return 'en';
   }
 
   /* 按点分路径访问嵌套字典：dict["nav.home"] → dict.nav.home */
@@ -325,44 +326,6 @@
     });
   }
 
-  /* ---------- 本科生名录筛选 ---------- */
-  function bindUgFilter() {
-    var bar = document.getElementById('ug-filter');
-    var grid = document.getElementById('ug-grid');
-    if (!bar || !grid) return;
-    var chips = bar.querySelectorAll('.ug-chip');
-    var cards = grid.querySelectorAll('.ug-card[data-cohort]');
-    var counters = document.querySelectorAll('[data-ug-count]');
-
-    function apply(filter, animate) {
-      var shown = 0;
-      Array.prototype.forEach.call(cards, function (card) {
-        var hit = filter === 'all' || card.getAttribute('data-cohort') === filter;
-        card.classList.toggle('is-hidden', !hit);
-        if (hit) {
-          shown += 1;
-          if (animate) card.classList.add('revealed');
-        }
-      });
-      Array.prototype.forEach.call(chips, function (chip) {
-        var active = chip.getAttribute('data-filter') === filter;
-        chip.classList.toggle('is-active', active);
-        chip.setAttribute('aria-pressed', active ? 'true' : 'false');
-      });
-      Array.prototype.forEach.call(counters, function (el) {
-        el.textContent = shown;
-      });
-    }
-
-    Array.prototype.forEach.call(chips, function (chip) {
-      chip.addEventListener('click', function () {
-        apply(chip.getAttribute('data-filter'), true);
-      });
-    });
-
-    apply('all', false);
-  }
-
   /* ---------- 滚动显现 ---------- */
   function bindReveal() {
     if (!('IntersectionObserver' in window)) return;
@@ -393,7 +356,6 @@
     bindCopyButtons();
     bindContactForm();
     bindStudentDialogs();
-    bindUgFilter();
     bindReveal();
   });
 })();
