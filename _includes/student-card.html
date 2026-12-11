@@ -6,7 +6,10 @@
       {{ include.member.name | slice: 0, 1 }}
     {% endif %}
   </div>
-  <h3>{{ include.member.name }}</h3>
+  <h3>
+    <span class="i18n-en">{{ include.member.name }}{% if include.member.name_en %}<span class="member-name-en">({{ include.member.name_en }})</span>{% endif %}</span>
+    <span class="i18n-zh">{{ include.member.name }}</span>
+  </h3>
   <div class="student-card__meta">
     {{ include.member.cohort }}{% if include.member.status == 'current' %} &middot; <span data-i18n="students.current">Current</span>{% endif %}
   </div>

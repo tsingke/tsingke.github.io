@@ -9,6 +9,7 @@
 
 graduate_students:
   - name: "付开通"
+    name_en: "Kaitong Fu"
     cohort: "2024级"
     status: current
     photo: "/images/students/fukaitong.jpg"
@@ -19,6 +20,7 @@ graduate_students:
     awards: []
 
   - name: "董星辰"
+    name_en: "Xingchen Dong"
     cohort: "2024级"
     status: current
     photo: "/images/students/dongxingchen.jpg"
@@ -29,6 +31,7 @@ graduate_students:
     awards: []
 
   - name: "王晓林"
+    name_en: "Xiaolin Wang"
     cohort: "2024级"
     status: current
     photo: "/images/students/wangxiaolin.jpg"
@@ -39,6 +42,7 @@ graduate_students:
     awards: []
 
   - name: "周光辉"
+    name_en: "Guanghui Zhou"
     cohort: "2024级"
     status: current
     photo: "/images/students/zhouguanghui.jpg"
@@ -49,6 +53,7 @@ graduate_students:
     awards: []
 
   - name: "吕凌宇"
+    name_en: "Lingyu Lyu"
     cohort: "2025级"
     status: current
     photo: "/images/students/lvlingyu.jpg"
@@ -59,6 +64,7 @@ graduate_students:
     awards: []
 
   - name: "王娜"
+    name_en: "Na Wang"
     cohort: "2025级"
     status: current
     photo: "/images/students/wangna.jpg"
@@ -69,6 +75,7 @@ graduate_students:
     awards: []
 
   - name: "张胜男"
+    name_en: "Shengnan Zhang"
     cohort: "2025级"
     status: current
     photo: "/images/students/zhangshengnan.jpg"
@@ -79,61 +86,73 @@ graduate_students:
     awards: []
 
   - name: "高昊"
+    name_en: "Hao Gao"
     cohort: "2021级"
     status: alumni
     photo: "/images/students/gaohao.jpg"
 
   - name: "卜降龙"
+    name_en: "Xianglong Bu"
     cohort: "2021级"
     status: alumni
     photo: "/images/students/buxianglong.jpg"
 
   - name: "李娜"
+    name_en: "Na Li"
     cohort: "2022级"
     status: alumni
     photo: "/images/students/lina.jpg"
 
   - name: "刘晓玉"
+    name_en: "Xiaoyu Liu"
     cohort: "2022级"
     status: alumni
     photo: "/images/students/liuxiaoyu.jpg"
 
   - name: "藤家艺"
+    name_en: "Jiayi Teng"
     cohort: "2022级"
     status: alumni
     photo: "/images/students/tengjiayi.jpg"
 
   - name: "郗红彤"
+    name_en: "Hongtong Xi"
     cohort: "2022级"
     status: alumni
     photo: "/images/students/xihongtong.jpg"
 
   - name: "张慧霞"
+    name_en: "Huixia Zhang"
     cohort: "2022级"
     status: alumni
     photo: "/images/students/zhanghuixia.jpg"
 
   - name: "张华伟"
+    name_en: "Huawei Zhang"
     cohort: "2023级"
     status: alumni
     photo: "/images/students/zhanghuawei.jpg"
 
   - name: "陈文良"
+    name_en: "Wenliang Chen"
     cohort: "2023级"
     status: alumni
     photo: "/images/students/chenwenliang.jpg"
 
   - name: "李聪琳"
+    name_en: "Conglin Li"
     cohort: "2023级"
     status: alumni
     photo: "/images/students/liconglin.jpg"
 
   - name: "庞树钊"
+    name_en: "Shuzhao Pang"
     cohort: "2023级"
     status: alumni
     photo: "/images/students/pangshuzhao.jpg"
 
   - name: "尹鑫"
+    name_en: "Xin Yin"
     cohort: "2023级"
     status: alumni
     photo: "/images/students/yinxin.jpg"
