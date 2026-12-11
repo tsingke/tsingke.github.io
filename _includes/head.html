@@ -10,17 +10,22 @@
   document.documentElement.className = document.documentElement.className.replace(/\bno-js\b/g, '') + ' js ';
 </script>
 <script>
-  /* FOUC 预防：语言固定英文（不读浏览器语言/本地缓存），主题尽早设置 */
+  /* FOUC 预防：默认英文；读取用户手动切换过的语言；主题尽早设置 */
   (function () {
+    var lang = 'en';
     try {
-      document.documentElement.setAttribute('data-lang', 'en');
+      var saved = localStorage.getItem('qk-lang-v3');
+      if (saved === 'zh' || saved === 'en') lang = saved;
+    } catch (e) {}
+    document.documentElement.setAttribute('data-lang', lang);
+    try {
       var t = localStorage.getItem('qk-theme');
       if (t !== 'dark' && t !== 'light') {
         t = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
       }
       document.documentElement.setAttribute('data-theme', t);
     } catch (e) {
-      document.documentElement.setAttribute('data-lang', 'en');
+      document.documentElement.setAttribute('data-lang', lang);
     }
   })();
 </script>

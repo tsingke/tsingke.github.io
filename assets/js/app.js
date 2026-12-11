@@ -6,9 +6,13 @@
   'use strict';
 
   /* ---------- i18n 语言切换 ---------- */
-  // 页面始终以英文初始化，不读取也不保存语言偏好；
-  // 语言按钮只切换当前页面，刷新或跳转后回到英文默认。
+  // 默认英文；用户手动切换后记住选择（跨页面保持）。不按浏览器语言自动判断。
+  var LANG_KEY = 'qk-lang-v3';
   function getLang() {
+    try {
+      var saved = localStorage.getItem(LANG_KEY);
+      if (saved === 'en' || saved === 'zh') return saved;
+    } catch (e) {}
     return 'en';
   }
 
@@ -40,6 +44,7 @@
     Array.prototype.forEach.call(toggles, function (b) {
       b.textContent = lang === 'zh' ? 'EN' : '中文';
     });
+    try { localStorage.setItem(LANG_KEY, lang); } catch (e) {}
   }
 
   /* ---------- 主题切换（黑白模式）---------- */
