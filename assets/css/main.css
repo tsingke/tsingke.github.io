@@ -469,23 +469,43 @@ hr { border: 0; border-top: 1px solid var(--c-border); margin: var(--s-12) 0; }
 
 /* 导航收进汉堡菜单：窗口放不下全部菜单项时提前切换 */
 @media (max-width: 1200px) {
-  .nav-toggle { display: flex; margin-left: auto; }
+  .nav-toggle { display: flex; margin-left: auto; border-radius: var(--r-md); }
+  .nav-toggle.open { background: var(--c-bg-tint); }
   .site-nav__menu {
-    position: absolute; top: var(--nav-height); left: 0; right: 0;
-    flex-direction: column; align-items: stretch; margin-left: 0;
-    background: #fff; border-bottom: 1px solid var(--c-border);
-    box-shadow: var(--shadow-lg);
-    padding: var(--s-3) calc(var(--container-pad) - var(--s-2));
+    position: absolute; top: calc(var(--nav-height) - 2px);
+    left: var(--s-4); right: var(--s-4); margin-left: 0;
+    flex-direction: column; align-items: stretch;
+    padding: var(--s-2);
+    border: 1px solid rgba(226, 232, 240, .8);
+    border-radius: var(--r-xl);
+    background: rgba(255, 255, 255, .78);
+    -webkit-backdrop-filter: saturate(180%) blur(20px);
+    backdrop-filter: saturate(180%) blur(20px);
+    box-shadow: 0 18px 40px -18px rgba(15, 23, 42, .38);
+    max-height: calc(100vh - var(--nav-height) - var(--s-6));
+    overflow-y: auto;
     display: none;
   }
+  html[data-theme="dark"] .site-nav__menu {
+    background: rgba(11, 18, 32, .8);
+    border-color: rgba(51, 65, 85, .75);
+  }
   .site-nav__menu.open { display: flex; }
-  .site-nav__links { flex-direction: column; align-items: stretch; gap: 0; }
-  .site-nav__menu a { padding: var(--s-3) var(--s-2); border-radius: var(--r-md); }
+  .site-nav__links {
+    display: grid; grid-template-columns: 1fr 1fr;
+    align-items: stretch; gap: 2px;
+  }
+  .site-nav__menu a {
+    display: flex; align-items: center;
+    padding: var(--s-3) var(--s-3);
+    border-radius: var(--r-md);
+    text-align: left;
+  }
   .site-nav__menu a::after { display: none; }
   .site-nav__controls {
-    margin: var(--s-2) 0 0; padding: var(--s-3) 0 0;
+    margin: var(--s-2) 0 0; padding: var(--s-3) var(--s-2) 0;
     border-left: 0; border-top: 1px solid var(--c-border);
-    justify-content: flex-end;
+    justify-content: flex-end; gap: var(--s-3);
   }
 }
 
@@ -1027,7 +1047,6 @@ body.modal-open { overflow: hidden; }
 
 /* ---------- 黑暗模式适配 ---------- */
 html[data-theme="dark"] .site-nav { background: rgba(11,18,32,.85); }
-html[data-theme="dark"] .site-nav__menu { background: var(--c-bg); }
 html[data-theme="dark"] .site-nav__menu a { color: var(--c-text-2); }
 html[data-theme="dark"] .site-nav__menu a:hover,
 html[data-theme="dark"] .site-nav__menu a.active { color: var(--c-primary); background: var(--c-bg-tint); }
