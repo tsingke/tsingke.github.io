@@ -119,6 +119,7 @@ en:
   footer:
     quick_links: "Quick Links"
     contact: "Contact"
+    address: "Address"
     rights: "All rights reserved."
     built: "Built with"
 
@@ -243,6 +244,7 @@ zh:
   footer:
     quick_links: "快速链接"
     contact: "联系方式"
+    address: "地址"
     rights: "版权所有"
     built: "由"
 

@@ -1131,3 +1131,25 @@ html[data-theme="dark"] .cta-banner .btn--light { color: var(--c-primary); }
   .pub-card__media img { width: 100%; height: auto; object-fit: contain; }
   .pub-card__body { padding: var(--s-5); }
 }
+
+/* ---------- 页脚：移动端匀称排版 ---------- */
+@media (max-width: 640px) {
+  .site-footer { padding: var(--s-12) 0 var(--s-6); margin-top: var(--s-16); }
+  .site-footer__grid { grid-template-columns: 1fr; gap: 0; }
+  .footer-col { padding: var(--s-6) 0; border-top: 1px solid rgba(148, 163, 184, .12); }
+  .footer-col--brand { padding-top: 0; border-top: 0; text-align: center; }
+  .site-footer .footer-brand { justify-content: center; }
+  .footer-col--brand p { max-width: 320px; margin-left: auto; margin-right: auto; }
+  .socials { justify-content: center; }
+  .footer-col h4 { margin-bottom: var(--s-3); }
+  .footer-col--links ul {
+    display: grid; grid-template-columns: 1fr 1fr;
+    gap: var(--s-2) var(--s-5);
+  }
+  .footer-col--links li { margin-bottom: 0; }
+  .footer-col--links a { display: inline-flex; padding: 2px 0; }
+  .site-footer__bottom {
+    margin-top: var(--s-6); padding-top: var(--s-4);
+    flex-direction: column; align-items: center; text-align: center; gap: var(--s-1);
+  }
+}

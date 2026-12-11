@@ -2,7 +2,7 @@
 <footer class="site-footer">
   <div class="container">
     <div class="site-footer__grid">
-      <div>
+      <div class="footer-col footer-col--brand">
         <div class="footer-brand"><span class="brand-dot"></span>{{ site.title }}</div>
         <p style="font-size: var(--fs-sm); margin-bottom: var(--s-6);">{{ site.author.bio }}</p>
         <div class="socials">
@@ -18,7 +18,7 @@
           <a href="{{ base_path }}/feed.xml" aria-label="RSS"><svg class="icon"><use href="#i-rss"/></svg></a>
         </div>
       </div>
-      <div>
+      <div class="footer-col footer-col--links">
         <h4 data-i18n="footer.quick_links">Quick Links</h4>
         <ul>
           {% for link in site.data.navigation.main %}
@@ -26,7 +26,7 @@
           {% endfor %}
         </ul>
       </div>
-      <div>
+      <div class="footer-col footer-col--contact">
         <h4 data-i18n="footer.contact">Contact</h4>
         <ul>
           <li><a href="mailto:{{ site.author.email }}">{{ site.author.email }}</a></li>
@@ -34,8 +34,8 @@
           <li>{{ site.author.location }}</li>
         </ul>
       </div>
-      <div>
-        <h4>Address</h4>
+      <div class="footer-col footer-col--address">
+        <h4 data-i18n="footer.address">Address</h4>
         <ul>
           <li>School of Computer Science and Artificial Intelligence, Shandong Normal University</li>
           <li>No.1 University Road, Changqing District, Jinan, Shandong 250358, China</li>
