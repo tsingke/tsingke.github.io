@@ -8,7 +8,7 @@ subtitle: "Courses across undergraduate, graduate, and doctoral levels, together
 {% include base_path %}
 
 <h2 class="pub-section-title" data-i18n="teaching.courses">Courses</h2>
-<div class="grid grid--2" style="margin-bottom: var(--s-12);">
+<div class="grid grid--3" style="margin-bottom: var(--s-12);">
   {% for post in site.teaching %}
     {% unless post.type == 'Supervision' %}
       {% include teaching-card.html post=post %}

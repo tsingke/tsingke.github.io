@@ -1,19 +1,17 @@
 {% include base_path %}
 <article class="teaching-card">
-  {% if include.post.image %}
-  <div class="teaching-card__thumb"><img src="{{ base_path }}{{ include.post.image }}" alt="{{ include.post.title }}" loading="lazy"></div>
-  {% else %}
-  <div class="icon-tile">
-    <svg class="icon"><use href="#i-{{ include.post.icon | default: 'chalkboard' }}"/></svg>
-  </div>
-  {% endif %}
-  <div style="min-width:0;">
+  <a class="teaching-card__media" href="{{ include.post.url }}" aria-hidden="true" tabindex="-1">
+    {% if include.post.image %}
+      <img src="{{ base_path }}{{ include.post.image }}" alt="" loading="lazy">
+    {% else %}
+      <span class="teaching-card__icon"><svg class="icon"><use href="#i-{{ include.post.icon | default: 'chalkboard' }}"/></svg></span>
+    {% endif %}
+  </a>
+  <div class="teaching-card__body">
     {% if include.post.type %}<span class="type-badge">{{ include.post.type }}</span>{% endif %}
     <h3><a href="{{ include.post.url }}">{{ include.post.title }}</a></h3>
     {% if include.post.overview %}
-      <p style="margin-top: var(--s-2);">{{ include.post.overview | truncatewords: 30 }}</p>
-    {% else %}
-      <p style="margin-top: var(--s-2);">{{ include.post.venue }}</p>
+      <p>{{ include.post.overview | strip_html | strip_newlines | truncatewords: 24 }}</p>
     {% endif %}
   </div>
 </article>
