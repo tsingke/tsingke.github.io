@@ -21,3 +21,7 @@ package-lock.json
 
 # Ignore files created by MacOS
 .DS_Store
+
+# 临时预览产物
+.playwright-mcp/
+/*.png
