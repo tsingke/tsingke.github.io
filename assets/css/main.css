@@ -1106,3 +1106,15 @@ html[data-theme="dark"] .cta-banner .btn--light { color: var(--c-primary); }
   .hero h1, .hero .hero__role, .hero .hero__tagline { color: var(--c-text); }
   body { font-size: 12px; }
 }
+
+/* ---------- 首页论文卡片：移动端模块化（置于末尾以确保覆盖） ---------- */
+@media (max-width: 1024px) {
+  .pub-card__media { width: 150px; }
+  .pub-card__body { padding: var(--s-4) var(--s-4) var(--s-4) 0; }
+}
+@media (max-width: 640px) {
+  .pub-card { flex-direction: column; }
+  .pub-card__media { width: 100%; }
+  .pub-card__media img { width: 100%; height: auto; object-fit: contain; }
+  .pub-card__body { padding: var(--s-5); }
+}
