@@ -35,7 +35,7 @@ hr { border: 0; border-top: 1px solid var(--c-border); margin: var(--s-12) 0; }
 /* ---------- Layout primitives ---------- */
 .container { width: 100%; max-width: var(--container); margin: 0 auto; padding: 0 var(--container-pad); }
 
-.section { padding: var(--s-20) 0; }
+.section { padding-top: var(--s-20); padding-bottom: var(--s-20); }
 .section--alt { background: var(--c-bg-alt); }
 .section--tint { background: var(--c-bg-tint); }
 
@@ -65,14 +65,24 @@ hr { border: 0; border-top: 1px solid var(--c-border); margin: var(--s-12) 0; }
   -webkit-backdrop-filter: saturate(180%) blur(12px);
   border-bottom: 1px solid var(--c-border);
 }
-.site-nav__inner { display: flex; align-items: center; justify-content: space-between; height: var(--nav-height); }
-.site-nav__brand { display: flex; align-items: center; gap: var(--s-3); font-weight: var(--fw-extra); font-size: var(--fs-lg); color: var(--c-text); }
+.site-nav__inner { display: flex; align-items: center; height: var(--nav-height); }
+.site-nav__brand {
+  display: flex; align-items: center; gap: var(--s-3);
+  flex: 0 0 auto; white-space: nowrap;
+  font-weight: var(--fw-extra); font-size: var(--fs-lg); color: var(--c-text);
+}
 .site-nav__brand .brand-dot { width: 10px; height: 10px; border-radius: 50%; background: var(--c-gradient); box-shadow: var(--shadow-glow); }
-.site-nav__menu { display: flex; align-items: center; gap: var(--s-1); }
+.site-nav__menu { display: flex; align-items: center; margin-left: auto; }
+.site-nav__links { display: flex; align-items: center; gap: var(--s-1); }
+.site-nav__controls {
+  display: flex; align-items: center; gap: var(--s-2);
+  margin-left: var(--s-4); padding-left: var(--s-4);
+  border-left: 1px solid var(--c-border);
+}
 .site-nav__menu a {
-  display: block; padding: var(--s-2) var(--s-4);
+  display: block; padding: var(--s-2) var(--s-3);
   color: var(--c-text-2); font-weight: var(--fw-med); font-size: var(--fs-sm);
-  border-radius: var(--r-md); transition: all .2s ease;
+  border-radius: var(--r-md); transition: all .2s ease; white-space: nowrap;
 }
 .site-nav__menu a:hover { color: var(--c-primary); background: var(--c-bg-tint); }
 .site-nav__menu a.active { color: var(--c-primary); background: var(--c-bg-tint); }
@@ -371,22 +381,33 @@ hr { border: 0; border-top: 1px solid var(--c-border); margin: var(--s-12) 0; }
   .hero__profile { gap: var(--s-8); }
 }
 
-@media (max-width: 900px) {
-  .nav-toggle { display: flex; }
+/* 导航收进汉堡菜单：窗口放不下全部菜单项时提前切换 */
+@media (max-width: 1080px) {
+  .nav-toggle { display: flex; margin-left: auto; }
   .site-nav__menu {
     position: absolute; top: var(--nav-height); left: 0; right: 0;
-    flex-direction: column; align-items: stretch; gap: 0;
+    flex-direction: column; align-items: stretch; margin-left: 0;
     background: #fff; border-bottom: 1px solid var(--c-border);
     box-shadow: var(--shadow-lg); padding: var(--s-3);
     display: none;
   }
   .site-nav__menu.open { display: flex; }
+  .site-nav__links { flex-direction: column; align-items: stretch; gap: 0; }
   .site-nav__menu a { padding: var(--s-3) var(--s-4); border-radius: var(--r-md); }
+  .site-nav__menu a::after { display: none; }
+  .site-nav__controls {
+    margin: var(--s-2) 0 0; padding: var(--s-3) var(--s-2) 0;
+    border-left: 0; border-top: 1px solid var(--c-border);
+    justify-content: flex-end;
+  }
+}
+
+@media (max-width: 900px) {
   .stats { grid-template-columns: repeat(2, 1fr); gap: var(--s-3); }
 }
 
 @media (max-width: 640px) {
-  .section { padding: var(--s-12) 0; }
+  .section { padding-top: var(--s-12); padding-bottom: var(--s-12); }
   .grid--2, .grid--3 { grid-template-columns: 1fr; }
   .grid--4, .grid--5 { grid-template-columns: repeat(2, 1fr); }
   .hero { padding-top: var(--s-16); }
@@ -463,7 +484,7 @@ hr { border: 0; border-top: 1px solid var(--c-border); margin: var(--s-12) 0; }
 /* ---------- 语言切换按钮 ---------- */
 .lang-toggle {
   display: inline-flex; align-items: center; justify-content: center;
-  padding: var(--s-2) var(--s-4); margin-left: var(--s-2);
+  width: 58px; padding: var(--s-2) 0; margin-left: 0;
   font-size: var(--fs-sm); font-weight: var(--fw-semi);
   color: var(--c-primary); background: var(--c-bg-tint);
   border: 1px solid var(--c-border); border-radius: var(--r-full);
@@ -474,7 +495,7 @@ hr { border: 0; border-top: 1px solid var(--c-border); margin: var(--s-12) 0; }
 /* ---------- 导航链接下划线动画 ---------- */
 .site-nav__menu a { position: relative; }
 .site-nav__menu a::after {
-  content: ""; position: absolute; left: var(--s-4); right: var(--s-4); bottom: 4px;
+  content: ""; position: absolute; left: var(--s-3); right: var(--s-3); bottom: 4px;
   height: 2px; border-radius: 2px; background: var(--c-primary);
   transform: scaleX(0); transform-origin: left; transition: transform var(--dur-med) var(--ease-out);
 }
@@ -650,7 +671,7 @@ body.modal-open { overflow: hidden; }
 .ug-intro p { color: var(--c-text-2); font-size: var(--fs-lg); line-height: var(--lh-normal); }
 .ug-intro strong { color: var(--c-primary); font-weight: var(--fw-extra); }
 
-.ug-stats { grid-template-columns: repeat(4, 1fr); margin-top: var(--s-8); }
+.ug-stats { grid-template-columns: repeat(3, 1fr); margin-top: var(--s-8); }
 .ug-lede {
   color: var(--c-text-2); font-size: var(--fs-sm);
   margin: calc(-1 * var(--s-2)) 0 var(--s-6); max-width: 760px;
@@ -751,9 +772,6 @@ body.modal-open { overflow: hidden; }
 @media (max-width: 900px) {
   .ug-stats { grid-template-columns: repeat(2, 1fr); }
 }
-@media (max-width: 1080px) {
-  .site-nav__menu a { padding-left: var(--s-3); padding-right: var(--s-3); }
-}
 @media (max-width: 640px) {
   .ug-cta { flex-direction: column; align-items: flex-start; }
   .ug-timeline { padding-left: var(--s-5); margin-left: 4px; }
@@ -772,7 +790,7 @@ body.modal-open { overflow: hidden; }
 /* ---------- 主题切换按钮 ---------- */
 .theme-toggle {
   display: inline-flex; align-items: center; justify-content: center;
-  width: 38px; height: 38px; margin-left: var(--s-2);
+  width: 38px; height: 38px; margin-left: 0;
   border: 1px solid var(--c-border); background: var(--c-bg-alt);
   border-radius: 50%; cursor: pointer; color: var(--c-text-2);
   transition: all .2s var(--ease-out);

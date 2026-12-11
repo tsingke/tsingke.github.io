@@ -9,47 +9,30 @@ redirect_from:
 {% include base_path %}
 
 {% assign ug = site.data.undergraduates %}
-{% assign cur = ug | where: "status", "current" %}
-{% assign grad = ug | where: "status", "graduated" %}
-{% assign years = grad | map: "cohort" | uniq | sort | reverse %}
+{% assign years = ug | map: "cohort" | uniq | sort | reverse %}
 
 <div class="ug-intro">
   <div class="i18n-en">
-    <p>Since 2018 I have supervised <strong>{{ grad.size }}</strong> undergraduate theses at Shandong Normal University. The topics span swarm intelligence, evolutionary computation, and their applications — from algorithm design and benchmarking to engineering problems such as path planning, image segmentation, and bioinformatics. Many of these projects grew into conference papers, patents, or continued research in graduate school.</p>
+    <p>Since 2018 I have supervised <strong>{{ ug.size }}</strong> undergraduate theses at Shandong Normal University. The topics span swarm intelligence, evolutionary computation, and their applications — from algorithm design and benchmarking to engineering problems such as path planning, image segmentation, and bioinformatics. Many of these projects grew into conference papers, patents, or continued research in graduate school.</p>
   </div>
   <div class="i18n-zh">
-    <p>自 2018 年起，我在山东师范大学累计指导本科毕业论文 <strong>{{ grad.size }}</strong> 篇，选题覆盖群体智能、演化计算及其应用——从算法设计与基准测试，到路径规划、图像分割、生物信息等工程问题。不少工作后续发展为学术论文、专利，或延续为研究生阶段的研究方向。</p>
+    <p>自 2018 年起，我在山东师范大学累计指导本科毕业论文 <strong>{{ ug.size }}</strong> 篇，选题覆盖群体智能、演化计算及其应用——从算法设计与基准测试，到路径规划、图像分割、生物信息等工程问题。不少工作后续发展为学术论文、专利，或延续为研究生阶段的研究方向。</p>
   </div>
 </div>
 
 <div class="stats ug-stats">
   <div class="stat">
     <div class="stat__num">{{ ug.size }}</div>
-    <div class="stat__label"><span class="i18n-en">Undergraduates</span><span class="i18n-zh">指导本科生</span></div>
+    <div class="stat__label"><span class="i18n-en">Undergraduate Graduates</span><span class="i18n-zh">本科毕业生</span></div>
   </div>
   <div class="stat">
-    <div class="stat__num">{{ grad.size }}</div>
+    <div class="stat__num">{{ ug.size }}</div>
     <div class="stat__label"><span class="i18n-en">Theses Supervised</span><span class="i18n-zh">指导毕业论文</span></div>
-  </div>
-  <div class="stat">
-    <div class="stat__num">{{ cur.size }}</div>
-    <div class="stat__label"><span class="i18n-en">Current Students</span><span class="i18n-zh">在读本科生</span></div>
   </div>
   <div class="stat">
     <div class="stat__num">{{ years.size }}</div>
     <div class="stat__label"><span class="i18n-en">Graduating Classes</span><span class="i18n-zh">覆盖届别</span></div>
   </div>
-</div>
-
-<h2 class="pub-section-title" style="margin-top: var(--s-16);"><span class="i18n-en">Current Undergraduates</span><span class="i18n-zh">在读本科生</span></h2>
-<p class="ug-lede">
-  <span class="i18n-en">Students currently working with the group.</span>
-  <span class="i18n-zh">目前正在课题组参与学习和研究的本科生。</span>
-</p>
-<div class="grid grid--5 ug-grid">
-  {% for p in cur %}
-    {% include ug-card.html p=p %}
-  {% endfor %}
 </div>
 
 <h2 class="pub-section-title" style="margin-top: var(--s-16);"><span class="i18n-en">Graduation Theses</span><span class="i18n-zh">毕业论文指导</span></h2>
@@ -60,7 +43,7 @@ redirect_from:
 
 <nav class="ug-jump" aria-label="Jump to class year">
   {% for y in years %}
-    {% assign group = grad | where: "cohort", y %}
+    {% assign group = ug | where: "cohort", y %}
     <a class="ug-chip" href="#cohort-{{ y }}">
       <span class="i18n-en i18n-inline">Class of {{ y }}</span><span class="i18n-zh i18n-inline">{{ y }} 届</span>
       <span class="ug-chip__num">{{ group.size }}</span>
@@ -70,7 +53,7 @@ redirect_from:
 
 <div class="ug-timeline">
   {% for y in years %}
-    {% assign group = grad | where: "cohort", y %}
+    {% assign group = ug | where: "cohort", y %}
     <section class="ug-group" id="cohort-{{ y }}">
       <h3 class="ug-group__title">
         <span class="i18n-en">Class of {{ y }}</span><span class="i18n-zh">{{ y }} 届</span>

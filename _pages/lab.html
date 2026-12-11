@@ -52,7 +52,7 @@ redirect_from:
 <h3 class="pub-section-title" style="font-size: var(--fs-base); margin: var(--s-12) 0 var(--s-4);"><span class="i18n-en">Undergraduate Students</span><span class="i18n-zh">本科生培养</span></h3>
 {% assign ug = site.data.undergraduates %}
 {% assign ug_grad = ug | where: "status", "graduated" %}
-{% assign ug_cur = ug | where: "status", "current" %}
+{% assign ug_years = ug | map: "cohort" | uniq %}
 <article class="card ug-teaser">
   <div class="ug-teaser__body">
     <h3><span class="i18n-en">Theses, competitions and undergraduate research</span><span class="i18n-zh">毕业论文 · 学科竞赛 · 科研训练</span></h3>
@@ -66,9 +66,9 @@ redirect_from:
     </a>
   </div>
   <div class="ug-teaser__stats">
-    <div class="ug-teaser__stat"><b>{{ ug.size }}</b><span class="ug-teaser__label"><span class="i18n-en i18n-inline">Undergraduates</span><span class="i18n-zh i18n-inline">指导本科生</span></span></div>
+    <div class="ug-teaser__stat"><b>{{ ug.size }}</b><span class="ug-teaser__label"><span class="i18n-en i18n-inline">Graduates</span><span class="i18n-zh i18n-inline">本科毕业生</span></span></div>
     <div class="ug-teaser__stat"><b>{{ ug_grad.size }}</b><span class="ug-teaser__label"><span class="i18n-en i18n-inline">Theses</span><span class="i18n-zh i18n-inline">毕业论文</span></span></div>
-    <div class="ug-teaser__stat"><b>{{ ug_cur.size }}</b><span class="ug-teaser__label"><span class="i18n-en i18n-inline">Current</span><span class="i18n-zh i18n-inline">在读</span></span></div>
+    <div class="ug-teaser__stat"><b>{{ ug_years.size }}</b><span class="ug-teaser__label"><span class="i18n-en i18n-inline">Classes</span><span class="i18n-zh i18n-inline">覆盖届别</span></span></div>
   </div>
 </article>
 
