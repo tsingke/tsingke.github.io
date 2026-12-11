@@ -1,6 +1,7 @@
 # 团队成员数据（Students 子页）
 # graduate_students: 研究生
 #   name 姓名 / name_en 英文名 / cohort 年级 / hometown 籍贯 / contact 联系方式
+#   photo 头像（相对站点根目录，对应 images/students/）
 #   interests 研究兴趣[数组] / papers 发表论文[数组] / awards 获得奖励[数组]
 #   status: current(在读) 或 alumni(已毕业，可加 alumni_to 去向)
 # undergraduate: 本科生（thesis 毕业设计 / competition 竞赛 / research 科研）
@@ -10,6 +11,7 @@ graduate_students:
   - name: "付开通"
     cohort: "2024级"
     status: current
+    photo: "/images/students/fukaitong.jpg"
     interests: ["群体智能", "复杂优化方法"]
     hometown: "山东济宁"
     contact: ""
@@ -19,15 +21,17 @@ graduate_students:
   - name: "董星辰"
     cohort: "2024级"
     status: current
+    photo: "/images/students/dongxingchen.jpg"
     interests: ["深度学习与多序列分析"]
     hometown: "山东滕州"
     contact: ""
     papers: []
     awards: []
 
-  - name: "王晓琳"
+  - name: "王晓林"
     cohort: "2024级"
     status: current
+    photo: "/images/students/wangxiaolin.jpg"
     interests: ["智能优化与教育大数据"]
     hometown: "山东平阴"
     contact: ""
@@ -37,6 +41,7 @@ graduate_students:
   - name: "周光辉"
     cohort: "2024级"
     status: current
+    photo: "/images/students/zhouguanghui.jpg"
     interests: ["大规模全局优化"]
     hometown: "山东德州"
     contact: ""
@@ -46,6 +51,7 @@ graduate_students:
   - name: "吕凌宇"
     cohort: "2025级"
     status: current
+    photo: "/images/students/lvlingyu.jpg"
     interests: ["学习型稀疏智能优化"]
     hometown: "河南安阳"
     contact: ""
@@ -55,6 +61,7 @@ graduate_students:
   - name: "王娜"
     cohort: "2025级"
     status: current
+    photo: "/images/students/wangna.jpg"
     interests: ["演化计算", "流形学习优化"]
     hometown: "山东临沂"
     contact: ""
@@ -64,6 +71,7 @@ graduate_students:
   - name: "张胜男"
     cohort: "2025级"
     status: current
+    photo: "/images/students/zhangshengnan.jpg"
     interests: ["演化计算", "复杂多目标优化"]
     hometown: "山东临沂"
     contact: ""
@@ -73,50 +81,62 @@ graduate_students:
   - name: "高昊"
     cohort: "2021级"
     status: alumni
+    photo: "/images/students/gaohao.jpg"
 
   - name: "卜降龙"
     cohort: "2021级"
     status: alumni
+    photo: "/images/students/buxianglong.jpg"
 
   - name: "李娜"
     cohort: "2022级"
     status: alumni
+    photo: "/images/students/lina.jpg"
 
   - name: "刘晓玉"
     cohort: "2022级"
     status: alumni
+    photo: "/images/students/liuxiaoyu.jpg"
 
-  - name: "滕家艺"
+  - name: "藤家艺"
     cohort: "2022级"
     status: alumni
+    photo: "/images/students/tengjiayi.jpg"
 
   - name: "郗红彤"
     cohort: "2022级"
     status: alumni
+    photo: "/images/students/xihongtong.jpg"
 
   - name: "张慧霞"
     cohort: "2022级"
     status: alumni
+    photo: "/images/students/zhanghuixia.jpg"
 
   - name: "张华伟"
     cohort: "2023级"
     status: alumni
+    photo: "/images/students/zhanghuawei.jpg"
 
   - name: "陈文良"
     cohort: "2023级"
     status: alumni
+    photo: "/images/students/chenwenliang.jpg"
 
   - name: "李聪琳"
     cohort: "2023级"
     status: alumni
+    photo: "/images/students/liconglin.jpg"
 
   - name: "庞树钊"
     cohort: "2023级"
     status: alumni
+    photo: "/images/students/pangshuzhao.jpg"
 
   - name: "尹鑫"
     cohort: "2023级"
     status: alumni
+    photo: "/images/students/yinxin.jpg"
 
 undergraduate:
   thesis:
