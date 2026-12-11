@@ -11,6 +11,10 @@
     <div class="hero__profile">
       <div class="hero__photo">
         <img src="{{ base_path }}/images/photo-portrait.jpg" alt="{{ site.author.name }}">
+        <a class="hero__photo-cv" href="{{ base_path }}/cv/" aria-label="View curriculum vitae">
+          <svg class="icon"><use href="#i-file-text"/></svg>
+          <span class="i18n-en i18n-inline">CV</span><span class="i18n-zh i18n-inline">简历</span>
+        </a>
       </div>
       <div class="hero__info">
         <h1>{{ site.author.name }}</h1>
