@@ -1,0 +1,177 @@
+- generic [active] [ref=e1]:
+  - banner [ref=e2]:
+    - generic [ref=e3]:
+      - link "Qingke Zhang" [ref=e4] [cursor=pointer]:
+        - /url: https://tsingke.github.io/
+        - text: Qingke Zhang
+      - navigation "Main navigation" [ref=e6]:
+        - generic [ref=e7]:
+          - link "Home" [ref=e8] [cursor=pointer]:
+            - /url: https://tsingke.github.io/
+          - link "Research" [ref=e9] [cursor=pointer]:
+            - /url: https://tsingke.github.io/research/
+          - link "Publications" [ref=e10] [cursor=pointer]:
+            - /url: https://tsingke.github.io/publications/
+          - link "Teaching" [ref=e11] [cursor=pointer]:
+            - /url: https://tsingke.github.io/teaching/
+          - link "Team" [ref=e12] [cursor=pointer]:
+            - /url: https://tsingke.github.io/lab/
+          - link "Undergraduates" [ref=e13] [cursor=pointer]:
+            - /url: https://tsingke.github.io/undergraduates/
+          - link "Recruiting" [ref=e14] [cursor=pointer]:
+            - /url: https://tsingke.github.io/recruiting/
+          - link "Contact" [ref=e15] [cursor=pointer]:
+            - /url: https://tsingke.github.io/contact/
+        - generic [ref=e16]:
+          - button "Toggle theme" [ref=e17] [cursor=pointer]:
+            - img [ref=e18]
+          - button "Switch language" [ref=e20] [cursor=pointer]: 中文
+  - heading "Computational Intelligence (计算智能)" [level=1] [ref=e24]
+  - main [ref=e25]:
+    - article [ref=e27]:
+      - paragraph [ref=e28]:
+        - link "← Back" [ref=e29] [cursor=pointer]:
+          - /url: https://tsingke.github.io/teaching/
+      - generic [ref=e31]: Graduate Course
+      - generic [ref=e32]:
+        - generic [ref=e33]:
+          - img [ref=e34]
+          - generic [ref=e36]: Semester
+          - text: ": Spring"
+        - generic [ref=e37]:
+          - img [ref=e38]
+          - generic [ref=e40]: Credits
+          - text: ": 3"
+        - generic [ref=e41]:
+          - img [ref=e42]
+          - generic [ref=e44]: Location
+          - text: ": Jinan, China"
+      - generic [ref=e45]:
+        - img "Computational Intelligence (计算智能)" [ref=e47]
+        - generic [ref=e48]:
+          - generic [ref=e49]:
+            - generic [ref=e50]:
+              - img [ref=e51]
+              - text: CI
+            - generic [ref=e53]:
+              - img [ref=e54]
+              - text: 研究生
+            - generic [ref=e56]:
+              - img [ref=e57]
+              - text: "8"
+              - generic [ref=e59]: chapters
+          - paragraph [ref=e60]: A graduate course introducing the core paradigms of computational intelligence — artificial neural networks, fuzzy systems, evolutionary computation, and swarm intelligence — with emphasis on the principles behind intelligent optimization and learning algorithms and their application to real-world problems.
+      - generic [ref=e61]:
+        - generic [ref=e62]:
+          - img [ref=e64]
+          - heading "Overview" [level=2] [ref=e66]
+        - paragraph [ref=e68]: A graduate course introducing the core paradigms of computational intelligence — artificial neural networks, fuzzy systems, evolutionary computation, and swarm intelligence — with emphasis on the principles behind intelligent optimization and learning algorithms and their application to real-world problems.
+      - generic [ref=e69]:
+        - generic [ref=e70]:
+          - img [ref=e72]
+          - heading "Textbook" [level=2] [ref=e74]
+        - paragraph [ref=e76]: "Computational Intelligence: Concepts to Implementations (Eberhart & Shi)"
+      - generic [ref=e77]:
+        - generic [ref=e78]:
+          - img [ref=e80]
+          - heading "Chapter Overview" [level=2] [ref=e82]
+        - list [ref=e84]:
+          - listitem [ref=e85]:
+            - generic [ref=e86]: 第0章
+            - generic [ref=e87]: 导言课
+          - listitem [ref=e88]:
+            - generic [ref=e89]: 第1章
+            - generic [ref=e90]: 绪论
+          - listitem [ref=e91]:
+            - generic [ref=e92]: 第2章
+            - generic [ref=e93]: 计算智能基础
+          - listitem [ref=e94]:
+            - generic [ref=e95]: 第3章
+            - generic [ref=e96]: 进化计算
+          - listitem [ref=e97]:
+            - generic [ref=e98]: 第4章
+            - generic [ref=e99]: 群体智能
+          - listitem [ref=e100]:
+            - generic [ref=e101]: 第5章
+            - generic [ref=e102]: 人工神经网络
+          - listitem [ref=e103]:
+            - generic [ref=e104]: 第6章
+            - generic [ref=e105]: 模糊系统
+          - listitem [ref=e106]:
+            - generic [ref=e107]: 第7章
+            - generic [ref=e108]: 总复习与考试解读
+      - generic [ref=e109]:
+        - generic [ref=e110]:
+          - img [ref=e112]
+          - heading "Syllabus" [level=2] [ref=e114]
+        - group [ref=e115]:
+          - generic "Expand full syllabus" [ref=e116] [cursor=pointer]
+  - contentinfo [ref=e117]:
+    - generic [ref=e118]:
+      - generic [ref=e119]:
+        - generic [ref=e120]:
+          - generic [ref=e121]: Qingke Zhang
+          - paragraph [ref=e123]: Associate Professor, School of Computer Science and Artificial Intelligence, Shandong Normal University. Interested in swarm intelligence, evolutionary computation, and learning-based optimization.
+          - generic [ref=e124]:
+            - link "GitHub" [ref=e125] [cursor=pointer]:
+              - /url: https://github.com/tsingke
+              - img [ref=e126]
+            - link "ORCID" [ref=e128] [cursor=pointer]:
+              - /url: https://orcid.org/0000-0003-3960-172X
+              - img [ref=e129]
+            - link "X" [ref=e131] [cursor=pointer]:
+              - /url: https://twitter.com/QK_Zhang
+              - img [ref=e132]
+            - link "RSS" [ref=e134] [cursor=pointer]:
+              - /url: https://tsingke.github.io/feed.xml
+              - img [ref=e135]
+        - generic [ref=e137]:
+          - heading "Quick Links" [level=4] [ref=e138]
+          - list [ref=e139]:
+            - listitem [ref=e140]:
+              - link "Home" [ref=e141] [cursor=pointer]:
+                - /url: https://tsingke.github.io/
+            - listitem [ref=e142]:
+              - link "Research" [ref=e143] [cursor=pointer]:
+                - /url: https://tsingke.github.io/research/
+            - listitem [ref=e144]:
+              - link "Publications" [ref=e145] [cursor=pointer]:
+                - /url: https://tsingke.github.io/publications/
+            - listitem [ref=e146]:
+              - link "Teaching" [ref=e147] [cursor=pointer]:
+                - /url: https://tsingke.github.io/teaching/
+            - listitem [ref=e148]:
+              - link "Team" [ref=e149] [cursor=pointer]:
+                - /url: https://tsingke.github.io/lab/
+            - listitem [ref=e150]:
+              - link "Undergraduates" [ref=e151] [cursor=pointer]:
+                - /url: https://tsingke.github.io/undergraduates/
+            - listitem [ref=e152]:
+              - link "Recruiting" [ref=e153] [cursor=pointer]:
+                - /url: https://tsingke.github.io/recruiting/
+            - listitem [ref=e154]:
+              - link "Contact" [ref=e155] [cursor=pointer]:
+                - /url: https://tsingke.github.io/contact/
+        - generic [ref=e156]:
+          - heading "Contact" [level=4] [ref=e157]
+          - list [ref=e158]:
+            - listitem [ref=e159]:
+              - link "tsingke@sdnu.edu.cn" [ref=e160] [cursor=pointer]:
+                - /url: mailto:tsingke@sdnu.edu.cn
+            - listitem [ref=e161]: School of Computer Science and Artificial Intelligence, Shandong Normal University
+            - listitem [ref=e162]: Jinan, Shandong, China
+            - listitem [ref=e163]: "WeChat Official Account: @IntellExplore"
+        - generic [ref=e164]:
+          - heading "Address" [level=4] [ref=e165]
+          - list [ref=e166]:
+            - listitem [ref=e167]: School of Computer Science and Artificial Intelligence, Shandong Normal University
+            - listitem [ref=e168]: No.1 University Road, Changqing District, Jinan, Shandong 250358, China
+            - listitem [ref=e169]: 山东省济南市长清区大学路1号 山东师范大学计算机与人工智能学院 250358
+            - listitem [ref=e170]: "Office: Room 402/404, Wencong Building, Changqinghu Campus"
+      - generic [ref=e171]:
+        - generic [ref=e172]: © 2026 Qingke Zhang. All rights reserved.
+        - generic [ref=e173]:
+          - text: Built with
+          - link "Jekyll" [ref=e174] [cursor=pointer]:
+            - /url: https://jekyllrb.com
+          - text: on GitHub Pages

@@ -1,9 +1,10 @@
 ---
 layout: page
-permalink: /cv/
+permalink: /curriculum-vitae/
 title: "Curriculum Vitae"
 subtitle: "Associate Professor · Master's Supervisor · Shandong Normal University"
 redirect_from:
+  - /cv/
   - /resume
 ---
 {% include base_path %}
