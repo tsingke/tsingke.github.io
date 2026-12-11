@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="460" viewBox="0 0 720 460" role="img">
+<rect width="720" height="460" rx="12" fill="#FFFFFF"/>
+<rect x=".5" y=".5" width="719" height="459" rx="12" fill="none" stroke="#DFE6F0"/>
+<text x="24" y="32" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="17" font-weight="700" fill="#16223A">Distribution over Independent Runs</text>
+<text x="24" y="48" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11.5" fill="#93A0B8">best error per run · 30 runs per algorithm</text>
+<line x1="62" y1="68.0" x2="696" y2="68.0" stroke="#DFE6F0"/>
+<text x="54" y="72.0" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="10.5" fill="#93A0B8" text-anchor="end">10<tspan baseline-shift="super">2</tspan></text>
+<line x1="62" y1="137.2" x2="696" y2="137.2" stroke="#DFE6F0"/>
+<text x="54" y="141.2" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="10.5" fill="#93A0B8" text-anchor="end">10<tspan baseline-shift="super">0</tspan></text>
+<line x1="62" y1="206.4" x2="696" y2="206.4" stroke="#DFE6F0"/>
+<text x="54" y="210.4" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="10.5" fill="#93A0B8" text-anchor="end">10<tspan baseline-shift="super">-2</tspan></text>
+<line x1="62" y1="275.6" x2="696" y2="275.6" stroke="#DFE6F0"/>
+<text x="54" y="279.6" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="10.5" fill="#93A0B8" text-anchor="end">10<tspan baseline-shift="super">-4</tspan></text>
+<line x1="62" y1="344.8" x2="696" y2="344.8" stroke="#DFE6F0"/>
+<text x="54" y="348.8" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="10.5" fill="#93A0B8" text-anchor="end">10<tspan baseline-shift="super">-6</tspan></text>
+<line x1="62" y1="414.0" x2="696" y2="414.0" stroke="#DFE6F0"/>
+<text x="54" y="418.0" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="10.5" fill="#93A0B8" text-anchor="end">10<tspan baseline-shift="super">-8</tspan></text>
+<line x1="101.6" y1="105.8" x2="101.6" y2="233.8" stroke="#0A6EC6" stroke-width="1.5"/>
+<line x1="86.4" y1="105.8" x2="116.8" y2="105.8" stroke="#0A6EC6" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="86.4" y1="233.8" x2="116.8" y2="233.8" stroke="#0A6EC6" stroke-width="1.5" stroke-linecap="round"/>
+<rect x="83.4" y="195.8" width="36.5" height="-55.4" rx="3" fill="#0A6EC6" fill-opacity=".20" stroke="#0A6EC6" stroke-width="1.5"/>
+<line x1="83.4" y1="166.4" x2="119.9" y2="166.4" stroke="#0A6EC6" stroke-width="2.6" stroke-linecap="round"/>
+<circle cx="101.6" cy="251.1" r="2.1" fill="#0A6EC6" fill-opacity=".55"/>
+<text x="101.6" y="431" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="10" fill="#5A6A88" text-anchor="middle">GTDE</text>
+<line x1="180.9" y1="139.0" x2="180.9" y2="267.0" stroke="#0B7590" stroke-width="1.5"/>
+<line x1="165.7" y1="139.0" x2="196.1" y2="139.0" stroke="#0B7590" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="165.7" y1="267.0" x2="196.1" y2="267.0" stroke="#0B7590" stroke-width="1.5" stroke-linecap="round"/>
+<rect x="162.6" y="228.9" width="36.5" height="-55.4" rx="3" fill="#0B7590" fill-opacity=".20" stroke="#0B7590" stroke-width="1.5"/>
+<line x1="162.6" y1="199.5" x2="199.1" y2="199.5" stroke="#0B7590" stroke-width="2.6" stroke-linecap="round"/>
+<circle cx="180.9" cy="284.3" r="2.1" fill="#0B7590" fill-opacity=".55"/>
+<text x="180.9" y="431" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="10" fill="#5A6A88" text-anchor="middle">INFO</text>
+<line x1="260.1" y1="162.2" x2="260.1" y2="290.2" stroke="#17A374" stroke-width="1.5"/>
+<line x1="244.9" y1="162.2" x2="275.3" y2="162.2" stroke="#17A374" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="244.9" y1="290.2" x2="275.3" y2="290.2" stroke="#17A374" stroke-width="1.5" stroke-linecap="round"/>
+<rect x="241.9" y="252.1" width="36.5" height="-55.4" rx="3" fill="#17A374" fill-opacity=".20" stroke="#17A374" stroke-width="1.5"/>
+<line x1="241.9" y1="222.7" x2="278.4" y2="222.7" stroke="#17A374" stroke-width="2.6" stroke-linecap="round"/>
+<circle cx="260.1" cy="307.5" r="2.1" fill="#17A374" fill-opacity=".55"/>
+<text x="260.1" y="431" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="10" fill="#5A6A88" text-anchor="middle">GO</text>
+<line x1="339.4" y1="193.9" x2="339.4" y2="321.9" stroke="#4D9FE8" stroke-width="1.5"/>
+<line x1="324.2" y1="193.9" x2="354.6" y2="193.9" stroke="#4D9FE8" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="324.2" y1="321.9" x2="354.6" y2="321.9" stroke="#4D9FE8" stroke-width="1.5" stroke-linecap="round"/>
+<rect x="321.1" y="283.8" width="36.5" height="-55.4" rx="3" fill="#4D9FE8" fill-opacity=".20" stroke="#4D9FE8" stroke-width="1.5"/>
+<line x1="321.1" y1="254.4" x2="357.6" y2="254.4" stroke="#4D9FE8" stroke-width="2.6" stroke-linecap="round"/>
+<circle cx="339.4" cy="339.2" r="2.1" fill="#4D9FE8" fill-opacity=".55"/>
+<text x="339.4" y="431" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="10" fill="#5A6A88" text-anchor="middle">KOA</text>
+<line x1="418.6" y1="221.1" x2="418.6" y2="349.1" stroke="#3BB8CE" stroke-width="1.5"/>
+<line x1="403.4" y1="221.1" x2="433.8" y2="221.1" stroke="#3BB8CE" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="403.4" y1="349.1" x2="433.8" y2="349.1" stroke="#3BB8CE" stroke-width="1.5" stroke-linecap="round"/>
+<rect x="400.4" y="311.1" width="36.5" height="-55.4" rx="3" fill="#3BB8CE" fill-opacity=".20" stroke="#3BB8CE" stroke-width="1.5"/>
+<line x1="400.4" y1="281.7" x2="436.9" y2="281.7" stroke="#3BB8CE" stroke-width="2.6" stroke-linecap="round"/>
+<circle cx="418.6" cy="366.4" r="2.1" fill="#3BB8CE" fill-opacity=".55"/>
+<text x="418.6" y="431" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="10" fill="#5A6A88" text-anchor="middle">PSO</text>
+<line x1="497.9" y1="236.3" x2="497.9" y2="364.3" stroke="#3ECBA0" stroke-width="1.5"/>
+<line x1="482.7" y1="236.3" x2="513.1" y2="236.3" stroke="#3ECBA0" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="482.7" y1="364.3" x2="513.1" y2="364.3" stroke="#3ECBA0" stroke-width="1.5" stroke-linecap="round"/>
+<rect x="479.6" y="326.3" width="36.5" height="-55.4" rx="3" fill="#3ECBA0" fill-opacity=".20" stroke="#3ECBA0" stroke-width="1.5"/>
+<line x1="479.6" y1="296.9" x2="516.1" y2="296.9" stroke="#3ECBA0" stroke-width="2.6" stroke-linecap="round"/>
+<circle cx="497.9" cy="381.6" r="2.1" fill="#3ECBA0" fill-opacity=".55"/>
+<text x="497.9" y="431" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="10" fill="#5A6A88" text-anchor="middle">GWO</text>
+<line x1="577.1" y1="262.0" x2="577.1" y2="390.1" stroke="#E8890C" stroke-width="1.5"/>
+<line x1="561.9" y1="262.0" x2="592.3" y2="262.0" stroke="#E8890C" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="561.9" y1="390.1" x2="592.3" y2="390.1" stroke="#E8890C" stroke-width="1.5" stroke-linecap="round"/>
+<rect x="558.9" y="352.0" width="36.5" height="-55.4" rx="3" fill="#E8890C" fill-opacity=".20" stroke="#E8890C" stroke-width="1.5"/>
+<line x1="558.9" y1="322.6" x2="595.4" y2="322.6" stroke="#E8890C" stroke-width="2.6" stroke-linecap="round"/>
+<circle cx="577.1" cy="407.4" r="2.1" fill="#E8890C" fill-opacity=".55"/>
+<text x="577.1" y="431" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="10" fill="#5A6A88" text-anchor="middle">DE</text>
+<line x1="656.4" y1="306.0" x2="656.4" y2="434.0" stroke="#7A42B6" stroke-width="1.5"/>
+<line x1="641.2" y1="306.0" x2="671.6" y2="306.0" stroke="#7A42B6" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="641.2" y1="434.0" x2="671.6" y2="434.0" stroke="#7A42B6" stroke-width="1.5" stroke-linecap="round"/>
+<rect x="638.1" y="395.9" width="36.5" height="-55.4" rx="3" fill="#7A42B6" fill-opacity=".20" stroke="#7A42B6" stroke-width="1.5"/>
+<line x1="638.1" y1="366.5" x2="674.6" y2="366.5" stroke="#7A42B6" stroke-width="2.6" stroke-linecap="round"/>
+<circle cx="656.4" cy="451.3" r="2.1" fill="#7A42B6" fill-opacity=".55"/>
+<text x="656.4" y="431" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="10" fill="#5A6A88" text-anchor="middle">CMA</text>
+<text x="20" y="241" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11.5" fill="#5A6A88" text-anchor="middle" transform="rotate(-90 20 241)">Best error per run</text>
+</svg>

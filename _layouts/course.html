@@ -51,6 +51,14 @@ layout: default
           {% if course.internal %}
           <p class="course-hero__note" data-i18n="teaching.internal_note">This course is internal to the group; materials require member access.</p>
           {% endif %}
+          {% if page.external_url %}
+          <p style="margin-top: var(--s-4);">
+            <a class="btn btn--sm" href="{{ page.external_url }}" target="_blank" rel="noopener">
+              <svg class="icon"><use href="#i-external"/></svg>
+              <span class="i18n-en i18n-inline">{{ page.external_label | default: "Course Website" }}</span><span class="i18n-zh i18n-inline">{{ page.external_label_zh | default: "课程学习平台" }}</span>
+            </a>
+          </p>
+          {% endif %}
         </div>
       </div>
       {% endif %}

@@ -96,13 +96,12 @@ redirect_from:
 {% if site.data.lab.platform %}
 <div style="height: var(--s-8);"></div>
 <h2 class="pub-section-title"><span class="i18n-en">Open-Source Platform</span><span class="i18n-zh">开源平台</span></h2>
-<article class="card" style="display:flex; gap: var(--s-6); align-items:center; flex-wrap: wrap;">
-  <div class="icon-tile" style="width:72px; height:72px; border-radius: var(--r-xl);">
-    <svg class="icon" style="width:36px; height:36px;"><use href="#i-{{ site.data.lab.platform.icon }}"/></svg>
-  </div>
-  <div style="flex:1; min-width: 260px;">
-    <h3>{{ site.data.lab.platform.name }}</h3>
-    <p style="margin-top: var(--s-2);"><span class="i18n-en">{{ site.data.lab.platform.desc }}</span><span class="i18n-zh">{{ site.data.lab.platform.desc_zh }}</span></p>
+<article class="card platform-showcase">
+  <div class="platform-showcase__info">
+    <div class="platform-logo">
+      <img src="{{ base_path }}/images/platform/plateco-logo.png" alt="{{ site.data.lab.platform.name }}">
+    </div>
+    <p><span class="i18n-en">{{ site.data.lab.platform.desc }}</span><span class="i18n-zh">{{ site.data.lab.platform.desc_zh }}</span></p>
     {% if site.data.lab.platform.link %}
     <p style="margin-top: var(--s-4);">
       <a class="btn btn--sm btn--outline" href="{{ site.data.lab.platform.link }}" target="_blank" rel="noopener">
@@ -110,6 +109,12 @@ redirect_from:
       </a>
     </p>
     {% endif %}
+  </div>
+  <div class="platform-showcase__gallery">
+    <img src="{{ base_path }}/images/platform/showcase-convergence.svg" alt="Convergence curves" loading="lazy">
+    <img src="{{ base_path }}/images/platform/showcase-boxplot.svg" alt="Box plots" loading="lazy">
+    <img src="{{ base_path }}/images/platform/showcase-table.svg" alt="Statistics workbook" loading="lazy">
+    <img src="{{ base_path }}/images/platform/showcase-friedman.svg" alt="Friedman ranking" loading="lazy">
   </div>
 </article>
 {% endif %}
