@@ -531,8 +531,21 @@ hr { border: 0; border-top: 1px solid var(--c-border); margin: var(--s-12) 0; }
   .grid--2, .grid--3 { grid-template-columns: 1fr; }
   .grid--4, .grid--5 { grid-template-columns: repeat(2, 1fr); }
   .hero { padding-top: var(--s-10); }
-  .hero__profile { flex-direction: column; gap: var(--s-6); text-align: center; }
-  .hero__photo { width: min(100%, 180px); }
+  .hero__profile { flex-direction: column; gap: var(--s-5); text-align: center; }
+  .hero__photo {
+    align-self: center;
+    width: 132px; padding: 4px; border-radius: 50%;
+    background: var(--c-gradient);
+    box-shadow: 0 14px 32px -12px rgba(15, 23, 42, .55);
+    animation: none;
+  }
+  .hero__photo::before {
+    inset: -12px; border-radius: 50%; filter: blur(20px);
+  }
+  .hero__photo img {
+    aspect-ratio: 1 / 1; border-radius: 50%;
+    object-position: center 22%;
+  }
   .hero__info h1 { font-size: clamp(1.8rem, 8.5vw, 2.4rem); }
   .hero__role, .hero__tagline {
     text-align: left; max-width: 340px; margin-left: auto; margin-right: auto;
