@@ -2,7 +2,10 @@
   <div class="ug-card__top">
     <span class="ug-avatar" aria-hidden="true">{{ include.p.name | slice: 0, 1 }}</span>
     <div class="ug-card__id">
-      <h3>{{ include.p.name }}</h3>
+      <h3>
+        <span class="i18n-en">{{ include.p.name }}({{ include.p.name_en }})</span>
+        <span class="i18n-zh">{{ include.p.name }}</span>
+      </h3>
       <span class="ug-meta">
         {% if include.p.status == 'current' %}
           <span class="i18n-en i18n-inline">{{ include.p.cohort }} · Current</span><span class="i18n-zh i18n-inline">{{ include.p.cohort }} 级 · 在读</span>

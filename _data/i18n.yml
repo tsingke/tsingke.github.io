@@ -21,7 +21,6 @@ en:
     tagline: "Research on swarm intelligence, evolutionary computation, and parallel intelligent computing."
     cv: "Curriculum Vitae"
     contact: "Contact Me"
-    wechat: "WeChat Official Account: @IntellExplore"
 
   common:
     view_all: "View all publications"
@@ -120,7 +119,6 @@ en:
   footer:
     quick_links: "Quick Links"
     contact: "Contact"
-    wechat: "WeChat Official Account: @IntellExplore"
     rights: "All rights reserved."
     built: "Built with"
 
@@ -147,7 +145,6 @@ zh:
     tagline: "研究方向：群体智能、演化计算与并行智能计算。"
     cv: "个人简历"
     contact: "联系我"
-    wechat: "微信公众号：@IntellExplore · 智能计算理论与算法"
 
   common:
     view_all: "查看全部论文"
@@ -246,7 +243,6 @@ zh:
   footer:
     quick_links: "快速链接"
     contact: "联系方式"
-    wechat: "微信公众号：@IntellExplore · 智能计算理论与算法"
     rights: "版权所有"
     built: "由"
 
