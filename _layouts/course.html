@@ -46,7 +46,7 @@ layout: default
           </div>
           <p class="course-hero__desc">
             <span class="i18n-en">{{ page.overview | default: course.description | strip_newlines }}</span>
-            <span class="i18n-zh">{{ course.description }}</span>
+            <span class="i18n-zh">{{ page.overview_zh | default: course.description | strip_newlines }}</span>
           </p>
           {% if course.internal %}
           <p class="course-hero__note" data-i18n="teaching.internal_note">This course is internal to the group; materials require member access.</p>

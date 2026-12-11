@@ -1,4 +1,9 @@
 {% include base_path %}
+{% assign type_key = 'teaching.graduate' %}
+{% if include.post.type contains 'Undergraduate' %}{% assign type_key = 'teaching.undergraduate' %}
+{% elsif include.post.type contains 'Shared' %}{% assign type_key = 'teaching.shared' %}
+{% elsif include.post.type contains 'PhD' %}{% assign type_key = 'teaching.phd' %}
+{% endif %}
 <article class="teaching-card">
   <a class="teaching-card__media" href="{{ include.post.url }}" aria-hidden="true" tabindex="-1">
     {% if include.post.image %}
@@ -8,10 +13,11 @@
     {% endif %}
   </a>
   <div class="teaching-card__body">
-    {% if include.post.type %}<span class="type-badge">{{ include.post.type }}</span>{% endif %}
+    {% if include.post.type %}<span class="type-badge" data-i18n="{{ type_key }}">{{ include.post.type }}</span>{% endif %}
     <h3><a href="{{ include.post.url }}">{{ include.post.title }}</a></h3>
     {% if include.post.overview %}
-      <p>{{ include.post.overview | strip_html | strip_newlines | truncatewords: 24 }}</p>
+      <p class="i18n-en">{{ include.post.overview | strip_html | strip_newlines | truncatewords: 24 }}</p>
+      {% if include.post.overview_zh %}<p class="i18n-zh">{{ include.post.overview_zh | strip_html | strip_newlines }}</p>{% endif %}
     {% endif %}
   </div>
 </article>
