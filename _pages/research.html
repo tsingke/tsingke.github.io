@@ -35,15 +35,20 @@ subtitle: "From search mechanisms to learning-assisted solving — algorithms, c
 </div>
 
 <h2 class="pub-section-title"><span class="i18n-en">Research Directions</span><span class="i18n-zh">研究方向</span></h2>
-<div class="grid grid--3 research-grid">
+<div class="grid grid--4 research-grid">
   {% for d in site.data.research %}
   <article class="card research-card">
-    <div class="research-card__top">
-      <div class="icon-tile"><svg class="icon"><use href="#i-{{ d.icon }}"/></svg></div>
-      <span class="research-card__num">0{{ forloop.index }}</span>
+    <div class="research-card__media">
+      <img src="{{ base_path }}/images/research/{{ d.image }}" alt="{{ d.title }}" loading="lazy">
     </div>
-    <h3><span class="i18n-en">{{ d.title }}</span><span class="i18n-zh">{{ d.title_zh }}</span></h3>
-    <p><span class="i18n-en">{{ d.text }}</span><span class="i18n-zh">{{ d.text_zh }}</span></p>
+    <div class="research-card__body">
+      <div class="research-card__top">
+        <span class="research-card__num">0{{ forloop.index }}</span>
+        <svg class="icon research-card__icon"><use href="#i-{{ d.icon }}"/></svg>
+      </div>
+      <h3><span class="i18n-en">{{ d.title }}</span><span class="i18n-zh">{{ d.title_zh }}</span></h3>
+      <p><span class="i18n-en">{{ d.text }}</span><span class="i18n-zh">{{ d.text_zh }}</span></p>
+    </div>
   </article>
   {% endfor %}
 </div>
