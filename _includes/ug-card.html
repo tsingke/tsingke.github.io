@@ -15,7 +15,8 @@
   {% if include.p.thesis %}
   <p class="ug-thesis">
     <span class="ug-label"><span class="i18n-en i18n-inline">Undergraduate Thesis</span><span class="i18n-zh i18n-inline">毕业论文</span></span>
-    <span>{{ include.p.thesis }}</span>
+    <span class="i18n-en">{{ include.p.thesis_en | default: include.p.thesis }}</span>
+    <span class="i18n-zh">{{ include.p.thesis }}</span>
   </p>
   {% endif %}
   {% if include.p.class_name %}

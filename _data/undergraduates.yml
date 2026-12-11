@@ -1,328 +1,408 @@
 # 指导的本科毕业生名录（数据来源：CILab /people 页面）
-# name 姓名 / cohort 毕业届别 / thesis 毕业论文题目
-# 仅保留本科毕业生（graduated）
+# name 姓名 / cohort 毕业届别 / thesis 论文题目（中文）/ thesis_en 英文题目
 
 - name: "刘丰源"
   cohort: 2018
   status: graduated
   thesis: "基于群体搜索的智能优化方法及其应用研究"
+  thesis_en: "Intelligent Optimization Methods Based on Swarm Search and Their Applications"
 - name: "公智"
   cohort: 2019
   status: graduated
   thesis: "新型仿生智能优化方法性能分析与应用研究"
+  thesis_en: "Performance Analysis and Applications of Novel Bionic Intelligent Optimization Methods"
 - name: "李洪磊"
   cohort: 2019
   status: graduated
   thesis: "基于自适应参数调节机制的差分进化算法改进研究"
+  thesis_en: "Improved Differential Evolution Based on an Adaptive Parameter Adjustment Mechanism"
 - name: "翟维程"
   cohort: 2019
   status: graduated
   thesis: "基于群智仿生优化算法的城市物流配送优化问题研究"
+  thesis_en: "Urban Logistics Distribution Optimization Based on Swarm-Intelligence Bionic Algorithms"
 - name: "赵智萌"
   cohort: 2019
   status: graduated
   thesis: "基于群智协同优化算法的城市交通调度优化问题研究"
+  thesis_en: "Urban Traffic Scheduling Optimization Based on Swarm-Intelligence Cooperative Algorithms"
 - name: "刘学淑"
   cohort: 2020
   status: graduated
   thesis: "基于改进灰狼优化算法的神经网络数据预测模型研究"
+  thesis_en: "Neural Network Data Prediction Models Based on an Improved Grey Wolf Optimizer"
 - name: "周明茂"
   cohort: 2020
   status: graduated
   thesis: "基于改进人工蜂群优化算法的神经网络数据预测模型研究"
+  thesis_en: "Neural Network Data Prediction Models Based on an Improved Artificial Bee Colony Algorithm"
 - name: "宁兴良"
   cohort: 2020
   status: graduated
   thesis: "基于Web的在线考试系统的设计与实现"
+  thesis_en: "Design and Implementation of a Web-Based Online Examination System"
 - name: "宋健"
   cohort: 2020
   status: graduated
   thesis: "基于Web的教师综合评价系统设计与实现"
+  thesis_en: "Design and Implementation of a Web-Based Comprehensive Teacher Evaluation System"
 - name: "尹子琛"
   cohort: 2020
   status: graduated
   thesis: "基于SSM的智慧社区物业管理系统设计与实现"
+  thesis_en: "Design and Implementation of a Smart Community Property Management System Based on SSM"
 - name: "崔伟"
   cohort: 2020
   status: graduated
   thesis: "基于改进生物地理学优化算法的高维优化问题研究"
+  thesis_en: "High-Dimensional Optimization Based on an Improved Biogeography-Based Optimization Algorithm"
 - name: "徐广生"
   cohort: 2020
   status: graduated
   thesis: "面向高校教师的教学科研综合管理系统设计与实现"
+  thesis_en: "Design and Implementation of an Integrated Teaching and Research Management System for University Faculty"
 - name: "徐越"
   cohort: 2020
   status: graduated
   thesis: "基于Android的在线订餐系统设计与实现"
+  thesis_en: "Design and Implementation of an Android-Based Online Food Ordering System"
 - name: "李宗晨"
   cohort: 2020
   status: graduated
   thesis: "基于Web的在线辅导答疑系统的设计与实现"
+  thesis_en: "Design and Implementation of a Web-Based Online Tutoring and Q&A System"
 - name: "李歌"
   cohort: 2020
   status: graduated
   thesis: "基于粒子群优化算法的神经网络预测模型优化研究"
+  thesis_en: "Optimization of Neural Network Prediction Models Based on Particle Swarm Optimization"
 - name: "杨霖"
   cohort: 2020
   status: graduated
   thesis: "基于情感优化策略的新型智能优化算法研究"
+  thesis_en: "Novel Intelligent Optimization Algorithms Based on Emotional Optimization Strategies"
 - name: "沈倩"
   cohort: 2020
   status: graduated
   thesis: "基于Web的日报管理系统设计与实现"
+  thesis_en: "Design and Implementation of a Web-Based Daily Report Management System"
 - name: "董家宁"
   cohort: 2020
   status: graduated
   thesis: "基于差分进化算法的神经网络数据预测模型优化研究"
+  thesis_en: "Optimization of Neural Network Data Prediction Models Based on Differential Evolution"
 - name: "郑晓丽"
   cohort: 2020
   status: graduated
   thesis: "基于深度理解与学习的新型智能优化算法研究"
+  thesis_en: "Novel Intelligent Optimization Algorithms Based on Deep Understanding and Learning"
 - name: "陈亚文"
   cohort: 2020
   status: graduated
   thesis: "基于改进布谷鸟优化算法的神经网络数据预测模型研究"
+  thesis_en: "Neural Network Data Prediction Models Based on an Improved Cuckoo Search Algorithm"
 - name: "马亚南"
   cohort: 2020
   status: graduated
   thesis: "面向高校学生社区的文库系统设计与实现"
+  thesis_en: "Design and Implementation of a Document Library System for University Student Communities"
 - name: "高鑫"
   cohort: 2020
   status: graduated
   thesis: "基于Web的在线编程评测系统的设计与实现"
+  thesis_en: "Design and Implementation of a Web-Based Online Programming Judge System"
 - name: "于思敏"
   cohort: 2021
   status: graduated
   thesis: "基于智能优化方法的神经网络数据预测研究"
+  thesis_en: "Neural Network Data Prediction Based on Intelligent Optimization Methods"
 - name: "刘家璇"
   cohort: 2021
   status: graduated
   thesis: "基于引力搜索机制的群体智能优化算法及应用研究"
+  thesis_en: "Swarm Intelligence Optimization Algorithms Based on Gravitational Search and Their Applications"
 - name: "刘振涛"
   cohort: 2021
   status: graduated
   thesis: "基于生物地理学优化算法的机器人路径规划研究"
+  thesis_en: "Robot Path Planning Based on Biogeography-Based Optimization"
 - name: "姜鑫"
   cohort: 2021
   status: graduated
   thesis: "基于分布估计算法的柔性车间作业调度方法研究"
+  thesis_en: "Flexible Job-Shop Scheduling Based on Estimation of Distribution Algorithms"
 - name: "孙旭宁"
   cohort: 2021
   status: graduated
   thesis: "基于差分进化算法的柔性车间作业调度方法研究"
+  thesis_en: "Flexible Job-Shop Scheduling Based on Differential Evolution"
 - name: "张鹤瀚"
   cohort: 2021
   status: graduated
   thesis: "基于量子智能优化算法的数据分类及应用研究"
+  thesis_en: "Data Classification and Applications Based on Quantum Intelligent Optimization Algorithms"
 - name: "杨保亮"
   cohort: 2021
   status: graduated
   thesis: "基于协同差分机制的高维全局优化算法研究"
+  thesis_en: "High-Dimensional Global Optimization Algorithms Based on Cooperative Differential Mechanisms"
 - name: "杨力"
   cohort: 2021
   status: graduated
   thesis: "基于蝙蝠优化算法的高维优化问题研究"
+  thesis_en: "High-Dimensional Optimization Based on Bat Optimization Algorithms"
 - name: "杨金浩"
   cohort: 2021
   status: graduated
   thesis: "基于鲸鱼优化算法的机器人路径规划研究"
+  thesis_en: "Robot Path Planning Based on the Whale Optimization Algorithm"
 - name: "杨锐卿"
   cohort: 2021
   status: graduated
   thesis: "基于量子智能优化算法的数据聚类及应用研究"
+  thesis_en: "Data Clustering and Applications Based on Quantum Intelligent Optimization Algorithms"
 - name: "王新杰"
   cohort: 2021
   status: graduated
   thesis: "基于递归差分机制的大规模全局智能优化算法研究"
+  thesis_en: "Large-Scale Global Intelligent Optimization Algorithms Based on Recursive Differential Mechanisms"
 - name: "王鹏飞"
   cohort: 2021
   status: graduated
   thesis: "基于细菌觅食优化算法的高维优化问题研究"
+  thesis_en: "High-Dimensional Optimization Based on Bacterial Foraging Optimization"
 - name: "于文娟"
   cohort: 2022
   status: graduated
   thesis: "基于改进差分进化算法的生物多序列比对应用研究"
+  thesis_en: "Biological Multiple Sequence Alignment Based on an Improved Differential Evolution Algorithm"
 - name: "于笑雨"
   cohort: 2022
   status: graduated
   thesis: "基于均衡优化策略的智能优化算法理论及应用研究"
+  thesis_en: "Theory and Applications of Intelligent Optimization Algorithms Based on Balanced Optimization Strategies"
 - name: "宋书婷"
   cohort: 2022
   status: graduated
   thesis: "基于竞争优化策略的新型智能优化算法及应用研究"
+  thesis_en: "Novel Intelligent Optimization Algorithms Based on Competitive Optimization Strategies and Their Applications"
 - name: "张廷闯"
   cohort: 2022
   status: graduated
   thesis: "基于量子粒子群优化算法的多序列比对应用研究"
+  thesis_en: "Multiple Sequence Alignment Based on Quantum-Behaved Particle Swarm Optimization"
 - name: "张雨晴"
   cohort: 2022
   status: graduated
   thesis: "基于Web的高校绩效管理系统设计与实现"
+  thesis_en: "Design and Implementation of a Web-Based University Performance Management System"
 - name: "曾瑞阳"
   cohort: 2022
   status: graduated
   thesis: "面向新工科的课程教学系统设计与实现"
+  thesis_en: "Design and Implementation of a Course Teaching System for Emerging Engineering Education"
 - name: "苏俊鹏"
   cohort: 2022
   status: graduated
   thesis: "基于蝙蝠优化算法的生物多序列比对应用研究"
+  thesis_en: "Biological Multiple Sequence Alignment Based on Bat Optimization Algorithms"
 - name: "贾振兴"
   cohort: 2022
   status: graduated
   thesis: "基于头脑风暴优化方法的智能优化算法理论及应用研究"
+  thesis_en: "Theory and Applications of Intelligent Optimization Algorithms Based on Brainstorming Optimization"
 - name: "邱璇"
   cohort: 2022
   status: graduated
   thesis: "基于教学优化策略的智能优化算法理论及应用研究"
+  thesis_en: "Theory and Applications of Intelligent Optimization Algorithms Based on Teaching-Learning Strategies"
 - name: "陈欣怡"
   cohort: 2022
   status: graduated
   thesis: "基于Web的志愿服务综合管理系统设计与实现"
+  thesis_en: "Design and Implementation of a Web-Based Volunteer Service Management System"
 - name: "陈治宇"
   cohort: 2022
   status: graduated
   thesis: "基于海洋捕食算法的智能优化理论与应用研究"
+  thesis_en: "Theory and Applications of Intelligent Optimization Based on Marine Predator Algorithms"
 - name: "高龙昊"
   cohort: 2022
   status: graduated
   thesis: "基于Web的高校课题组综合管理系统设计与实现"
+  thesis_en: "Design and Implementation of a Web-Based Research Group Management System for Universities"
 - name: "丰树欣"
   cohort: 2023
   status: graduated
   thesis: "基于WEB的高校科研团队管理系统设计与实现"
+  thesis_en: "Design and Implementation of a Web-Based University Research Team Management System"
 - name: "冯志飞"
   cohort: 2023
   status: graduated
   thesis: "基于WEB的课程教学管理系统设计与实现"
+  thesis_en: "Design and Implementation of a Web-Based Course Teaching Management System"
 - name: "李天奇"
   cohort: 2023
   status: graduated
   thesis: "基于多策略协同机制的人工蜂群算法及应用研究"
+  thesis_en: "Artificial Bee Colony Algorithms Based on Multi-Strategy Collaboration and Their Applications"
 - name: "杜嘉豪"
   cohort: 2023
   status: graduated
   thesis: "基于随机自适应策略的粒子群优化算法及应用研究"
+  thesis_en: "Particle Swarm Optimization Based on Random Adaptive Strategies and Its Applications"
 - name: "杜芊芊"
   cohort: 2023
   status: graduated
   thesis: "基于分割均衡机制的生物地理学优化算法及应用研究"
+  thesis_en: "Biogeography-Based Optimization Based on Partition-Balancing Mechanisms and Its Applications"
 - name: "汪玉成"
   cohort: 2023
   status: graduated
   thesis: "基于基因靶向引导机制的大规模全局优化算法及应用研究"
+  thesis_en: "Large-Scale Global Optimization Algorithms Based on Gene-Targeting Guidance Mechanisms and Their Applications"
 - name: "王雪峰"
   cohort: 2023
   status: graduated
   thesis: "基于融合策略的新型均衡优化器算法改进及应用研究"
+  thesis_en: "An Improved Balanced Optimizer Based on Fusion Strategies and Its Applications"
 - name: "肖威"
   cohort: 2023
   status: graduated
   thesis: "基于多种群协同搜索机制的差分进化算法研究"
+  thesis_en: "Differential Evolution Algorithms Based on Multi-Population Cooperative Search"
 - name: "赵晓玉"
   cohort: 2023
   status: graduated
   thesis: "基于自适应学习机制的差分进化算法及应用研究"
+  thesis_en: "Differential Evolution Algorithms Based on Adaptive Learning Mechanisms and Their Applications"
 - name: "刘家琦"
   cohort: 2024
   status: graduated
   thesis: "基于爬行动物捕猎机制的智能优化算法及应用研究"
+  thesis_en: "Intelligent Optimization Algorithms Based on Reptile Hunting Mechanisms and Their Applications"
 - name: "周田羽"
   cohort: 2024
   status: graduated
   thesis: "基于佳点集和纵横交叉的自适应差分进化算法及应用"
+  thesis_en: "Adaptive Differential Evolution Based on Good Point Sets and Crisscross Operators and Its Applications"
 - name: "宋浩洋"
   cohort: 2024
   status: graduated
   thesis: "基于人工电场模拟机制的智能优化算法及其应用研究"
+  thesis_en: "Intelligent Optimization Algorithms Based on Artificial Electric Field Simulation and Their Applications"
 - name: "张瑞君"
   cohort: 2024
   status: graduated
   thesis: "基于随机分形机制的智能优化算法及应用研究"
+  thesis_en: "Intelligent Optimization Algorithms Based on Random Fractal Mechanisms and Their Applications"
 - name: "焦致豪"
   cohort: 2024
   status: graduated
   thesis: "改进的粒子群优化算法及其应用研究"
+  thesis_en: "Improved Particle Swarm Optimization Algorithms and Their Applications"
 - name: "王森"
   cohort: 2024
   status: graduated
   thesis: "基于冠状病毒免疫机制的智能优化算法及应用研究"
+  thesis_en: "Intelligent Optimization Algorithms Based on Coronavirus Immune Mechanisms and Their Applications"
 - name: "王沛鑫"
   cohort: 2024
   status: graduated
   thesis: "基于天体运行机制的智能优化算法及其应用研究"
+  thesis_en: "Intelligent Optimization Algorithms Based on Celestial Motion Mechanisms and Their Applications"
 - name: "董星辰"
   cohort: 2024
   status: graduated
   thesis: "基于知识共享机制的智能优化算法及应用研究"
+  thesis_en: "Intelligent Optimization Algorithms Based on Knowledge-Sharing Mechanisms and Their Applications"
 - name: "裴海铮"
   cohort: 2024
   status: graduated
   thesis: "基于物理原子搜索机制的智能优化算法及函数优化研究"
+  thesis_en: "Intelligent Optimization Algorithms Based on Physical Atom Search Mechanisms for Function Optimization"
 - name: "吕凌宇"
   cohort: 2025
   status: graduated
   thesis: "融合差分进化的成长演化算法及三维路径规划应用研究"
+  thesis_en: "A Growth Evolution Algorithm Integrating Differential Evolution for 3D Path Planning"
 - name: "姬永安"
   cohort: 2025
   status: graduated
   thesis: "基于多种群协同搜索机制的智能优化算法及应用研究"
+  thesis_en: "Intelligent Optimization Algorithms Based on Multi-Population Cooperative Search and Their Applications"
 - name: "景玉增"
   cohort: 2025
   status: graduated
   thesis: "基于群体智能算法的复杂流水车间调度应用研究"
+  thesis_en: "Complex Flow-Shop Scheduling Based on Swarm Intelligence Algorithms"
 - name: "郝科"
   cohort: 2025
   status: graduated
   thesis: "基于智能优化算法的图像阈值分割问题研究"
+  thesis_en: "Image Threshold Segmentation Based on Intelligent Optimization Algorithms"
 - name: "闫振坤"
   cohort: 2025
   status: graduated
   thesis: "基于改进成长优化算法的微电网控制优化问题研究"
+  thesis_en: "Microgrid Control Optimization Based on an Improved Growth Optimizer"
 - name: "陈增光"
   cohort: 2025
   status: graduated
   thesis: "基于多策略协同机制的差分进化算法及其应用研究"
+  thesis_en: "Differential Evolution Algorithms Based on Multi-Strategy Collaboration and Their Applications"
 - name: "霍永康"
   cohort: 2025
   status: graduated
   thesis: "基于基因靶向机制的高维全局优化算法及其应用研究"
+  thesis_en: "High-Dimensional Global Optimization Algorithms Based on Gene-Targeting Mechanisms and Their Applications"
 - name: "傅诗圆"
   cohort: 2026
   status: graduated
   thesis: "基于异构学习策略的粒子群优化算法研究"
+  thesis_en: "Particle Swarm Optimization Algorithms Based on Heterogeneous Learning Strategies"
 - name: "包瑞"
   cohort: 2026
   status: graduated
   thesis: "基于分层学习机制的粒子群优化算法及其应用研究"
+  thesis_en: "Particle Swarm Optimization Based on Hierarchical Learning Mechanisms and Its Applications"
 - name: "吴晓雨"
   cohort: 2026
   status: graduated
   thesis: "基于多阶段学习的差分进化算法及其应用研究"
+  thesis_en: "Differential Evolution Algorithms Based on Multi-Stage Learning and Their Applications"
 - name: "周祎"
   cohort: 2026
   status: graduated
   thesis: "基于概率引导机制的自适应粒子群优化算法及应用研究"
+  thesis_en: "Adaptive Particle Swarm Optimization Based on Probability-Guided Mechanisms and Its Applications"
 - name: "宋炳潼"
   cohort: 2026
   status: graduated
   thesis: "面向高并发应用的可扩展内存池框架研究"
+  thesis_en: "A Scalable Memory Pool Framework for High-Concurrency Applications"
 - name: "张浥青"
   cohort: 2026
   status: graduated
   thesis: "基于多模态病理图像与基因数据的脑胶质瘤生存预测研究"
+  thesis_en: "Survival Prediction for Glioma Based on Multimodal Pathology Images and Genomic Data"
 - name: "李雅琪"
   cohort: 2026
   status: graduated
   thesis: "基于多样性增强机制的粒子群优化算法及其应用研究"
+  thesis_en: "Particle Swarm Optimization Based on Diversity-Enhancement Mechanisms and Its Applications"
 - name: "郭永鑫"
   cohort: 2026
   status: graduated
   thesis: "基于近邻微分机制的差分进化算法及其应用研究"
+  thesis_en: "Differential Evolution Algorithms Based on Neighborhood Differential Mechanisms and Their Applications"
 - name: "陈飞雪"
   cohort: 2026
   status: graduated
   thesis: "基于双策略记忆自适应的差分进化算法及其应用研究"
+  thesis_en: "Differential Evolution Algorithms Based on Dual-Strategy Memory Adaptation and Their Applications"
 - name: "黄艳艳"
   cohort: 2026
   status: graduated
   thesis: "基于精英驱动机制的粒子群优化算法及应用研究"
+  thesis_en: "Particle Swarm Optimization Based on Elite-Driven Mechanisms and Its Applications"

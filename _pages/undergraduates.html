@@ -68,30 +68,6 @@ redirect_from:
   {% endfor %}
 </div>
 
-<h2 class="pub-section-title" style="margin-top: var(--s-16);"><span class="i18n-en">Competitions &amp; Research</span><span class="i18n-zh">竞赛与科研指导</span></h2>
-<p class="ug-lede">
-  <span class="i18n-en">Beyond theses, I mentor undergraduates in academic competitions and undergraduate research projects.</span>
-  <span class="i18n-zh">除毕业论文外，我还指导本科生参与学科竞赛与大学生创新训练项目。</span>
-</p>
-<div class="grid grid--3">
-  {% for c in site.data.members.undergraduate.competition %}
-  <article class="card ug-highlight">
-    <div class="icon-tile"><svg class="icon"><use href="#i-trophy"/></svg></div>
-    <h3>{{ c.name }}</h3>
-    <p>{{ c.award }}</p>
-    <div class="pub__tags" style="margin-top: var(--s-4);"><span class="tag">{{ c.year }}</span></div>
-  </article>
-  {% endfor %}
-  {% for r in site.data.members.undergraduate.research %}
-  <article class="card ug-highlight">
-    <div class="icon-tile"><svg class="icon"><use href="#i-flask"/></svg></div>
-    <h3>{{ r.name }}</h3>
-    <p>{{ r.project }}</p>
-    <div class="pub__tags" style="margin-top: var(--s-4);"><span class="tag">{{ r.year }}</span></div>
-  </article>
-  {% endfor %}
-</div>
-
 <div class="ug-cta">
   <div>
     <h3><span class="i18n-en">Interested in working with the group?</span><span class="i18n-zh">对课题组的研究感兴趣？</span></h3>
