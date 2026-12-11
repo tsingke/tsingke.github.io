@@ -2,119 +2,251 @@
 layout: page
 permalink: /cv/
 title: "Curriculum Vitae"
-subtitle: "Academic background, research, teaching, and professional service."
+subtitle: "Associate Professor · Master's Supervisor · Shandong Normal University"
 redirect_from:
   - /resume
 ---
-
 {% include base_path %}
 
-<div style="display:flex; flex-wrap:wrap; gap: var(--s-4); margin-bottom: var(--s-16);">
-  {% for pdf in site.data.cv.pdfs %}
-  <a class="btn btn--lg" href="{{ base_path }}{{ pdf.file }}">
-    <svg class="icon"><use href="#i-{{ pdf.icon | default: 'download' }}"/></svg> {{ pdf.label }}
-  </a>
-  {% endfor %}
-</div>
+<div class="cv-layout">
+  <aside class="cv-side">
+    <article class="card cv-profile">
+      <img class="cv-photo" src="{{ base_path }}/images/photo-portrait.jpg" alt="Qingke Zhang">
+      <h2>Qingke Zhang</h2>
+      <p class="cv-role">D.Eng. · Associate Professor</p>
+      <p class="cv-role">Master's Supervisor · IEEE Member · CSC Awardee</p>
+      <ul class="cv-facts">
+        <li><svg class="icon"><use href="#i-map-pin"/></svg> Jinan, Shandong, China</li>
+        <li><svg class="icon"><use href="#i-user"/></svg> Chinese nationality</li>
+        <li><svg class="icon"><use href="#i-chat"/></svg> Chinese (native) · English (working)</li>
+      </ul>
+      {% for pdf in site.data.cv.pdfs %}
+      <a class="btn btn--sm" href="{{ base_path }}{{ pdf.file }}">
+        <svg class="icon"><use href="#i-{{ pdf.icon | default: 'download' }}"/></svg> {{ pdf.label }}
+      </a>
+      {% endfor %}
+    </article>
 
-{% include cv-section.html icon="graduation-cap" title="Education" title_zh="教育经历" body='
-<div class="cv-item"><h3><span class="i18n-en">Ph.D. in Computer Science and Technology</span><span class="i18n-zh">计算机科学与技术 工学博士</span></h3><div class="cv-item__meta"><span class="i18n-en">Shandong University · 2013&ndash;2017</span><span class="i18n-zh">山东大学 · 2013&ndash;2017</span></div><p><span class="i18n-en">Outstanding Graduate of Shandong University; Outstanding Graduate of Shandong Province.</span><span class="i18n-zh">山东大学优秀毕业生；山东省省级优秀毕业生。</span></p></div>
-<div class="cv-item"><h3><span class="i18n-en">M.Eng. in Computer Application Technology</span><span class="i18n-zh">计算机应用技术 工学硕士</span></h3><div class="cv-item__meta"><span class="i18n-en">University of Jinan · 2010&ndash;2013</span><span class="i18n-zh">济南大学 · 2010&ndash;2013</span></div><p><span class="i18n-en">Outstanding Graduate; National Graduate Scholarship.</span><span class="i18n-zh">优秀毕业生；全国硕士研究生国家奖学金。</span></p></div>
-<div class="cv-item"><h3><span class="i18n-en">B.Eng. in Computer Science and Technology</span><span class="i18n-zh">计算机科学与技术 工学学士</span></h3><div class="cv-item__meta"><span class="i18n-en">Qingdao Binhai University · 2006&ndash;2010</span><span class="i18n-zh">青岛滨海学院 · 2006&ndash;2010</span></div><p><span class="i18n-en">Outstanding Graduate; Inaugural Distinguished Alumni.</span><span class="i18n-zh">优秀毕业生；首届杰出校友。</span></p></div>
-' %}
+    <article class="card cv-panel">
+      <h3><svg class="icon"><use href="#i-activity"/></svg> Research Strengths</h3>
+      <div class="cv-strength"><div class="cv-strength__top"><span>Evolutionary computation</span><b>10+ yrs</b></div><div class="cv-bar"><i style="width:96%"></i></div></div>
+      <div class="cv-strength"><div class="cv-strength__top"><span>Swarm intelligence</span><b>10+ yrs</b></div><div class="cv-bar"><i style="width:96%"></i></div></div>
+      <div class="cv-strength"><div class="cv-strength__top"><span>Learning-assisted optimization</span><b>8+ yrs</b></div><div class="cv-bar"><i style="width:82%"></i></div></div>
+      <div class="cv-strength"><div class="cv-strength__top"><span>Dynamic/complex optimization</span><b>8+ yrs</b></div><div class="cv-bar"><i style="width:82%"></i></div></div>
+      <div class="cv-strength"><div class="cv-strength__top"><span>State-aware strategy adaptation</span><b>8+ yrs</b></div><div class="cv-bar"><i style="width:82%"></i></div></div>
+      <div class="cv-strength"><div class="cv-strength__top"><span>Large-scale optimization</span><b>7+ yrs</b></div><div class="cv-bar"><i style="width:72%"></i></div></div>
+      <div class="cv-strength"><div class="cv-strength__top"><span>Multi-objective optimization</span><b>6+ yrs</b></div><div class="cv-bar"><i style="width:62%"></i></div></div>
+      <div class="cv-strength"><div class="cv-strength__top"><span>GPU/CUDA parallel computing</span><b>7+ yrs</b></div><div class="cv-bar"><i style="width:72%"></i></div></div>
+      <div class="cv-strength"><div class="cv-strength__top"><span>Surrogate-assisted optimization</span><b>6+ yrs</b></div><div class="cv-bar"><i style="width:62%"></i></div></div>
+      <div class="cv-strength"><div class="cv-strength__top"><span>Reproducible benchmarking</span><b>8+ yrs</b></div><div class="cv-bar"><i style="width:82%"></i></div></div>
+    </article>
 
-{% include cv-section.html icon="user" title="Work Experience" title_zh="工作经历" body='
-<div class="cv-item"><h3><span class="i18n-en">Associate Professor &amp; Master&rsquo;s Supervisor</span><span class="i18n-zh">副教授 · 硕士生导师</span></h3><div class="cv-item__meta"><span class="i18n-en">School of Computer Science and Artificial Intelligence, Shandong Normal University · 2024&ndash;present</span><span class="i18n-zh">山东师范大学计算机与人工智能学院 · 2024 至今</span></div></div>
-<div class="cv-item"><h3><span class="i18n-en">Lecturer</span><span class="i18n-zh">讲师</span></h3><div class="cv-item__meta"><span class="i18n-en">School of Computer Science and Artificial Intelligence, Shandong Normal University · 2017&ndash;2023</span><span class="i18n-zh">山东师范大学计算机与人工智能学院 · 2017&ndash;2023</span></div><p><span class="i18n-en">Outstanding Teaching Award of Shandong Normal University.</span><span class="i18n-zh">山东师范大学优秀教学奖。</span></p></div>
-' %}
+    <article class="card cv-panel">
+      <h3><svg class="icon"><use href="#i-lightbulb"/></svg> Research Interests</h3>
+      <div class="pub__tags">
+        <span class="tag">Dynamic and uncertain optimization</span>
+        <span class="tag">Dynamic multi-objective optimization</span>
+        <span class="tag">State-aware strategy adaptation</span>
+        <span class="tag">Learning, memory, and knowledge transfer</span>
+        <span class="tag">Large-scale and expensive optimization</span>
+      </div>
+    </article>
 
-{% include cv-section.html icon="lightbulb" title="Research Interests" title_zh="研究方向" body='
-<ul>
-<li><span class="i18n-en">Swarm Intelligence</span><span class="i18n-zh">群体智能</span></li>
-<li><span class="i18n-en">Evolutionary Computation</span><span class="i18n-zh">演化计算</span></li>
-<li><span class="i18n-en">Learning-assisted / Deep-learning-assisted Optimization</span><span class="i18n-zh">学习型 / 深度学习辅助优化</span></li>
-<li><span class="i18n-en">Large-scale Optimization</span><span class="i18n-zh">大规模优化</span></li>
-<li><span class="i18n-en">GPU/CUDA Parallel Intelligent Computing</span><span class="i18n-zh">GPU/CUDA 并行智能计算</span></li>
-<li><span class="i18n-en">Bioinformatics and Engineering Optimization</span><span class="i18n-zh">生物信息与工程优化</span></li>
-</ul>
-' %}
+    <article class="card cv-panel">
+      <h3><svg class="icon"><use href="#i-mail"/></svg> Contact</h3>
+      <ul class="cv-contact">
+        <li><svg class="icon"><use href="#i-mail"/></svg><a href="mailto:tsingke@sdnu.edu.cn">tsingke@sdnu.edu.cn</a></li>
+        <li><svg class="icon"><use href="#i-phone"/></svg>+86 531 8618 1751 (office)</li>
+        <li><svg class="icon"><use href="#i-map-pin"/></svg>Room 402/404, Wencong Building, Changqinghu Campus, Shandong Normal University, Jinan, Shandong 250358, China</li>
+        <li><svg class="icon"><use href="#i-github"/></svg><a href="https://github.com/tsingke" target="_blank" rel="noopener">github.com/tsingke</a></li>
+        <li><svg class="icon"><use href="#i-orcid"/></svg><a href="https://orcid.org/0000-0003-3960-172X" target="_blank" rel="noopener">ORCID 0000-0003-3960-172X</a></li>
+      </ul>
+    </article>
+  </aside>
 
-<div class="cv-block">
-  <div class="cv-block__head">
-    <div class="icon-tile"><svg class="icon"><use href="#i-book"/></svg></div>
-    <h2><span class="i18n-en">Publications</span><span class="i18n-zh">发表论文</span></h2>
-  </div>
-  <div class="cv-block__body">
-    <p style="color: var(--c-text-3); font-size: var(--fs-sm); margin-bottom: var(--s-4);">
-      <span class="i18n-en">More than 40 SCI-indexed journal papers (2 ESI Highly Cited). Representative works:</span>
-      <span class="i18n-zh">已发表 40 余篇 SCI 期刊论文（2 篇 ESI 高被引）。代表性工作：</span>
-    </p>
-    {% for post in site.publications reversed %}
-    <div class="cv-item">
-      <h3><a href="{{ post.url }}">{{ post.title }}</a></h3>
-      <div class="cv-item__meta">{{ post.venue }}</div>
+  <div class="cv-main">
+    <div class="cv-block">
+      <div class="cv-block__head">
+        <div class="icon-tile"><svg class="icon"><use href="#i-user"/></svg></div>
+        <h2>Academic Profile</h2>
+      </div>
+      <div class="cv-block__body cv-block__body--plain">
+        <p>Dr Qingke Zhang is an <strong>Associate Professor</strong> and <strong>Master's Supervisor</strong> at the School of Computer Science and Artificial Intelligence, Shandong Normal University, China. He received the Doctor in Computer Science and Technology from Shandong University in 2017 and was recognised as an Outstanding Graduate of both Shandong University and Shandong Province. He is a recipient of the <strong>China Scholarship Council (CSC) Visiting Scholar Award</strong>.</p>
+        <p>His research focuses on <strong>evolutionary computation</strong>, <strong>swarm intelligence</strong>, <strong>learning-assisted optimization</strong>, <strong>dynamic and complex optimization</strong>, and <strong>GPU-parallel computing</strong>. His work investigates state-aware search, adaptive strategy control, surrogate-assisted evaluation, knowledge transfer, and scalable optimization for high-dimensional, dynamic, noisy, and expensive black-box problems. He has authored or co-authored more than 40 research papers, including two recognised as ESI Highly Cited Papers. He is an inventor on five granted Chinese invention patents and developed PlatECO, an open-source platform for optimization experiments, statistical analysis, and visualization.</p>
+      </div>
     </div>
-    {% endfor %}
-  </div>
-</div>
 
-{% include cv-section.html icon="database" title="Projects" title_zh="科研项目" body='
-<div class="cv-item"><h3><span class="i18n-en">NSFC Young Scientists Fund, No. 62006144</span><span class="i18n-zh">国家自然科学基金青年基金项目，No. 62006144</span></h3><div class="cv-item__meta"><span class="i18n-en">2021&ndash;2024 · PI</span><span class="i18n-zh">2021&ndash;2024 · 主持</span></div><p><span class="i18n-en">Large-scale global optimization for biological multiple sequence alignment. Completed.</span><span class="i18n-zh">面向生物多序列比对的大规模全局优化。已结题。</span></p></div>
-<div class="cv-item"><h3><span class="i18n-en">Postdoctoral Research Project</span><span class="i18n-zh">博士后科研项目</span></h3><div class="cv-item__meta"><span class="i18n-en">Shandong Normal University · 2018&ndash;2021 · PI</span><span class="i18n-zh">山东师范大学 · 2018&ndash;2021 · 主持</span></div><p><span class="i18n-en">Optimization theory and methods for high-dimensional complex problems. Completed.</span><span class="i18n-zh">高维复杂问题优化理论与方法。已结题。</span></p></div>
-<div class="cv-item"><h3><span class="i18n-en">MOE Industry-University Cooperation Project</span><span class="i18n-zh">教育部产学合作协同育人项目</span></h3><div class="cv-item__meta"><span class="i18n-en">2018&ndash;2020 · PI</span><span class="i18n-zh">2018&ndash;2020 · 主持</span></div><p><span class="i18n-en">Construction and reform of the Mobile Computing course. Completed.</span><span class="i18n-zh">《移动计算》课程建设与改革。已结题。</span></p></div>
-<div class="cv-item"><h3><span class="i18n-en">University-level Young Faculty Project</span><span class="i18n-zh">校级青年教师科研项目</span></h3><div class="cv-item__meta"><span class="i18n-en">2018&ndash;2019 · PI</span><span class="i18n-zh">2018&ndash;2019 · 主持</span></div><p><span class="i18n-en">Convergence-divergence cooperative particle swarm optimization. Completed.</span><span class="i18n-zh">聚散协同粒子群优化。已结题。</span></p></div>
-' %}
-
-{% include cv-section.html icon="medal" title="Patents" title_zh="授权专利" body='
-<p><span class="i18n-en">Granted 5 national invention patents (4 as the first inventor), covering parameter-adaptive Growth Optimizer, biological multiple sequence alignment, multi-level threshold image segmentation, and gene sequence alignment.</span><span class="i18n-zh">获授权国家发明专利 5 项（4 项第一发明人），覆盖参数自适应生长优化器、生物多序列比对、多级阈值图像分割与基因序列比对。</span></p>
-' %}
-
-{% include cv-section.html icon="award" title="Awards &amp; Honours" title_zh="荣誉奖励" body='
-<ul>
-<li><span class="i18n-en">CSC Visiting Scholar Fellowship, China Scholarship Council, 2025</span><span class="i18n-zh">国家留学基金委（CSC）公派访问学者，2025</span></li>
-<li><span class="i18n-en">Excellent Teaching Award, Shandong Normal University</span><span class="i18n-zh">山东师范大学优秀教学奖</span></li>
-<li><span class="i18n-en">Excellent Supervisor for Educational Practice</span><span class="i18n-zh">教育实习优秀指导教师</span></li>
-<li><span class="i18n-en">Provincial Outstanding Trainee, Teaching Demonstration Training</span><span class="i18n-zh">省属高校青年教师教学示范省级优秀学员</span></li>
-<li><span class="i18n-en">Excellent Award, 6th Chaoxing Cup Young Faculty Teaching Competition</span><span class="i18n-zh">第六届超星杯青年教师教学比赛优秀奖</span></li>
-<li><span class="i18n-en">Outstanding Graduate of Shandong University and Shandong Province</span><span class="i18n-zh">山东大学、山东省优秀毕业生</span></li>
-</ul>
-' %}
-
-<div class="cv-block">
-  <div class="cv-block__head">
-    <div class="icon-tile"><svg class="icon"><use href="#i-chalkboard"/></svg></div>
-    <h2><span class="i18n-en">Teaching</span><span class="i18n-zh">教学工作</span></h2>
-  </div>
-  <div class="cv-block__body">
-    {% for post in site.teaching reversed %}
-    <div class="cv-item">
-      <h3><a href="{{ post.url }}">{{ post.title }}</a></h3>
-      <div class="cv-item__meta">{{ post.type }} &middot; {{ post.venue }}</div>
+    <div class="cv-block">
+      <div class="cv-block__head">
+        <div class="icon-tile"><svg class="icon"><use href="#i-id-card"/></svg></div>
+        <h2>Work Experience</h2>
+      </div>
+      <div class="cv-block__body">
+        <div class="cv-item">
+          <div class="cv-item__head"><h3>Associate Professor | Master's Supervisor</h3><span class="cv-period">01/2024 &ndash; present</span></div>
+          <div class="cv-item__meta">School of Computer Science and Artificial Intelligence, Shandong Normal University, China</div>
+          <p>Leading research on computational intelligence and artificial intelligence; supervising graduate students on swarm intelligence and learning-assisted optimization; teaching courses on computational intelligence and optimization theory.</p>
+        </div>
+        <div class="cv-item">
+          <div class="cv-item__head"><h3>Lecturer</h3><span class="cv-period">07/2017 &ndash; 12/2023</span></div>
+          <div class="cv-item__meta">School of Computer Science and Artificial Intelligence, Shandong Normal University, China</div>
+          <p>Conducted research on optimization theory, evolutionary algorithms and their engineering applications; taught undergraduate courses on object-oriented programming and computational intelligence; awarded the Outstanding Teaching Award.</p>
+        </div>
+      </div>
     </div>
-    {% endfor %}
+
+    <div class="cv-block">
+      <div class="cv-block__head">
+        <div class="icon-tile"><svg class="icon"><use href="#i-sparkles"/></svg></div>
+        <h2>Signature Research Contributions</h2>
+      </div>
+      <div class="cv-block__body cv-block__body--plain">
+        <ul class="cv-list">
+          <li><strong>Growth Optimizer (GO).</strong> Developed a growth-inspired learning&ndash;reflection framework that combines knowledge acquisition, experience accumulation, and adaptive reflection for continuous and discrete optimization.</li>
+          <li><strong>Alpha Evolution (AE).</strong> Developed an evolutionary framework using evolution-path adaptation and matrix-based generation to support adaptive information evolution.</li>
+          <li><strong>Optimization-State and Strategy Adaptation.</strong> Investigated the progression from search-state recognition to adaptive strategy control through OSCOA, OAGO, HILABC, and multi-strategy differential evolution.</li>
+          <li><strong>GPU/CUDA Gradient Growth Optimizer.</strong> Designed a GPU-parallel implementation reporting up to 7.8&times; speed-up over its CPU counterpart for the evaluated numerical optimization settings.</li>
+          <li><strong>Learning-Assisted Large-Scale Optimization.</strong> Combined learning, sparse decision representations, adaptive action selection, and surrogate information to improve search in large-scale and complex settings.</li>
+          <li><strong>PlatECO Platform.</strong> Independently developed an open-source platform integrating algorithm implementation, batch evaluation, statistical comparison, and visualization for reproducible optimization research.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="cv-block">
+      <div class="cv-block__head">
+        <div class="icon-tile"><svg class="icon"><use href="#i-book"/></svg></div>
+        <h2>Selected Publications</h2>
+      </div>
+      <div class="cv-block__body cv-block__body--plain">
+        <ol class="cv-pub-list">
+          <li class="cv-pub">
+            <div class="cv-pub__title">Growth Optimizer: A Powerful Metaheuristic Algorithm for Solving Continuous and Discrete Global Optimization Problems</div>
+            <div class="cv-pub__meta">Qingke Zhang*, Hao Gao, Zhi-Hui Zhan, Junqing Li, Huaxiang Zhang &middot; Knowledge-Based Systems 261:110206, 2023 <span class="tag tag--gold">ESI Highly Cited</span></div>
+          </li>
+          <li class="cv-pub">
+            <div class="cv-pub__title">Vector Coevolving Particle Swarm Optimization Algorithm</div>
+            <div class="cv-pub__meta">Qingke Zhang*, Weiguo Liu, Xiangxu Meng, Bo Yang, Athanasios V. Vasilakos &middot; Information Sciences 394&ndash;395:273&ndash;298, 2017</div>
+          </li>
+          <li class="cv-pub">
+            <div class="cv-pub__title">An Efficient Optimization State-Based Coyote Optimization Algorithm and Its Applications</div>
+            <div class="cv-pub__meta">Qingke Zhang*, Xianglong Bu, Zhi-Hui Zhan, Junqing Li, Huaxiang Zhang &middot; Applied Soft Computing 147:110827, 2023</div>
+          </li>
+          <li class="cv-pub">
+            <div class="cv-pub__title">Quadruple Parameter Adaptation Growth Optimizer With Integrated Distribution, Confrontation, and Balance Features for Optimization</div>
+            <div class="cv-pub__meta">Hao Gao, Qingke Zhang*, Xianglong Bu, Huaxiang Zhang &middot; Expert Systems with Applications 235:121218, 2024</div>
+          </li>
+          <li class="cv-pub">
+            <div class="cv-pub__title">Multi-Strategy Differential Evolution Algorithm Based on Adaptive Hash Clustering and Its Application in Wireless Sensor Networks</div>
+            <div class="cv-pub__meta">Xianglong Bu, Qingke Zhang*, Hao Gao, Huaxiang Zhang &middot; Expert Systems with Applications 246:123214, 2024</div>
+          </li>
+          <li class="cv-pub">
+            <div class="cv-pub__title">Alpha Evolution: An Efficient Evolutionary Algorithm With Evolution Path Adaptation and Matrix Generation</div>
+            <div class="cv-pub__meta">Hao Gao, Qingke Zhang* &middot; Engineering Applications of Artificial Intelligence 137:109202, 2024 <span class="tag tag--gold">ESI Highly Cited</span></div>
+          </li>
+          <li class="cv-pub">
+            <div class="cv-pub__title">Sparse-Driven Auxiliary Mask Regulation and Hierarchical Action Selection for Large-Scale Multi-Objective Optimization</div>
+            <div class="cv-pub__meta">Shuzhao Pang, Qingke Zhang*, Zhi-Hui Zhan, Junqing Li, Huaxiang Zhang &middot; Expert Systems with Applications 302:130489, 2026</div>
+          </li>
+          <li class="cv-pub">
+            <div class="cv-pub__title">Adversarial Game Optimization: A Game-Theoretic Metaheuristic for Efficient Complex Optimization and Engineering Applications</div>
+            <div class="cv-pub__meta">Conglin Li, Qingke Zhang*, Junqing Li, Sicen Tao, Diego Oliva &middot; Information Sciences 735:123022, 2026</div>
+          </li>
+          <li class="cv-pub">
+            <div class="cv-pub__title">Multi-Strategy Boosted Dung Beetle Optimizer and Its Applications for Photovoltaic Models and Engineering Applications</div>
+            <div class="cv-pub__meta">Xiaoyu Liu, Qingke Zhang*, Junqing Li, Huaxiang Zhang &middot; International Journal of Machine Learning and Cybernetics 16:10667&ndash;10701, 2025</div>
+          </li>
+          <li class="cv-pub">
+            <div class="cv-pub__title">A Hierarchical Learning Based Artificial Bee Colony Algorithm for Numerical Global Optimization and Its Applications</div>
+            <div class="cv-pub__meta">Qingke Zhang*, Xianglong Bu, Hao Gao, Tianqi Li, Huaxiang Zhang &middot; Applied Intelligence 54:169&ndash;200, 2024</div>
+          </li>
+          <li class="cv-pub">
+            <div class="cv-pub__title">GPU/CUDA-Accelerated Gradient Growth Optimizer for Efficient Complex Numerical Global Optimization</div>
+            <div class="cv-pub__meta">Qingke Zhang*, Wenliang Chen, Shuzhao Pang, Sicen Tao, Conglin Li, Xin Yin &middot; Parallel Computing 126:103160, 2025</div>
+          </li>
+          <li class="cv-pub">
+            <div class="cv-pub__title">Pulse-Strategy Collective Learning Swarm Optimizer for Large-Scale Global Optimization</div>
+            <div class="cv-pub__meta">Xiaoyu Liu, Qingke Zhang*, Shuzhao Pang, Jiajun Sun, Huaxiang Zhang &middot; Applied Intelligence 55:777, 2025</div>
+          </li>
+        </ol>
+        <p class="cv-note">* Corresponding author.</p>
+      </div>
+    </div>
+
+    <div class="cv-block">
+      <div class="cv-block__head">
+        <div class="icon-tile"><svg class="icon"><use href="#i-medal"/></svg></div>
+        <h2>Patents and Research Translation</h2>
+      </div>
+      <div class="cv-block__body cv-block__body--plain">
+        <ul class="cv-list">
+          <li><strong>Five granted Chinese invention patents</strong>, first inventor on four of them.</li>
+          <li>Core inventions cover a parameter-adaptive Growth Optimizer, biological sequence alignment, multilevel-threshold image segmentation, and gene-sequence alignment.</li>
+          <li>Research outputs have been extended to bioinformatics, medical and engineering image analysis, sensor deployment, photovoltaic parameter estimation, energy-system optimization, and distributed scheduling.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="cv-block">
+      <div class="cv-block__head">
+        <div class="icon-tile"><svg class="icon"><use href="#i-database"/></svg></div>
+        <h2>Research Projects</h2>
+      </div>
+      <div class="cv-block__body">
+        <div class="cv-item">
+          <div class="cv-item__head"><h3>National Natural Science Foundation of China (NSFC)</h3><span class="cv-period">2021 &ndash; 2024</span></div>
+          <div class="cv-item__meta">Young Scientists Fund, No. 62006144 | Principal Investigator</div>
+          <p>Large-scale global optimization for biological multiple-sequence alignment; completed.</p>
+        </div>
+        <div class="cv-item">
+          <div class="cv-item__head"><h3>Postdoctoral Research Project</h3><span class="cv-period">2018 &ndash; 2021</span></div>
+          <div class="cv-item__meta">Shandong Normal University | Principal Investigator</div>
+          <p>Optimization theory and methods for complex high-dimensional problems; completed.</p>
+        </div>
+        <div class="cv-item">
+          <div class="cv-item__head"><h3>Industry&ndash;University Cooperative Education Project</h3><span class="cv-period">2018 &ndash; 2020</span></div>
+          <div class="cv-item__meta">Ministry of Education, China | Principal Investigator</div>
+          <p>Curriculum development and reform of Mobile Computing under the new-engineering background; completed.</p>
+        </div>
+        <div class="cv-item">
+          <div class="cv-item__head"><h3>University Young Faculty Project</h3><span class="cv-period">2018 &ndash; 2019</span></div>
+          <div class="cv-item__meta">Shandong Normal University | Principal Investigator</div>
+          <p>Particle swarm optimization with aggregation&ndash;dispersion cooperation; completed.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="cv-block">
+      <div class="cv-block__head">
+        <div class="icon-tile"><svg class="icon"><use href="#i-graduation-cap"/></svg></div>
+        <h2>Teaching and Mentoring</h2>
+      </div>
+      <div class="cv-block__body cv-block__body--plain">
+        <ul class="cv-list">
+          <li>Teaches five courses across undergraduate, master's and doctoral programs.</li>
+          <li>Recipient of the Shandong Normal University Outstanding Teaching Award.</li>
+          <li>Principal investigator of the doctoral-course reform project <em>Optimization Theory and Methods</em> (2026&ndash;2028).</li>
+          <li>Supervised 20+ master's students; mentees received the National Graduate Scholarship and Outstanding Master's Thesis awards.</li>
+          <li>Guided national-level undergraduate innovation training projects; mentored student teams to 50+ awards in academic competitions, including the China Software Cup and mathematical modeling contests.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="cv-block" style="margin-bottom: 0;">
+      <div class="cv-block__head">
+        <div class="icon-tile"><svg class="icon"><use href="#i-trophy"/></svg></div>
+        <h2>Honours and Academic Service</h2>
+      </div>
+      <div class="cv-block__body cv-block__body--plain">
+        <ul class="cv-list">
+          <li>Member of the Institute of Electrical and Electronics Engineers (IEEE), USA, and of the China Computer Federation (CCF).</li>
+          <li>Reviewer for international SCI journals, including <em>IEEE TEVC</em>, <em>IEEE TRAMI</em>, <em>IEEE TNNLS</em>, <em>IEEE TFS</em>, <em>IEEE TII</em>, <em>IEEE TETCI</em>, <em>IEEE TKDE</em>, <em>Information Sciences</em>, <em>Knowledge-Based Systems</em>, <em>Swarm and Evolutionary Computation</em>, <em>Expert Systems with Applications</em>, <em>Engineering Applications of Artificial Intelligence</em>, and <em>Applied Soft Computing</em>.</li>
+          <li>Reviewer for major international conferences, including IEEE CEC and ACM GECCO.</li>
+          <li>Council Member of the Shandong Association of Artificial Intelligence; Deputy Secretary-General of its Computational Intelligence Committee.</li>
+          <li>Recipient of two Outstanding Academic Paper Awards from the Shandong Association of Artificial Intelligence.</li>
+          <li>Provincial Outstanding Trainee in the young-faculty teaching-capacity development program; Outstanding Graduate of Shandong University and Shandong Province.</li>
+          <li>China Scholarship Council (CSC) Visiting Scholar Award, 12 months (CSC No. 202508370145).</li>
+        </ul>
+      </div>
+    </div>
   </div>
 </div>
-
-{% include cv-section.html icon="users" title="Academic Service" title_zh="学术服务" body='
-<ul>
-<li><span class="i18n-en">Council Member, Shandong Artificial Intelligence Association</span><span class="i18n-zh">山东省人工智能学会理事</span></li>
-<li><span class="i18n-en">Deputy Secretary-General, Computational Intelligence Specialized Committee</span><span class="i18n-zh">山东省人工智能学会计算智能专委会副秘书长</span></li>
-<li><span class="i18n-en">Committee Member, Optimization Scheduling and Decision Specialized Committee</span><span class="i18n-zh">山东省人工智能学会优化调度与决策专委会委员</span></li>
-<li><span class="i18n-en">Member, China Computer Federation (CCF); Member, IEEE</span><span class="i18n-zh">CCF 会员；IEEE 会员</span></li>
-<li><span class="i18n-en">Member, Operations Research Society of China</span><span class="i18n-zh">中国运筹学学会委员</span></li>
-<li><span class="i18n-en">Reviewer for 20+ SCI journals and CCF conferences</span><span class="i18n-zh">20 余个 SCI 期刊与 CCF 会议审稿人</span></li>
-</ul>
-' %}
-
-{% include cv-section.html icon="calendar" title="Visiting Plan" title_zh="访学计划" body='
-<p><span class="i18n-en">CSC-funded Visiting Scholar, 12 months, expected to start in <strong>2027</strong>.</span><span class="i18n-zh">CSC 公派访问学者，时长 12 个月，预计 <strong>2027</strong> 年到岗。</span></p>
-' %}
-
-{% include cv-section.html icon="mail" title="Contact" title_zh="联系方式" body='
-<ul>
-<li><span class="i18n-en">Email</span><span class="i18n-zh">邮箱</span>: <strong>tsingke@sdnu.edu.cn</strong></li>
-<li><span class="i18n-en">Office: Room 402/404, Wencong Building, Changqinghu Campus, Shandong Normal University</span><span class="i18n-zh">办公地点：山东师范大学长清湖校区文淙楼 402/404 室</span></li>
-<li>ORCID: <a href="https://orcid.org/0000-0003-3960-172X">0000-0003-3960-172X</a></li>
-<li>GitHub: <a href="https://github.com/tsingke">github.com/tsingke</a></li>
-</ul>
-' %}

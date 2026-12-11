@@ -96,7 +96,7 @@ bundle exec jekyll serve -l -H localhost --config _config.yml,_config_docker.yml
 | 🔬 研究方向/项目/专利 | `_data/lab.yml` |
 | 📧 联系方式 | `_data/contact.yml` |
 | 🏆 培养成果 | `_data/students.yml` |
-| 📄 简历 PDF | 覆盖 `files/main-en.pdf` / `main-zh.pdf` |
+| 📄 简历 PDF | 覆盖 `files/CV-Qingke-Zhang.pdf` |
 | 🧭 导航栏 | `_data/navigation.yml` |
 | 🌐 中英文案 | `_data/i18n.yml`（en/zh 两套） |
 
