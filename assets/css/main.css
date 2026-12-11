@@ -540,6 +540,7 @@ hr { border: 0; border-top: 1px solid var(--c-border); margin: var(--s-12) 0; }
     animation: none;
   }
   .hero__photo::before { display: none; }
+  .hero__photo:hover { box-shadow: none; }
   .hero__photo img {
     aspect-ratio: 3 / 4; border-radius: 16px;
     object-fit: cover; object-position: center top; box-shadow: none;
