@@ -3,7 +3,7 @@ title: "Growth Optimizer: A Powerful Metaheuristic Algorithm for Solving Continu
 collection: publications
 category: manuscripts
 permalink: /publication/2023-01-15-growth-optimizer
-excerpt: 'ESI Highly Cited Paper. 204 citations (OpenAlex).'
+excerpt: 'ESI Highly Cited Paper. 243 citations (Google Scholar).'
 date: 2023-01-15
 venue: 'Knowledge-Based Systems, vol. 261, 110206'
 citation: 'Q. Zhang*, H. Gao, Z.-H. Zhan, J. Li, and H. Zhang (2023). &quot;Growth Optimizer: A Powerful Metaheuristic Algorithm for Solving Continuous and Discrete Global Optimization Problems.&quot; <i>Knowledge-Based Systems</i>, 261, 110206.'
@@ -29,4 +29,4 @@ bibtex: |
     pages     = {110206}
   }
 ---
-**ESI Highly Cited Paper. 204 citations (OpenAlex). A powerful metaheuristic inspired by individual growth and social development.**
+**ESI Highly Cited Paper. 243 citations (Google Scholar). A powerful metaheuristic inspired by individual growth and social development.**
