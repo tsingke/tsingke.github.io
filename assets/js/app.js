@@ -5,16 +5,10 @@
 (function () {
   'use strict';
 
-  // v2：默认英文。旧键（自动按浏览器语言保存）不再读取，避免老访客被锁定为中文。
-  var STORE_KEY = 'qk-lang-v2';
-
   /* ---------- i18n 语言切换 ---------- */
+  // 页面始终以英文初始化，不读取也不保存语言偏好；
+  // 语言按钮只切换当前页面，刷新或跳转后回到英文默认。
   function getLang() {
-    try {
-      var saved = localStorage.getItem(STORE_KEY);
-      if (saved === 'en' || saved === 'zh') return saved;
-    } catch (e) {}
-    // 默认英文；用户手动切换后记住选择
     return 'en';
   }
 
@@ -46,7 +40,6 @@
     Array.prototype.forEach.call(toggles, function (b) {
       b.textContent = lang === 'zh' ? 'EN' : '中文';
     });
-    try { localStorage.setItem(STORE_KEY, lang); } catch (e) {}
   }
 
   /* ---------- 主题切换（黑白模式）---------- */
