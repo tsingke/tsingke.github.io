@@ -1,0 +1,52 @@
+---
+layout: page
+permalink: /research/
+title: "Research"
+subtitle: "From search mechanisms to learning-assisted solving — algorithms, computing, and real-world problems."
+---
+{% include base_path %}
+
+<div class="research-intro">
+  <div class="i18n-en">
+    <p>Our group studies the theory, algorithms, and engineering applications of intelligent optimization — from evolutionary and swarm mechanisms to learning-assisted search, parallel computing, and real-world problems in bioinformatics, energy, manufacturing, and beyond.</p>
+  </div>
+  <div class="i18n-zh">
+    <p>课题组围绕智能优化的理论、算法与工程应用展开研究——从演化与群体机制到学习辅助搜索、并行计算，并延伸到生物信息、能源、制造等真实问题。</p>
+  </div>
+</div>
+
+<div class="grid grid--3 research-grid">
+  {% for d in site.data.research %}
+  <article class="card research-card">
+    <div class="research-card__top">
+      <div class="icon-tile"><svg class="icon"><use href="#i-{{ d.icon }}"/></svg></div>
+      <span class="research-card__num">0{{ forloop.index }}</span>
+    </div>
+    <h3><span class="i18n-en">{{ d.title }}</span><span class="i18n-zh">{{ d.title_zh }}</span></h3>
+    <p><span class="i18n-en">{{ d.text }}</span><span class="i18n-zh">{{ d.text_zh }}</span></p>
+  </article>
+  {% endfor %}
+</div>
+
+<section class="cta-banner">
+  <div class="dots"></div>
+  <h2><span class="i18n-en">Explore the work</span><span class="i18n-zh">深入了解</span></h2>
+  <p>
+    <span class="i18n-en">Browse our publications, the open-source PlatECO platform, and the team behind the research.</span>
+    <span class="i18n-zh">浏览论文发表、开源平台 PlatECO 与课题组成员。</span>
+  </p>
+  <div class="hero__ctas" style="justify-content:center;">
+    <a class="btn btn--light" href="{{ base_path }}/publications/">
+      <svg class="icon"><use href="#i-file-text"/></svg>
+      <span class="i18n-en i18n-inline">Publications</span><span class="i18n-zh i18n-inline">论文发表</span>
+    </a>
+    <a class="btn btn--ghost" href="https://github.com/tsingke" target="_blank" rel="noopener">
+      <svg class="icon"><use href="#i-code"/></svg>
+      <span class="i18n-en i18n-inline">PlatECO Platform</span><span class="i18n-zh i18n-inline">PlatECO 平台</span>
+    </a>
+    <a class="btn btn--ghost" href="{{ base_path }}/lab/">
+      <svg class="icon"><use href="#i-users"/></svg>
+      <span class="i18n-en i18n-inline">CILab Team</span><span class="i18n-zh i18n-inline">课题组成员</span>
+    </a>
+  </div>
+</section>

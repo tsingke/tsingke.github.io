@@ -6,6 +6,10 @@ main:
     key: home
     url: /
 
+  - title: "Research"
+    key: research
+    url: /research/
+
   - title: "Publications"
     key: publications
     url: /publications/

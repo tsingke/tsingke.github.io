@@ -1,0 +1,50 @@
+# 研究方向（Research 页）
+# icon=图标名；title/title_zh；text/text_zh
+
+- icon: "atom"
+  title: "Evolutionary & Swarm Intelligence"
+  title_zh: "进化计算与群体智能"
+  text: "Constructing interpretable, scalable global search mechanisms from collective behaviour."
+  text_zh: "从群体协同行为中构造可解释、可扩展的全局搜索机制。"
+
+- icon: "network"
+  title: "Large-scale Optimization"
+  title_zh: "复杂高维优化"
+  text: "Keeping algorithms oriented in decision spaces with thousands of dimensions."
+  text_zh: "让算法在上千维决策空间中仍保持方向感。"
+
+- icon: "activity"
+  title: "Dynamic Optimization"
+  title_zh: "动态优化"
+  text: "Sensing, predicting, and relocating quickly when objectives and environments keep changing."
+  text_zh: "在目标与环境持续变化时快速感知、预测和重定位。"
+
+- icon: "lightbulb"
+  title: "Learning-assisted Optimization"
+  title_zh: "机器学习与优化"
+  text: "Using learning models to understand search, and optimization to shape learning in return."
+  text_zh: "用学习模型理解搜索，用优化方法反向塑造学习。"
+
+- icon: "message-square"
+  title: "LLM-assisted Optimization"
+  title_zh: "大语言模型辅助优化"
+  text: "Turning natural-language knowledge into verifiable search priors and algorithm structures."
+  text_zh: "把自然语言知识转化为可验证的搜索先验与算法结构。"
+
+- icon: "cpu"
+  title: "GPU & Distributed Computing"
+  title_zh: "GPU 分布式并行"
+  text: "Reformulating search as computational graphs suited to massively parallel hardware."
+  text_zh: "把搜索过程重构为适合大规模并行硬件的计算图。"
+
+- icon: "flask"
+  title: "Bioinformatics Sequence Analysis"
+  title_zh: "生物信息学序列分析"
+  text: "Finding computable biological patterns across sequence, structure, and function."
+  text_zh: "在序列、结构与功能之间寻找可计算的生物规律。"
+
+- icon: "gears"
+  title: "Complex Multi-Objective Optimization"
+  title_zh: "复杂多目标优化研究"
+  text: "Reliable, interpretable trade-offs under conflicting objectives, complex constraints, and limited budgets."
+  text_zh: "在冲突目标、复杂约束与有限预算之间，寻找可靠、可解释的权衡方案。"
