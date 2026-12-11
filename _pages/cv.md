@@ -14,7 +14,8 @@ redirect_from:
       <img class="cv-photo" src="{{ base_path }}/images/photo-portrait.jpg" alt="Qingke Zhang">
       <h2>Qingke Zhang</h2>
       <p class="cv-role">D.Eng. · Associate Professor</p>
-      <p class="cv-role">Master's Supervisor · IEEE Member · CSC Awardee</p>
+      <p class="cv-role">Master's Supervisor · IEEE Member</p>
+      <p class="cv-role">CSC Visiting Scholar Awardee</p>
       <ul class="cv-facts">
         <li><svg class="icon"><use href="#i-map-pin"/></svg> Jinan, Shandong, China</li>
         <li><svg class="icon"><use href="#i-user"/></svg> Chinese nationality</li>
