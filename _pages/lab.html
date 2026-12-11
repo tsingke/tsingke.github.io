@@ -72,24 +72,25 @@ redirect_from:
   </div>
 </article>
 
-<!-- ===== 研究领域 ===== -->
+<!-- ===== 研究方向（入口） ===== -->
 <div style="height: var(--s-8);"></div>
-<h2 class="pub-section-title"><span class="i18n-en">Research Directions</span><span class="i18n-zh">研究方向</span></h2>
-<div class="grid grid--3" style="gap: var(--s-3); margin-bottom: var(--s-8);">
-  {% for d in site.data.lab.directions %}
-    {% include card.html icon=d.icon title=d.title title_zh=d.title_zh text=d.text text_zh=d.text_zh %}
-  {% endfor %}
-</div>
-
-<div class="card" style="display:flex; gap: var(--s-8); align-items:center; flex-wrap:wrap; background: var(--c-gradient-soft);">
-  <div style="flex:1; min-width: 280px;">
-    <h3><span class="i18n-en">Research Network</span><span class="i18n-zh">研究网络</span></h3>
-    <p style="margin-top: var(--s-2);"><span class="i18n-en">Our research spans intelligent optimization, evolutionary computation, and parallel intelligent computing, connecting theory with real-world engineering applications such as UAV path planning, bioinformatics, intelligent diagnosis, advanced manufacturing, and energy-system optimization.</span><span class="i18n-zh">我们的研究覆盖智能优化、演化计算与并行智能计算，连接理论与实际工程应用——如无人机路径规划、生物信息、智能诊断、先进制造与能源系统优化。</span></p>
+<h2 class="pub-section-title"><span class="i18n-en">Research</span><span class="i18n-zh">研究方向</span></h2>
+<article class="card research-teaser">
+  <div class="research-teaser__body">
+    <h3><span class="i18n-en">Eight directions, one agenda</span><span class="i18n-zh">八大方向，一条主线</span></h3>
+    <p><span class="i18n-en">From evolutionary and swarm intelligence to learning-assisted optimization, GPU computing, and bioinformatics — connecting theory with real-world engineering problems.</span><span class="i18n-zh">从演化与群体智能到学习辅助优化、GPU 计算与生物信息，连接理论与真实工程问题。</span></p>
+    <a class="btn btn--sm" href="{{ base_path }}/research/">
+      <svg class="icon"><use href="#i-atom"/></svg>
+      <span class="i18n-en i18n-inline">Explore Research</span><span class="i18n-zh i18n-inline">查看研究方向</span>
+    </a>
   </div>
-  <div style="flex:1; min-width: 280px;">
-    <svg viewBox="0 0 640 360" style="width:100%; max-width:460px;"><use href="#i-network-lab"/></svg>
+  <div class="research-teaser__tags">
+    <span class="tag"><span class="i18n-en i18n-inline">Evolutionary &amp; Swarm Intelligence</span><span class="i18n-zh i18n-inline">进化计算与群体智能</span></span>
+    <span class="tag"><span class="i18n-en i18n-inline">Learning-assisted Optimization</span><span class="i18n-zh i18n-inline">机器学习与优化</span></span>
+    <span class="tag"><span class="i18n-en i18n-inline">GPU &amp; Distributed Computing</span><span class="i18n-zh i18n-inline">GPU 分布式并行</span></span>
+    <span class="tag"><span class="i18n-en i18n-inline">Bioinformatics</span><span class="i18n-zh i18n-inline">生物信息学</span></span>
   </div>
-</div>
+</article>
 
 <!-- ===== PlatECO ===== -->
 {% if site.data.lab.platform %}
