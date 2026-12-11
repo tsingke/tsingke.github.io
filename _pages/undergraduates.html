@@ -1,0 +1,119 @@
+---
+layout: page
+permalink: /undergraduates/
+title: "Undergraduate Supervision"
+subtitle: "Theses, competitions, and research projects of undergraduates supervised at Shandong Normal University."
+redirect_from:
+  - /students/undergraduate/
+---
+{% include base_path %}
+
+{% assign ug = site.data.undergraduates %}
+{% assign cur = ug | where: "status", "current" %}
+{% assign grad = ug | where: "status", "graduated" %}
+{% assign years = grad | map: "cohort" | uniq | sort | reverse %}
+
+<div class="ug-intro">
+  <div class="i18n-en">
+    <p>Since 2018 I have supervised <strong>{{ grad.size }}</strong> undergraduate theses at Shandong Normal University. The topics span swarm intelligence, evolutionary computation, and their applications — from algorithm design and benchmarking to engineering problems such as path planning, image segmentation, and bioinformatics. Many of these projects grew into conference papers, patents, or continued research in graduate school.</p>
+  </div>
+  <div class="i18n-zh">
+    <p>自 2018 年起，我在山东师范大学累计指导本科毕业论文 <strong>{{ grad.size }}</strong> 篇，选题覆盖群体智能、演化计算及其应用——从算法设计与基准测试，到路径规划、图像分割、生物信息等工程问题。不少工作后续发展为学术论文、专利，或延续为研究生阶段的研究方向。</p>
+  </div>
+</div>
+
+<div class="stats ug-stats">
+  <div class="stat">
+    <div class="stat__num">{{ ug.size }}</div>
+    <div class="stat__label"><span class="i18n-en">Undergraduates</span><span class="i18n-zh">指导本科生</span></div>
+  </div>
+  <div class="stat">
+    <div class="stat__num">{{ grad.size }}</div>
+    <div class="stat__label"><span class="i18n-en">Theses Supervised</span><span class="i18n-zh">指导毕业论文</span></div>
+  </div>
+  <div class="stat">
+    <div class="stat__num">{{ cur.size }}</div>
+    <div class="stat__label"><span class="i18n-en">Current Students</span><span class="i18n-zh">在读本科生</span></div>
+  </div>
+  <div class="stat">
+    <div class="stat__num">{{ years.size }}</div>
+    <div class="stat__label"><span class="i18n-en">Graduating Classes</span><span class="i18n-zh">覆盖届别</span></div>
+  </div>
+</div>
+
+<h2 class="pub-section-title" style="margin-top: var(--s-16);"><span class="i18n-en">Current Undergraduates</span><span class="i18n-zh">在读本科生</span></h2>
+<p class="ug-lede">
+  <span class="i18n-en">Students currently working with the group.</span>
+  <span class="i18n-zh">目前正在课题组参与学习和研究的本科生。</span>
+</p>
+<div class="grid grid--5 ug-grid">
+  {% for p in cur %}
+    {% include ug-card.html p=p %}
+  {% endfor %}
+</div>
+
+<h2 class="pub-section-title" style="margin-top: var(--s-16);"><span class="i18n-en">Graduation Theses</span><span class="i18n-zh">毕业论文指导</span></h2>
+<p class="ug-lede">
+  <span class="i18n-en">The full roster of supervised theses, grouped by class year. Use the filters to browse a single cohort.</span>
+  <span class="i18n-zh">历年指导的毕业论文名录，按届别整理，可用筛选器查看单届学生。</span>
+</p>
+
+<div class="ug-filter" id="ug-filter" role="group" aria-label="Filter by class year">
+  <button type="button" class="ug-chip is-active" data-filter="all" aria-pressed="true">
+    <span class="i18n-en i18n-inline">All</span><span class="i18n-zh i18n-inline">全部</span>
+    <span class="ug-chip__num">{{ grad.size }}</span>
+  </button>
+  {% for y in years %}
+    {% assign group = grad | where: "cohort", y %}
+    <button type="button" class="ug-chip" data-filter="{{ y }}">
+      <span class="i18n-en i18n-inline">{{ y }}</span><span class="i18n-zh i18n-inline">{{ y }} 届</span>
+      <span class="ug-chip__num">{{ group.size }}</span>
+    </button>
+  {% endfor %}
+</div>
+
+<p class="ug-count">
+  <span class="i18n-en i18n-inline">Showing <b data-ug-count>{{ grad.size }}</b> of {{ grad.size }}</span>
+  <span class="i18n-zh i18n-inline">显示 <b data-ug-count>{{ grad.size }}</b> / 共 {{ grad.size }} 人</span>
+</p>
+
+<div class="grid grid--4 ug-grid" id="ug-grid">
+  {% for p in grad %}
+    {% include ug-card.html p=p %}
+  {% endfor %}
+</div>
+
+<h2 class="pub-section-title" style="margin-top: var(--s-16);"><span class="i18n-en">Competitions &amp; Research</span><span class="i18n-zh">竞赛与科研指导</span></h2>
+<p class="ug-lede">
+  <span class="i18n-en">Beyond theses, I mentor undergraduates in academic competitions and undergraduate research projects.</span>
+  <span class="i18n-zh">除毕业论文外，我还指导本科生参与学科竞赛与大学生创新训练项目。</span>
+</p>
+<div class="grid grid--3">
+  {% for c in site.data.members.undergraduate.competition %}
+  <article class="card ug-highlight">
+    <div class="icon-tile"><svg class="icon"><use href="#i-trophy"/></svg></div>
+    <h3>{{ c.name }}</h3>
+    <p>{{ c.award }}</p>
+    <div class="pub__tags" style="margin-top: var(--s-4);"><span class="tag">{{ c.year }}</span></div>
+  </article>
+  {% endfor %}
+  {% for r in site.data.members.undergraduate.research %}
+  <article class="card ug-highlight">
+    <div class="icon-tile"><svg class="icon"><use href="#i-flask"/></svg></div>
+    <h3>{{ r.name }}</h3>
+    <p>{{ r.project }}</p>
+    <div class="pub__tags" style="margin-top: var(--s-4);"><span class="tag">{{ r.year }}</span></div>
+  </article>
+  {% endfor %}
+</div>
+
+<div class="ug-cta">
+  <div>
+    <h3><span class="i18n-en">Interested in working with the group?</span><span class="i18n-zh">对课题组的研究感兴趣？</span></h3>
+    <p><span class="i18n-en">Undergraduates are welcome to join our seminars and research projects.</span><span class="i18n-zh">欢迎优秀本科生加入课题组的讨论班与科研项目。</span></p>
+  </div>
+  <div class="ug-cta__actions">
+    <a class="btn btn--sm" href="{{ base_path }}/recruiting/"><span class="i18n-en">Join Us</span><span class="i18n-zh">加入我们</span></a>
+    <a class="btn btn--sm btn--outline" href="{{ base_path }}/lab/"><span class="i18n-en">Back to CILab</span><span class="i18n-zh">返回 CILab</span></a>
+  </div>
+</div>

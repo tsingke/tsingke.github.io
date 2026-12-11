@@ -1,0 +1,25 @@
+<article class="card ug-card" data-cohort="{{ include.p.cohort }}">
+  <div class="ug-card__top">
+    <span class="ug-avatar" aria-hidden="true">{{ include.p.name | slice: 0, 1 }}</span>
+    <div class="ug-card__id">
+      <h3>{{ include.p.name }}</h3>
+      <span class="ug-meta">
+        {% if include.p.status == 'current' %}
+          <span class="i18n-en i18n-inline">{{ include.p.cohort }} Intake</span><span class="i18n-zh i18n-inline">{{ include.p.cohort }} 级</span>
+          <span class="tag tag--q1 ug-now"><span class="i18n-en i18n-inline">Current</span><span class="i18n-zh i18n-inline">在读</span></span>
+        {% else %}
+          <span class="i18n-en i18n-inline">Class of {{ include.p.cohort }}</span><span class="i18n-zh i18n-inline">{{ include.p.cohort }} 届</span>
+        {% endif %}
+      </span>
+    </div>
+  </div>
+  {% if include.p.thesis %}
+  <p class="ug-thesis">
+    <span class="ug-label"><span class="i18n-en i18n-inline">Undergraduate Thesis</span><span class="i18n-zh i18n-inline">毕业论文</span></span>
+    <span>{{ include.p.thesis }}</span>
+  </p>
+  {% endif %}
+  {% if include.p.class_name %}
+  <p class="ug-class">{{ include.p.class_name }}</p>
+  {% endif %}
+</article>

@@ -645,6 +645,100 @@ body.modal-open { overflow: hidden; }
 }
 .form-hint.hidden { display: none; }
 
+/* ---------- 本科生名录（Undergraduate Supervision） ---------- */
+.ug-intro { max-width: 780px; }
+.ug-intro p { color: var(--c-text-2); font-size: var(--fs-lg); line-height: var(--lh-normal); }
+.ug-intro strong { color: var(--c-primary); font-weight: var(--fw-extra); }
+
+.ug-stats { grid-template-columns: repeat(4, 1fr); margin-top: var(--s-8); }
+.ug-lede {
+  color: var(--c-text-2); font-size: var(--fs-sm);
+  margin: calc(-1 * var(--s-2)) 0 var(--s-6); max-width: 760px;
+}
+
+.ug-filter { display: flex; flex-wrap: wrap; gap: var(--s-2); margin-bottom: var(--s-4); }
+.ug-chip {
+  display: inline-flex; align-items: center; gap: var(--s-2);
+  padding: var(--s-2) var(--s-4); border: 1px solid var(--c-border);
+  border-radius: var(--r-full); background: var(--c-bg); color: var(--c-text-2);
+  font: inherit; font-size: var(--fs-sm); font-weight: var(--fw-med);
+  cursor: pointer; transition: all .2s ease;
+}
+.ug-chip:hover { color: var(--c-primary); border-color: var(--c-primary); background: var(--c-bg-tint); }
+.ug-chip.is-active { color: #fff; background: var(--c-gradient); border-color: transparent; box-shadow: var(--shadow-md); }
+.ug-chip__num { font-size: var(--fs-xs); font-weight: var(--fw-semi); opacity: .65; }
+.ug-chip.is-active .ug-chip__num { opacity: .85; }
+
+.ug-count { font-size: var(--fs-sm); color: var(--c-text-3); margin-bottom: var(--s-4); }
+.ug-count b { color: var(--c-text); font-weight: var(--fw-semi); }
+
+.ug-grid { align-items: stretch; }
+.ug-card { padding: var(--s-5); display: flex; flex-direction: column; gap: var(--s-3); }
+.ug-card__top { display: flex; align-items: center; gap: var(--s-3); }
+.ug-avatar {
+  flex: none; width: 44px; height: 44px; border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+  background: var(--c-gradient-soft); color: var(--c-primary);
+  font-size: var(--fs-lg); font-weight: var(--fw-extra);
+}
+.ug-card h3 { font-size: var(--fs-base); margin: 0 0 2px; }
+.ug-meta {
+  display: flex; align-items: center; flex-wrap: wrap; gap: var(--s-2);
+  font-size: var(--fs-xs); color: var(--c-text-3);
+}
+.ug-now { font-size: 11px; }
+.ug-thesis { margin: 0; font-size: var(--fs-sm); color: var(--c-text-2); line-height: 1.55; }
+.ug-label {
+  display: block; font-size: 11px; letter-spacing: .06em;
+  text-transform: uppercase; color: var(--c-text-3); margin-bottom: 2px;
+}
+.ug-card .ug-class { margin: 0; font-size: var(--fs-xs); color: var(--c-text-3); }
+.ug-card.is-hidden { display: none; }
+
+.ug-highlight { padding: var(--s-6); }
+.ug-highlight h3 { font-size: var(--fs-lg); }
+
+.ug-cta {
+  display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between;
+  gap: var(--s-6); margin-top: var(--s-16); padding: var(--s-8);
+  border: 1px solid var(--c-border); border-radius: var(--r-2xl);
+  background: var(--c-gradient-soft);
+}
+.ug-cta h3 { font-size: var(--fs-h3); margin-bottom: var(--s-2); }
+.ug-cta p { color: var(--c-text-2); font-size: var(--fs-sm); }
+.ug-cta__actions { display: flex; gap: var(--s-3); flex-wrap: wrap; }
+
+/* CILab 页的本科生培养入口 */
+.ug-teaser {
+  display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between;
+  gap: var(--s-8); background: var(--c-gradient-soft);
+}
+.ug-teaser__body { flex: 1; min-width: 280px; }
+.ug-teaser__body h3 { font-size: var(--fs-h3); margin-bottom: var(--s-3); }
+.ug-teaser__body p { color: var(--c-text-2); font-size: var(--fs-sm); margin-bottom: var(--s-5); max-width: 620px; }
+.ug-teaser__stats { display: flex; gap: var(--s-3); flex-wrap: wrap; }
+.ug-teaser__stat {
+  min-width: 96px; padding: var(--s-4) var(--s-3); text-align: center;
+  background: var(--c-bg); border: 1px solid var(--c-border);
+  border-radius: var(--r-lg); box-shadow: var(--shadow-sm);
+}
+.ug-teaser__stat b {
+  display: block; font-size: 1.6rem; font-weight: var(--fw-extra); line-height: 1.1;
+  background: var(--c-gradient); -webkit-background-clip: text; background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+.ug-teaser__label { display: block; font-size: var(--fs-xs); color: var(--c-text-2); margin-top: var(--s-1); }
+
+@media (max-width: 900px) {
+  .ug-stats { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 1080px) {
+  .site-nav__menu a { padding-left: var(--s-3); padding-right: var(--s-3); }
+}
+@media (max-width: 640px) {
+  .ug-cta { flex-direction: column; align-items: flex-start; }
+}
+
 /* ---------- 滚动显现 ---------- */
 .section-head, .card, .pub-card, .teaching-card, .contact-card, .cv-block {
   opacity: 1; transform: none; transition: opacity .5s var(--ease-out), transform .5s var(--ease-out);

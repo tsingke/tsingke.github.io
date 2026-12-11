@@ -18,6 +18,10 @@ main:
     key: cilab
     url: /lab/
 
+  - title: "Undergraduates"
+    key: undergraduates
+    url: /undergraduates/
+
   - title: "Recruiting"
     key: recruiting
     url: /recruiting/

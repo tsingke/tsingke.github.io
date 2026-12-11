@@ -1,0 +1,349 @@
+# 指导的本科生名录（数据来源：CILab /people 页面）
+# name 姓名 / cohort 届别(毕业届或入学级) / status: current(在读) 或 graduated(已毕业)
+# thesis 毕业论文题目 / class_name 在读班级
+
+undergraduates:
+  - name: "刘丰源"
+    cohort: 2018
+    status: graduated
+    thesis: "基于群体搜索的智能优化方法及其应用研究"
+  - name: "公智"
+    cohort: 2019
+    status: graduated
+    thesis: "新型仿生智能优化方法性能分析与应用研究"
+  - name: "李洪磊"
+    cohort: 2019
+    status: graduated
+    thesis: "基于自适应参数调节机制的差分进化算法改进研究"
+  - name: "翟维程"
+    cohort: 2019
+    status: graduated
+    thesis: "基于群智仿生优化算法的城市物流配送优化问题研究"
+  - name: "赵智萌"
+    cohort: 2019
+    status: graduated
+    thesis: "基于群智协同优化算法的城市交通调度优化问题研究"
+  - name: "刘学淑"
+    cohort: 2020
+    status: graduated
+    thesis: "基于改进灰狼优化算法的神经网络数据预测模型研究"
+  - name: "周明茂"
+    cohort: 2020
+    status: graduated
+    thesis: "基于改进人工蜂群优化算法的神经网络数据预测模型研究"
+  - name: "宁兴良"
+    cohort: 2020
+    status: graduated
+    thesis: "基于Web的在线考试系统的设计与实现"
+  - name: "宋健"
+    cohort: 2020
+    status: graduated
+    thesis: "基于Web的教师综合评价系统设计与实现"
+  - name: "尹子琛"
+    cohort: 2020
+    status: graduated
+    thesis: "基于SSM的智慧社区物业管理系统设计与实现"
+  - name: "崔伟"
+    cohort: 2020
+    status: graduated
+    thesis: "基于改进生物地理学优化算法的高维优化问题研究"
+  - name: "徐广生"
+    cohort: 2020
+    status: graduated
+    thesis: "面向高校教师的教学科研综合管理系统设计与实现"
+  - name: "徐越"
+    cohort: 2020
+    status: graduated
+    thesis: "基于Android的在线订餐系统设计与实现"
+  - name: "李宗晨"
+    cohort: 2020
+    status: graduated
+    thesis: "基于Web的在线辅导答疑系统的设计与实现"
+  - name: "李歌"
+    cohort: 2020
+    status: graduated
+    thesis: "基于粒子群优化算法的神经网络预测模型优化研究"
+  - name: "杨霖"
+    cohort: 2020
+    status: graduated
+    thesis: "基于情感优化策略的新型智能优化算法研究"
+  - name: "沈倩"
+    cohort: 2020
+    status: graduated
+    thesis: "基于Web的日报管理系统设计与实现"
+  - name: "董家宁"
+    cohort: 2020
+    status: graduated
+    thesis: "基于差分进化算法的神经网络数据预测模型优化研究"
+  - name: "郑晓丽"
+    cohort: 2020
+    status: graduated
+    thesis: "基于深度理解与学习的新型智能优化算法研究"
+  - name: "陈亚文"
+    cohort: 2020
+    status: graduated
+    thesis: "基于改进布谷鸟优化算法的神经网络数据预测模型研究"
+  - name: "马亚南"
+    cohort: 2020
+    status: graduated
+    thesis: "面向高校学生社区的文库系统设计与实现"
+  - name: "高鑫"
+    cohort: 2020
+    status: graduated
+    thesis: "基于Web的在线编程评测系统的设计与实现"
+  - name: "于思敏"
+    cohort: 2021
+    status: graduated
+    thesis: "基于智能优化方法的神经网络数据预测研究"
+  - name: "刘家璇"
+    cohort: 2021
+    status: graduated
+    thesis: "基于引力搜索机制的群体智能优化算法及应用研究"
+  - name: "刘振涛"
+    cohort: 2021
+    status: graduated
+    thesis: "基于生物地理学优化算法的机器人路径规划研究"
+  - name: "姜鑫"
+    cohort: 2021
+    status: graduated
+    thesis: "基于分布估计算法的柔性车间作业调度方法研究"
+  - name: "孙旭宁"
+    cohort: 2021
+    status: graduated
+    thesis: "基于差分进化算法的柔性车间作业调度方法研究"
+  - name: "张鹤瀚"
+    cohort: 2021
+    status: graduated
+    thesis: "基于量子智能优化算法的数据分类及应用研究"
+  - name: "杨保亮"
+    cohort: 2021
+    status: graduated
+    thesis: "基于协同差分机制的高维全局优化算法研究"
+  - name: "杨力"
+    cohort: 2021
+    status: graduated
+    thesis: "基于蝙蝠优化算法的高维优化问题研究"
+  - name: "杨金浩"
+    cohort: 2021
+    status: graduated
+    thesis: "基于鲸鱼优化算法的机器人路径规划研究"
+  - name: "杨锐卿"
+    cohort: 2021
+    status: graduated
+    thesis: "基于量子智能优化算法的数据聚类及应用研究"
+  - name: "王新杰"
+    cohort: 2021
+    status: graduated
+    thesis: "基于递归差分机制的大规模全局智能优化算法研究"
+  - name: "王鹏飞"
+    cohort: 2021
+    status: graduated
+    thesis: "基于细菌觅食优化算法的高维优化问题研究"
+  - name: "于文娟"
+    cohort: 2022
+    status: graduated
+    thesis: "基于改进差分进化算法的生物多序列比对应用研究"
+  - name: "于笑雨"
+    cohort: 2022
+    status: graduated
+    thesis: "基于均衡优化策略的智能优化算法理论及应用研究"
+  - name: "宋书婷"
+    cohort: 2022
+    status: graduated
+    thesis: "基于竞争优化策略的新型智能优化算法及应用研究"
+  - name: "张廷闯"
+    cohort: 2022
+    status: graduated
+    thesis: "基于量子粒子群优化算法的多序列比对应用研究"
+  - name: "张雨晴"
+    cohort: 2022
+    status: graduated
+    thesis: "基于Web的高校绩效管理系统设计与实现"
+  - name: "曾瑞阳"
+    cohort: 2022
+    status: graduated
+    thesis: "面向新工科的课程教学系统设计与实现"
+  - name: "苏俊鹏"
+    cohort: 2022
+    status: graduated
+    thesis: "基于蝙蝠优化算法的生物多序列比对应用研究"
+  - name: "贾振兴"
+    cohort: 2022
+    status: graduated
+    thesis: "基于头脑风暴优化方法的智能优化算法理论及应用研究"
+  - name: "邱璇"
+    cohort: 2022
+    status: graduated
+    thesis: "基于教学优化策略的智能优化算法理论及应用研究"
+  - name: "陈欣怡"
+    cohort: 2022
+    status: graduated
+    thesis: "基于Web的志愿服务综合管理系统设计与实现"
+  - name: "陈治宇"
+    cohort: 2022
+    status: graduated
+    thesis: "基于海洋捕食算法的智能优化理论与应用研究"
+  - name: "高龙昊"
+    cohort: 2022
+    status: graduated
+    thesis: "基于Web的高校课题组综合管理系统设计与实现"
+  - name: "丰树欣"
+    cohort: 2023
+    status: graduated
+    thesis: "基于WEB的高校科研团队管理系统设计与实现"
+  - name: "冯志飞"
+    cohort: 2023
+    status: graduated
+    thesis: "基于WEB的课程教学管理系统设计与实现"
+  - name: "李天奇"
+    cohort: 2023
+    status: graduated
+    thesis: "基于多策略协同机制的人工蜂群算法及应用研究"
+  - name: "杜嘉豪"
+    cohort: 2023
+    status: graduated
+    thesis: "基于随机自适应策略的粒子群优化算法及应用研究"
+  - name: "杜芊芊"
+    cohort: 2023
+    status: graduated
+    thesis: "基于分割均衡机制的生物地理学优化算法及应用研究"
+  - name: "汪玉成"
+    cohort: 2023
+    status: graduated
+    thesis: "基于基因靶向引导机制的大规模全局优化算法及应用研究"
+  - name: "王雪峰"
+    cohort: 2023
+    status: graduated
+    thesis: "基于融合策略的新型均衡优化器算法改进及应用研究"
+  - name: "肖威"
+    cohort: 2023
+    status: graduated
+    thesis: "基于多种群协同搜索机制的差分进化算法研究"
+  - name: "赵晓玉"
+    cohort: 2023
+    status: graduated
+    thesis: "基于自适应学习机制的差分进化算法及应用研究"
+  - name: "刘家琦"
+    cohort: 2024
+    status: graduated
+    thesis: "基于爬行动物捕猎机制的智能优化算法及应用研究"
+  - name: "周田羽"
+    cohort: 2024
+    status: graduated
+    thesis: "基于佳点集和纵横交叉的自适应差分进化算法及应用"
+  - name: "宋浩洋"
+    cohort: 2024
+    status: graduated
+    thesis: "基于人工电场模拟机制的智能优化算法及其应用研究"
+  - name: "张瑞君"
+    cohort: 2024
+    status: graduated
+    thesis: "基于随机分形机制的智能优化算法及应用研究"
+  - name: "焦致豪"
+    cohort: 2024
+    status: graduated
+    thesis: "改进的粒子群优化算法及其应用研究"
+  - name: "王森"
+    cohort: 2024
+    status: graduated
+    thesis: "基于冠状病毒免疫机制的智能优化算法及应用研究"
+  - name: "王沛鑫"
+    cohort: 2024
+    status: graduated
+    thesis: "基于天体运行机制的智能优化算法及其应用研究"
+  - name: "董星辰"
+    cohort: 2024
+    status: graduated
+    thesis: "基于知识共享机制的智能优化算法及应用研究"
+  - name: "裴海铮"
+    cohort: 2024
+    status: graduated
+    thesis: "基于物理原子搜索机制的智能优化算法及函数优化研究"
+  - name: "吕凌宇"
+    cohort: 2025
+    status: graduated
+    thesis: "融合差分进化的成长演化算法及三维路径规划应用研究"
+  - name: "姬永安"
+    cohort: 2025
+    status: graduated
+    thesis: "基于多种群协同搜索机制的智能优化算法及应用研究"
+  - name: "景玉增"
+    cohort: 2025
+    status: graduated
+    thesis: "基于群体智能算法的复杂流水车间调度应用研究"
+  - name: "郝科"
+    cohort: 2025
+    status: graduated
+    thesis: "基于智能优化算法的图像阈值分割问题研究"
+  - name: "闫振坤"
+    cohort: 2025
+    status: graduated
+    thesis: "基于改进成长优化算法的微电网控制优化问题研究"
+  - name: "陈增光"
+    cohort: 2025
+    status: graduated
+    thesis: "基于多策略协同机制的差分进化算法及其应用研究"
+  - name: "霍永康"
+    cohort: 2025
+    status: graduated
+    thesis: "基于基因靶向机制的高维全局优化算法及其应用研究"
+  - name: "傅诗圆"
+    cohort: 2026
+    status: graduated
+    thesis: "基于异构学习策略的粒子群优化算法研究"
+  - name: "包瑞"
+    cohort: 2026
+    status: graduated
+    thesis: "基于分层学习机制的粒子群优化算法及其应用研究"
+  - name: "吴晓雨"
+    cohort: 2026
+    status: graduated
+    thesis: "基于多阶段学习的差分进化算法及其应用研究"
+  - name: "周祎"
+    cohort: 2026
+    status: graduated
+    thesis: "基于概率引导机制的自适应粒子群优化算法及应用研究"
+  - name: "宋炳潼"
+    cohort: 2026
+    status: graduated
+    thesis: "面向高并发应用的可扩展内存池框架研究"
+  - name: "张浥青"
+    cohort: 2026
+    status: graduated
+    thesis: "基于多模态病理图像与基因数据的脑胶质瘤生存预测研究"
+  - name: "李雅琪"
+    cohort: 2026
+    status: graduated
+    thesis: "基于多样性增强机制的粒子群优化算法及其应用研究"
+  - name: "郭永鑫"
+    cohort: 2026
+    status: graduated
+    thesis: "基于近邻微分机制的差分进化算法及其应用研究"
+  - name: "陈飞雪"
+    cohort: 2026
+    status: graduated
+    thesis: "基于双策略记忆自适应的差分进化算法及其应用研究"
+  - name: "黄艳艳"
+    cohort: 2026
+    status: graduated
+    thesis: "基于精英驱动机制的粒子群优化算法及应用研究"
+  - name: "吴明琪"
+    cohort: 2025
+    status: current
+    class_name: "计工本2502"
+  - name: "喻沉"
+    cohort: 2025
+    status: current
+    class_name: "计本2501"
+  - name: "赵载翔"
+    cohort: 2025
+    status: current
+    class_name: "计工本2503"
+  - name: "胡兴怡"
+    cohort: 2024
+    status: current
+    class_name: "物联本2401"
+  - name: "张程翔"
+    cohort: 2025
+    status: current
+    class_name: "物联本2501"

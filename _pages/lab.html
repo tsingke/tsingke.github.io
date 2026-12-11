@@ -6,7 +6,6 @@ subtitle: "Research on intelligent optimization and computational intelligence a
 redirect_from:
   - /students/
   - /students/graduate/
-  - /students/undergraduate/
   - /portfolio/
 ---
 
@@ -51,24 +50,27 @@ redirect_from:
 </div>
 
 <h3 class="pub-section-title" style="font-size: var(--fs-base); margin: var(--s-12) 0 var(--s-4);"><span class="i18n-en">Undergraduate Students</span><span class="i18n-zh">本科生培养</span></h3>
-<div class="grid grid--3" style="gap: var(--s-3); margin-bottom: var(--s-8);">
-  {% for t in site.data.members.undergraduate.thesis %}
-  <div class="card"><h3>{{ t.name }}</h3><p style="margin-top: var(--s-2);">{{ t.thesis_title }}</p><div class="pub__tags" style="margin-top: var(--s-3);"><span class="tag">{{ t.year }}</span></div></div>
-  {% endfor %}
-</div>
-<div class="grid grid--3" style="gap: var(--s-3); margin-bottom: var(--s-8);">
-  {% for c in site.data.members.undergraduate.competition %}
-  <div class="card"><h3>{{ c.name }}</h3><p style="margin-top: var(--s-2);">{{ c.award }}</p><div class="pub__tags" style="margin-top: var(--s-3);"><span class="tag">{{ c.year }}</span></div></div>
-  {% endfor %}
-</div>
-<div class="grid grid--3" style="gap: var(--s-3); margin-bottom: var(--s-8);">
-  {% for r in site.data.members.undergraduate.research %}
-  <div class="card"><h3>{{ r.name }}</h3><p style="margin-top: var(--s-2);">{{ r.project }}</p><div class="pub__tags" style="margin-top: var(--s-3);"><span class="tag">{{ r.year }}</span></div></div>
-  {% endfor %}
-</div>
-{% if site.data.members.undergraduate.thesis.size == 0 and site.data.members.undergraduate.competition.size == 0 and site.data.members.undergraduate.research.size == 0 %}
-  <p style="color: var(--c-text-3);">The undergraduate list is being updated. Check back soon.</p>
-{% endif %}
+{% assign ug = site.data.undergraduates %}
+{% assign ug_grad = ug | where: "status", "graduated" %}
+{% assign ug_cur = ug | where: "status", "current" %}
+<article class="card ug-teaser">
+  <div class="ug-teaser__body">
+    <h3><span class="i18n-en">Theses, competitions and undergraduate research</span><span class="i18n-zh">毕业论文 · 学科竞赛 · 科研训练</span></h3>
+    <p>
+      <span class="i18n-en">Since 2018 I have supervised {{ ug_grad.size }} undergraduate theses spanning swarm intelligence, evolutionary computation, and their engineering applications.</span>
+      <span class="i18n-zh">自 2018 年起累计指导本科毕业论文 {{ ug_grad.size }} 篇，选题覆盖群体智能、演化计算及其工程应用。</span>
+    </p>
+    <a class="btn btn--sm" href="{{ base_path }}/undergraduates/">
+      <svg class="icon"><use href="#i-graduation-cap"/></svg>
+      <span class="i18n-en i18n-inline">Browse the full roster</span><span class="i18n-zh i18n-inline">浏览完整名录</span>
+    </a>
+  </div>
+  <div class="ug-teaser__stats">
+    <div class="ug-teaser__stat"><b>{{ ug.size }}</b><span class="ug-teaser__label"><span class="i18n-en i18n-inline">Undergraduates</span><span class="i18n-zh i18n-inline">指导本科生</span></span></div>
+    <div class="ug-teaser__stat"><b>{{ ug_grad.size }}</b><span class="ug-teaser__label"><span class="i18n-en i18n-inline">Theses</span><span class="i18n-zh i18n-inline">毕业论文</span></span></div>
+    <div class="ug-teaser__stat"><b>{{ ug_cur.size }}</b><span class="ug-teaser__label"><span class="i18n-en i18n-inline">Current</span><span class="i18n-zh i18n-inline">在读</span></span></div>
+  </div>
+</article>
 
 <!-- ===== 研究领域 ===== -->
 <div style="height: var(--s-8);"></div>
