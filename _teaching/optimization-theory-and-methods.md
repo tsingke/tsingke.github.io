@@ -4,6 +4,7 @@ title: "Optimization Theory and Methods (最优化理论与方法)"
 collection: teaching
 type: 'PhD course'
 level: phd
+image: "/images/courses/optimization-theory.webp"
 icon: graduation-cap
 permalink: /teaching/optimization-theory-and-methods
 venue: 'School of Computer Science and Artificial Intelligence, Shandong Normal University'

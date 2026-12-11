@@ -18,8 +18,8 @@ main:
     key: teaching
     url: /teaching/
 
-  - title: "CILab"
-    key: cilab
+  - title: "Team"
+    key: team
     url: /lab/
 
   - title: "Undergraduates"

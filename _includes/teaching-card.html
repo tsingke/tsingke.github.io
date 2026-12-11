@@ -1,8 +1,12 @@
 {% include base_path %}
 <article class="teaching-card">
+  {% if include.post.image %}
+  <div class="teaching-card__thumb"><img src="{{ base_path }}{{ include.post.image }}" alt="{{ include.post.title }}" loading="lazy"></div>
+  {% else %}
   <div class="icon-tile">
     <svg class="icon"><use href="#i-{{ include.post.icon | default: 'chalkboard' }}"/></svg>
   </div>
+  {% endif %}
   <div style="min-width:0;">
     {% if include.post.type %}<span class="type-badge">{{ include.post.type }}</span>{% endif %}
     <h3><a href="{{ include.post.url }}">{{ include.post.title }}</a></h3>

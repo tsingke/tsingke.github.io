@@ -4,6 +4,7 @@ title: "Computational Intelligence (计算智能)"
 collection: teaching
 type: 'Undergraduate course'
 level: undergraduate
+image: "/images/courses/computational-intelligence.webp"
 icon: cpu
 permalink: /teaching/computational-intelligence
 venue: 'School of Computer Science and Artificial Intelligence, Shandong Normal University'

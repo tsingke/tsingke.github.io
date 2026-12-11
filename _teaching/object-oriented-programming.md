@@ -4,6 +4,7 @@ title: "Object-Oriented Programming (面向对象程序设计)"
 collection: teaching
 type: 'Undergraduate course'
 level: undergraduate
+image: "/images/courses/object-oriented-programming.webp"
 icon: chalkboard
 permalink: /teaching/object-oriented-programming
 venue: 'School of Computer Science and Artificial Intelligence, Shandong Normal University'

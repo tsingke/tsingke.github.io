@@ -4,6 +4,7 @@ title: "Algorithm Design and Analysis (算法设计与分析)"
 collection: teaching
 type: 'Graduate course'
 level: graduate
+image: "/images/courses/algorithm-design.webp"
 icon: code
 permalink: /teaching/algorithm-design-and-analysis
 venue: 'School of Computer Science and Artificial Intelligence, Shandong Normal University'

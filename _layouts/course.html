@@ -3,6 +3,7 @@ layout: default
 ---
 
 {% include base_path %}
+{% assign course = site.data.courses[page.slug] %}
 {% include hero.html %}
 
 <main class="site-main">
@@ -19,7 +20,10 @@ layout: default
           <span class="tag tag--q2" data-i18n="teaching.graduate">Graduate Course</span>
         {% elsif page.type contains 'PhD' %}
           <span class="tag tag--conf" data-i18n="teaching.phd">PhD Course</span>
+        {% elsif page.type contains 'Shared' %}
+          <span class="tag tag--conf" data-i18n="teaching.shared">Shared Course</span>
         {% endif %}
+        {% if course.internal %}<span class="tag tag--esi" data-i18n="teaching.internal">Internal Training</span>{% endif %}
       </div>
 
       {% if page.semester or page.credits or page.location %}
@@ -27,6 +31,57 @@ layout: default
         {% if page.semester %}<span class="cm-item"><svg class="icon"><use href="#i-calendar"/></svg> <span data-i18n="teaching.semester">Semester</span>: {{ page.semester }}</span>{% endif %}
         {% if page.credits %}<span class="cm-item"><svg class="icon"><use href="#i-book-open"/></svg> <span data-i18n="teaching.credits">Credits</span>: {{ page.credits }}</span>{% endif %}
         {% if page.location %}<span class="cm-item"><svg class="icon"><use href="#i-map-pin"/></svg> <span data-i18n="teaching.location">Location</span>: {{ page.location }}</span>{% endif %}
+      </div>
+      {% endif %}
+
+      {% if course %}
+      <div class="course-hero">
+        <div class="course-hero__media">
+          <img src="{{ base_path }}{{ course.image }}" alt="{{ page.title }}">
+        </div>
+        <div class="course-hero__info">
+          <div class="course-meta" style="margin-bottom: var(--s-4);">
+            <span class="cm-item"><svg class="icon"><use href="#i-code"/></svg> {{ course.code }}</span>
+            <span class="cm-item"><svg class="icon"><use href="#i-users"/></svg> {{ course.level }}</span>
+            <span class="cm-item"><svg class="icon"><use href="#i-list"/></svg> {{ course.chapters_count }} <span data-i18n="teaching.chapter_unit">chapters</span></span>
+          </div>
+          <p class="course-hero__desc">
+            <span class="i18n-en">{{ page.overview | default: course.description | strip_newlines | truncatewords: 26 }}</span>
+            <span class="i18n-zh">{{ course.description }}</span>
+          </p>
+          {% if course.internal %}
+          <p class="course-hero__note" data-i18n="teaching.internal_note">This course is internal to the group; materials require member access.</p>
+          {% endif %}
+        </div>
+      </div>
+      {% endif %}
+
+      {% if course.chapters and course.chapters.size > 0 %}
+      <div class="cv-block">
+        <div class="cv-block__head">
+          <div class="icon-tile"><svg class="icon"><use href="#i-list"/></svg></div>
+          <h2 data-i18n="teaching.chapters">Chapter Overview</h2>
+        </div>
+        <div class="cv-block__body cv-block__body--plain">
+          <ol class="course-outline">
+            {% for ch in course.chapters %}
+            <li><span>{{ ch.num }}</span><b>{{ ch.name }}</b></li>
+            {% endfor %}
+          </ol>
+        </div>
+      </div>
+      {% endif %}
+
+      {% if course.syllabus %}
+      <div class="cv-block">
+        <div class="cv-block__head">
+          <div class="icon-tile"><svg class="icon"><use href="#i-book"/></svg></div>
+          <h2 data-i18n="teaching.syllabus">Syllabus</h2>
+        </div>
+        <details class="course-syllabus">
+          <summary><span data-i18n="teaching.expand_syllabus">Expand full syllabus</span></summary>
+          <div class="course-syllabus__body">{{ course.syllabus | markdownify }}</div>
+        </details>
       </div>
       {% endif %}
 
