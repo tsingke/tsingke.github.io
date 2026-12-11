@@ -941,7 +941,7 @@ body.modal-open { overflow: hidden; }
   background: var(--c-gradient-soft); color: var(--c-primary);
   font-size: var(--fs-lg); font-weight: var(--fw-extra);
 }
-.ug-card h3 { font-size: var(--fs-base); margin: 0 0 2px; }
+.ug-card h3 { font-size: var(--fs-base); margin: 0 0 2px; white-space: nowrap; }
 .ug-name-en {
   font-size: var(--fs-xs); font-weight: var(--fw-med);
   color: var(--c-text-3); white-space: nowrap; margin-left: 2px;
@@ -998,6 +998,7 @@ body.modal-open { overflow: hidden; }
 @media (max-width: 640px) {
   .ug-cta { flex-direction: column; align-items: flex-start; }
   .research-grid { grid-template-columns: 1fr; }
+  .ug-grid { grid-template-columns: 1fr; }
   .cta-banner { padding: var(--s-12) var(--s-5); }
   .ug-timeline { padding-left: var(--s-5); margin-left: 4px; }
   .ug-group::before { left: calc(-1 * var(--s-5) - 7px); }
