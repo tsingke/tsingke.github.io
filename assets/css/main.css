@@ -83,6 +83,7 @@ hr { border: 0; border-top: 1px solid var(--c-border); margin: var(--s-12) 0; }
   display: block; padding: var(--s-2) var(--s-3);
   color: var(--c-text-2); font-weight: var(--fw-med); font-size: var(--fs-sm);
   border-radius: var(--r-md); transition: all .2s ease; white-space: nowrap;
+  text-align: center;
 }
 .site-nav__menu a:hover { color: var(--c-primary); background: var(--c-bg-tint); }
 .site-nav__menu a.active { color: var(--c-primary); background: var(--c-bg-tint); }

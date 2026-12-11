@@ -1,7 +1,7 @@
 ---
 layout: page
 permalink: /recruiting/
-title: "Join Our Group"
+title: "Recruiting"
 subtitle: "Recruiting graduate students in Computer Science and Technology and Computer Technology, as well as outstanding undergraduates."
 ---
 

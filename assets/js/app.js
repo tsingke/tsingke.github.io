@@ -338,10 +338,34 @@
   }
 
   /* ---------- 初始化 ---------- */
+  /* ---------- 导航宽度稳定：按英文标签锁定每项宽度 ---------- */
+  function stabilizeNavWidths() {
+    var links = document.querySelectorAll('.site-nav__links a');
+    if (!links.length) return;
+    // 移动端为整行下拉菜单，不需要固定宽度
+    if (window.innerWidth <= 1200) {
+      Array.prototype.forEach.call(links, function (a) { a.style.minWidth = ''; });
+      return;
+    }
+    var curLang = document.documentElement.getAttribute('data-lang') || 'en';
+    var en = window.I18N && window.I18N.en;
+    // 以英文标签测量宽度（英文通常最长），保证切换中文后按钮宽度不变
+    Array.prototype.forEach.call(links, function (a) {
+      var key = a.getAttribute('data-i18n');
+      var label = en && key ? getByPath(en, key) : null;
+      if (label) a.textContent = label;
+    });
+    Array.prototype.forEach.call(links, function (a) {
+      a.style.minWidth = Math.ceil(a.getBoundingClientRect().width) + 'px';
+    });
+    applyLang(curLang);
+  }
+
   document.addEventListener('DOMContentLoaded', function () {
     applyTheme(getTheme());
     bindThemeToggle();
     applyLang(getLang());
+    stabilizeNavWidths();
     bindLangToggle();
     bindNavToggle();
     bindPubSort();
@@ -350,5 +374,11 @@
     bindContactForm();
     bindStudentDialogs();
     bindReveal();
+
+    var navResizeTimer;
+    window.addEventListener('resize', function () {
+      clearTimeout(navResizeTimer);
+      navResizeTimer = setTimeout(stabilizeNavWidths, 120);
+    });
   });
 })();
