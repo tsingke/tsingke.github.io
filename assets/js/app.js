@@ -366,9 +366,10 @@
     var en = window.I18N && window.I18N.en;
     // 以英文标签测量宽度（英文通常最长），保证切换中文后按钮宽度不变
     Array.prototype.forEach.call(links, function (a) {
-      var key = a.getAttribute('data-i18n');
+      var labelEl = a.querySelector('.nav-label');
+      var key = labelEl ? labelEl.getAttribute('data-i18n') : null;
       var label = en && key ? getByPath(en, key) : null;
-      if (label) a.textContent = label;
+      if (labelEl && label) labelEl.textContent = label;
     });
     Array.prototype.forEach.call(links, function (a) {
       a.style.minWidth = Math.ceil(a.getBoundingClientRect().width) + 'px';

@@ -4,32 +4,40 @@
 main:
   - title: "Home"
     key: home
+    icon: "home"
     url: /
 
   - title: "Research"
     key: research
+    icon: "atom"
     url: /research/
 
   - title: "Publications"
     key: publications
+    icon: "file-text"
     url: /publications/
 
   - title: "Teaching"
     key: teaching
+    icon: "chalkboard"
     url: /teaching/
 
   - title: "Team"
     key: team
+    icon: "users"
     url: /lab/
 
   - title: "Undergraduates"
     key: undergraduates
+    icon: "graduation-cap"
     url: /undergraduates/
 
   - title: "Recruiting"
     key: recruiting
+    icon: "user"
     url: /recruiting/
 
   - title: "Contact"
     key: contact
+    icon: "mail"
     url: /contact/

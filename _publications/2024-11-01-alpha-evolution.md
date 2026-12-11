@@ -12,7 +12,7 @@ screenshot: /images/papers/alpha-evolution.jpg
 code: 'https://github.com/tsingke'
 read: ''
 featured: true
-cites: 92
+cites: 137
 tags: ["ESI", "Q1 Top"]
 keywords: ["Evolutionary computation", "Evolution path adaptation", "Numerical optimization"]
 abstract_zh: |

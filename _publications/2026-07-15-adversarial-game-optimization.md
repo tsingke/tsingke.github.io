@@ -12,7 +12,7 @@ screenshot: /images/papers/adversarial-game-optimization.jpg
 code: 'https://github.com/tsingke'
 read: ''
 featured: true
-cites: 0
+cites: 3
 tags: ["Q1 Top"]
 keywords: ["Metaheuristic", "Game theory", "Engineering applications"]
 abstract_zh: |

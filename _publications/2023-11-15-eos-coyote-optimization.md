@@ -12,7 +12,7 @@ screenshot: /images/papers/eos-coyote-optimization.jpg
 code: 'https://github.com/tsingke'
 read: ''
 featured: true
-cites: 25
+cites: 28
 tags: ["Q1 Top"]
 keywords: ["Coyote optimization", "Optimization state", "Image segmentation"]
 abstract_zh: |

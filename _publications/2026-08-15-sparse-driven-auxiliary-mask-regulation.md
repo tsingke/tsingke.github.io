@@ -12,7 +12,7 @@ screenshot: /images/papers/sparse-driven-auxiliary-mask-regulation.jpg
 code: 'https://github.com/tsingke'
 read: ''
 featured: true
-cites: 1
+cites: 3
 tags: ["Q1 Top"]
 keywords: ["Large-scale optimization", "Multi-objective", "Deep reinforcement learning"]
 abstract_zh: |

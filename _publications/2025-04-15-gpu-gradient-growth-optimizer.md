@@ -12,7 +12,7 @@ screenshot: /images/papers/gpu-gradient-growth-optimizer.jpg
 code: 'https://github.com/tsingke'
 read: ''
 featured: true
-cites: 0
+cites: 3
 tags: ["Q1 Top"]
 keywords: ["GPU/CUDA", "Parallel computing", "Gradient-guided search"]
 abstract_zh: |

@@ -12,7 +12,7 @@ screenshot: /images/papers/hierarchical-learning-artificial-bee-colony.jpg
 code: 'https://github.com/tsingke'
 read: ''
 featured: true
-cites: 8
+cites: 12
 tags: ["Q1 Top"]
 keywords: ["Artificial bee colony", "Hierarchical learning", "Global optimization"]
 abstract_zh: |
