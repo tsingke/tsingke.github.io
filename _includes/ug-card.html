@@ -5,8 +5,7 @@
       <h3>{{ include.p.name }}</h3>
       <span class="ug-meta">
         {% if include.p.status == 'current' %}
-          <span class="i18n-en i18n-inline">{{ include.p.cohort }} Intake</span><span class="i18n-zh i18n-inline">{{ include.p.cohort }} 级</span>
-          <span class="tag tag--q1 ug-now"><span class="i18n-en i18n-inline">Current</span><span class="i18n-zh i18n-inline">在读</span></span>
+          <span class="i18n-en i18n-inline">{{ include.p.cohort }} · Current</span><span class="i18n-zh i18n-inline">{{ include.p.cohort }} 级 · 在读</span>
         {% else %}
           <span class="i18n-en i18n-inline">Class of {{ include.p.cohort }}</span><span class="i18n-zh i18n-inline">{{ include.p.cohort }} 届</span>
         {% endif %}

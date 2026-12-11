@@ -706,7 +706,6 @@ body.modal-open { overflow: hidden; }
   display: flex; align-items: center; flex-wrap: wrap; gap: var(--s-2);
   font-size: var(--fs-xs); color: var(--c-text-3);
 }
-.ug-now { font-size: 11px; }
 .ug-thesis { margin: 0; font-size: var(--fs-sm); color: var(--c-text-2); line-height: 1.55; }
 .ug-label {
   display: block; font-size: 11px; letter-spacing: .06em;
